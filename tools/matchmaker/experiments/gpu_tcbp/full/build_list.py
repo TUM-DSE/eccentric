@@ -1,4 +1,4 @@
-"""The circuits of Matchmaker's table (data/dataset.csv) not in the GPU slice, for tcbp_jobs_sc_gpu overnight
+"""The circuits of Matchmaker's table (data/dataset.csv) not in the GPU slice, for tcbp_jobs_sc_gpu on the GPU
 (nightly.sh): per circuit its key, code, backend, error type, the file its CPU decode jobs decoded (their
 circuit_file, else <run>/circuits/<id>.stim) and those jobs' settings. python3 build_list.py <dataset.csv>
 <slice.json> <out.json>"""

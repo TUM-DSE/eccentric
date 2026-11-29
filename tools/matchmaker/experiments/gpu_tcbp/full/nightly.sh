@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # tcbp_jobs_sc_gpu on the circuits of Matchmaker's table outside the GPU slice (list.json, build_list.py), error
-# rates only, on steve's GPU at night and only while nobody else uses it:
-#  - circuits start only between START and END o'clock Berlin time (default 22-07) and when no other user has a
-#    process on the GPU; otherwise it waits
-#  - a running circuit is stopped at END o'clock or as soon as another user's GPU process appears, and is redone
+# rates only, on steve's GPU whenever nobody else uses it:
+#  - circuits start whenever no other user has a process on the GPU (optionally only between START and END o'clock
+#    Berlin time, e.g. START=22 END=7; default 0-0 = any time); otherwise it waits
+#  - a running circuit is stopped as soon as another user's GPU process appears (or at END o'clock), and is redone
 #    from the start later (results are written only when a circuit finishes)
 #  - a circuit that runs past its jobs' time budget + 30 min is marked results/<i>.timeout and not retried; one that
 #    crashes (no result) 3 times is marked results/<i>.failed
@@ -12,8 +12,8 @@
 HERE=/home/manosgior/eccentric-validation/gpu_dev/tcbp_full
 SLICE_DIR=/home/manosgior/eccentric-validation/gpu_dev/tcbp_slice
 PY=/home/manosgior/eccentric-validation/gpu_dev/py.sh
-START=${START:-22}
-END=${END:-7}
+START=${START:-0}
+END=${END:-0}
 ME=$(id -un)
 cd $HERE && mkdir -p results logs
 log() { echo "$(date -u +%FT%TZ) $*" >> logs/nightly.log; }
