@@ -1,0 +1,104 @@
+{
+ "source": "experiments/results/objective_sweep.csv",
+ "subset": "complete",
+ "confidence_0.5": [
+  {
+   "policy": "accurate tie=1.0",
+   "good_enough": 0.9513,
+   "geomean_time": 7.4435,
+   "median_time": 1.8796,
+   "tesseract": 1252
+  },
+  {
+   "policy": "accurate tie=1.1",
+   "good_enough": 0.9256,
+   "geomean_time": 4.5032,
+   "median_time": 1.274,
+   "tesseract": 911
+  },
+  {
+   "policy": "cheapest tolerance=1.25 confidence=0.5",
+   "good_enough": 0.7574,
+   "geomean_time": 1.3756,
+   "median_time": 1.0,
+   "tesseract": 360
+  },
+  {
+   "policy": "cheapest tolerance=1.5 confidence=0.5",
+   "good_enough": 0.6221,
+   "geomean_time": 0.6532,
+   "median_time": 1.0,
+   "tesseract": 20
+  },
+  {
+   "policy": "cheapest tolerance=2.0 confidence=0.5",
+   "good_enough": 0.54,
+   "geomean_time": 0.5559,
+   "median_time": 1.0,
+   "tesseract": 6
+  },
+  {
+   "policy": "cheapest tolerance=3.0 confidence=0.5",
+   "good_enough": 0.5036,
+   "geomean_time": 0.5147,
+   "median_time": 1.0,
+   "tesseract": 0
+  },
+  {
+   "policy": "cheapest tolerance=5.0 confidence=0.5",
+   "good_enough": 0.5036,
+   "geomean_time": 0.5136,
+   "median_time": 1.0,
+   "tesseract": 0
+  }
+ ],
+ "confidence_0.8": [
+  {
+   "policy": "cheapest tolerance=1.25 confidence=0.8",
+   "good_enough": 0.9169,
+   "geomean_time": 4.3916,
+   "median_time": 1.3037,
+   "tesseract": 1002
+  },
+  {
+   "policy": "cheapest tolerance=1.5 confidence=0.8",
+   "good_enough": 0.8205,
+   "geomean_time": 1.78,
+   "median_time": 1.0,
+   "tesseract": 534
+  },
+  {
+   "policy": "cheapest tolerance=2.0 confidence=0.8",
+   "good_enough": 0.6349,
+   "geomean_time": 0.738,
+   "median_time": 1.0,
+   "tesseract": 93
+  },
+  {
+   "policy": "cheapest tolerance=3.0 confidence=0.8",
+   "good_enough": 0.54,
+   "geomean_time": 0.5489,
+   "median_time": 1.0,
+   "tesseract": 10
+  },
+  {
+   "policy": "cheapest tolerance=5.0 confidence=0.8",
+   "good_enough": 0.5056,
+   "geomean_time": 0.5231,
+   "median_time": 1.0,
+   "tesseract": 3
+  }
+ ],
+ "default_accurate": {
+  "policy": "accurate tie=1.1",
+  "good_enough": 0.9256410256410257,
+  "geomean_time": 4.503211405744815,
+  "median_time": 1.2740424214090256
+ },
+ "default_cheapest": {
+  "policy": "cheapest tolerance=1.5 confidence=0.8",
+  "good_enough": 0.8205128205128205,
+  "geomean_time": 1.779996693590984,
+  "median_time": 1.0
+ }
+}

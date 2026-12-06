@@ -8,12 +8,12 @@
     held-out predictions (10-fold GroupKFold over codes, experiments/cache/cv_code_<digest>.pkl), with the TIE below
     (None: the package default, as reports/metrics.json since the retrain).
     The complete-set totals are checked against reports/metrics.json.
-(b) RQ3: held out by code / family / device / noise model (experiments/GENERALIZATION.md, an older 1,810-circuit
-    table, cross-checked against experiments/generalization/metrics_*.json) and logical operations predicted from
-    memory circuits only, with its own held-out-code baseline (experiments/OPERATIONS.md, current table,
-    cross-checked against experiments/operations/metrics_operations.json).
-(c) RQ3: best-LER median error with and without the scaling laws (experiments/EXTRAPOLATION.md, older table,
-    cross-checked against experiments/extrapolation/metrics_*.json).
+(b) RQ3: held out by code / family / device / noise model (experiments/GENERALIZATION.md) and logical operations
+    predicted from memory circuits only (experiments/OPERATIONS.md); the "Current results" tables (5,624
+    circuits), cross-checked against experiments/{generalization,operations}/metrics_*.json.
+(c) RQ3: best-LER median error with and without the scaling laws (experiments/EXTRAPOLATION.md, current results,
+    cross-checked against experiments/extrapolation/metrics_*.json); external circuits from EXTERNAL.md (packaged
+    model, laws only).
 
 Every number is parsed from those files (nothing is hard-coded) and written to fig5_choice_generalization.json.
 
@@ -172,77 +172,73 @@ def close(a, b, digits):
     return abs(round(a, digits) - b) < 1e-9
 
 
+CURRENT = 5624     # circuits of the current table (the "Current results" sections; older sections are history)
+
+
+def _row(r, first):
+    """A row of a summarize_splits.py table; `first` is the index of its "regime correct" column"""
+    ler = nums(r[first + 1])
+    choice = nums(r[first + 5])
+    return {"regime_correct": nums(r[first])[0], "ler_median_error": ler[0], "ler_p90_error": ler[1],
+            "in_interval": nums(r[first + 2])[0], "time_within_3x": nums(r[first + 3])[0],
+            "choice_accurate_good_enough": choice[0], "choice_cheapest_good_enough": choice[1]}
+
+
+def _check(o, path, circuits=None):
+    """Cross-check a parsed row against its metrics JSON (two decimals, as the markdown rounds)"""
+    j = json.loads((EXP / path).read_text())
+    assert j["dataset"]["circuits"] == CURRENT, path
+    if circuits:
+        assert j["setup"]["circuits"] == circuits, path
+    assert close(j["regime"]["accuracy"], o["regime_correct"], 2), path
+    assert close(j["ler"]["median_abs_log10_error"], o["ler_median_error"], 2), path
+    assert close(j["time"]["decoders"]["all"]["within_3x"], o["time_within_3x"], 2), path
+    assert close(j["recommendation"]["policies"]["recommend, accurate"]["good_enough"],
+                 o["choice_accurate_good_enough"], 2), path
+    o["cross_checked"] = f"experiments/{path}"
+    return j
+
+
 def generalization():
-    md = EXP / "GENERALIZATION.md"
-    rows = {r[0]: r for r in md_table(md, "| held out | folds |")}
+    rows = {r[0]: r for r in md_table(EXP / "GENERALIZATION.md", "| held out | folds | regime correct |")}
     out = {}
     names = {"code (baseline)": ("code", None), "code family": ("family", "family"), "device": ("device", "backend"),
              "noise model": ("noise model", "error_type")}
     for row, (label, js) in names.items():
-        r = rows[row]
-        ler = nums(r[3])
-        out[label] = {"table": "older", "source": "experiments/GENERALIZATION.md", "folds": int(r[1]),
-                      "regime_correct": nums(r[2])[0], "ler_median_error": ler[0], "ler_p90_error": ler[1],
-                      "time_within_3x": nums(r[5])[0], "choice_accurate_good_enough": nums(r[7])[0],
-                      "choice_cheapest_good_enough": nums(r[7])[1]}
-        if js:       # cross-check the markdown against the report folder
-            j = json.loads((EXP / f"generalization/metrics_{js}.json").read_text())
-            o = out[label]
-            assert j["dataset"]["circuits"] == 1810
-            assert close(j["regime"]["accuracy"], o["regime_correct"], 2)
-            assert close(j["ler"]["median_abs_log10_error"], o["ler_median_error"], 2)
-            assert close(j["time"]["decoders"]["all"]["within_3x"], o["time_within_3x"], 2)
-            assert close(j["recommendation"]["policies"]["recommend, accurate"]["good_enough"],
-                         o["choice_accurate_good_enough"], 2)
-            o["cross_checked"] = f"experiments/generalization/metrics_{js}.json"
+        out[label] = {"source": "experiments/GENERALIZATION.md (current results)", "folds": int(rows[row][1]),
+                      **_row(rows[row], 2)}
+        if js:
+            _check(out[label], f"generalization/metrics_{js}.json")
     return out
 
 
 def operations():
-    md = EXP / "OPERATIONS.md"
-    rows = {r[0]: r for r in md_table(md, "| | regime correct (recall) |")}
-    out = {}
-    for row, label in (("held-out codes (baseline)", "code (current)"), ("operations, from memory only", "operations")):
-        r = rows[row]
-        ler = nums(r[2])
-        out[label] = {"table": "current", "source": "experiments/OPERATIONS.md", "regime_correct": nums(r[1])[0],
-                      "regime_recall": nums(r[1])[1], "ler_median_error": ler[0], "ler_p90_error": ler[1],
-                      "time_within_3x": nums(r[4])[0], "choice_accurate_good_enough": nums(r[5])[0],
-                      "choice_cheapest_good_enough": nums(r[5])[1]}
-    j = json.loads((EXP / "operations/metrics_operations.json").read_text())
-    o = out["operations"]
-    assert j["setup"]["circuits"] == 580
-    assert close(j["regime"]["accuracy"], o["regime_correct"], 2)
-    assert close(j["ler"]["median_abs_log10_error"], o["ler_median_error"], 2)
-    assert close(j["time"]["decoders"]["all"]["within_3x"], o["time_within_3x"], 2)
-    assert close(j["recommendation"]["policies"]["recommend, accurate"]["good_enough"],
-                 o["choice_accurate_good_enough"], 2)
-    o["cross_checked"] = "experiments/operations/metrics_operations.json"
-    return out
+    rows = {r[0]: r for r in md_table(EXP / "OPERATIONS.md", "| held out | folds | regime correct |")}
+    o = {"source": "experiments/OPERATIONS.md (current results)", **_row(rows["all operations, from memory only"], 2)}
+    j = _check(o, "operations/metrics_operations.json", circuits=580)
+    o["regime_recall"] = j["regime"]["recall"]
+    return {"operations": o}
 
 
 def extrapolation():
-    md = EXP / "EXTRAPOLATION.md"
-    main = md_table(md, "| split | model | LER median / p90 error |")
+    rows = md_table(EXP / "EXTRAPOLATION.md", "| split | model | folds |")
     out = {}
-    names = {"held-out codes (reports/)": ("held-out codes", None), "largest 20%": ("largest 20%", "largest"),
-             "quietest 20%": ("quietest 20%", "quietest"), "next distance": ("next distance", "next_distance")}
-    for split, model, ler, *_ in main:
-        label, js = names[split]
+    names = {"held-out codes": None, "largest 20%": "largest", "quietest 20%": "quietest",
+             "next distance": "next_distance"}
+    for r in rows:
+        split, model = r[0], r[1]
         key = "laws" if model.startswith("laws") else "trees"
-        out.setdefault(label, {"source": "experiments/EXTRAPOLATION.md (main table, calibrated)"})[key] = nums(ler)[0]
-        if js:
-            suffix = "" if key == "laws" else "_no_laws"
-            j = json.loads((EXP / f"extrapolation/metrics_{js}{suffix}.json").read_text())
-            assert close(j["ler"]["median_abs_log10_error"], nums(ler)[0], 2), (split, model)
-            out[label]["cross_checked"] = f"experiments/extrapolation/metrics_{js}{{,_no_laws}}.json"
-    apollo = next(r for r in md_table(md, "| held out | trees: LER median / p90 |") if r[0].startswith("Apollo"))
-    out["Apollo held out"] = {"source": "experiments/EXTRAPOLATION.md (leave-one-device-out, uncalibrated)",
-                              "circuits": int(re.search(r"(\d+) circuits", apollo[0]).group(1)),
-                              "trees": nums(apollo[1])[0], "laws": nums(apollo[2])[0]}
-    ext = {r[0]: r for r in md_table(md, "| model | LER median / p90 error | time within 3x |")}
-    out["external circuits"] = {"source": "experiments/EXTRAPOLATION.md (circuits from EXTERNAL.md)",
-                                "trees": nums(ext["trees"][1])[0], "laws": nums(ext["laws"][1])[0]}
+        o = _row(r, 3)
+        if names[split]:
+            _check(o, f"extrapolation/metrics_{names[split]}{'' if key == 'laws' else '_no_laws'}.json")
+        out.setdefault(split, {"source": "experiments/EXTRAPOLATION.md (current results)"})[key] = o
+    ext = {r[0]: r for r in md_table(EXP / "EXTERNAL.md", "| set | circuits | regime correct |")}["all"]
+    j = json.loads((EXP / "results/external.json").read_text())["all"]
+    o = {"circuits": int(ext[1]), "regime_correct": nums(ext[2])[0], "ler_median_error": nums(ext[3])[0],
+         "time_within_3x": nums(ext[6])[0], "choice_accurate_good_enough": nums(ext[7])[0],
+         "choice_cheapest_good_enough": nums(ext[7])[1]}
+    out["external circuits"] = {"source": "experiments/EXTERNAL.md (packaged model, with the laws; results/"
+                                "external.json)", "laws": o, "external_json_all": j}
     return out
 
 
@@ -307,8 +303,8 @@ METRICS = [("regime_correct", "Regime correct", MATCHMAKER, ""),
 
 def draw_groups(ax, gen, ops):
     groups = [("code", gen["code"]), ("family", gen["family"]), ("device", gen["device"]),
-              ("noise", gen["noise model"]), ("code", ops["code (current)"]), ("operation", ops["operations"])]
-    x = np.array([0, 1, 2, 3, 4.45, 5.6])
+              ("noise", gen["noise model"]), ("operation", ops["operations"])]
+    x = np.arange(len(groups), dtype=float)
     w = 0.27
     for j, (key, label, color, hatch) in enumerate(METRICS):
         ax.bar(x + (j - 1) * w, [100 * g[key] for _, g in groups], w, color=color, hatch=hatch, edgecolor="black",
@@ -316,15 +312,10 @@ def draw_groups(ax, gen, ops):
     for xi, (_, g) in zip(x, groups):
         ax.text(xi, 100.5, f"{g['ler_median_error']:.2f}", ha="center", va="bottom", fontsize=5.5, color=INK,
                 style="italic")
-    sep = (x[3] + x[4]) / 2
-    ax.axvline(sep, color=MUTED, lw=0.6, ls=(0, (2, 1.5)), zorder=2)
-    ax.text((x[0] + x[3]) / 2, 107.5, "older table (1,810 circuits)", ha="center", va="bottom", fontsize=5.5,
-            color=INK2)
-    ax.text((x[4] + x[5]) / 2, 107.5, "current (5,624)", ha="center", va="bottom", fontsize=5.5, color=INK2)
     ax.set_xticks(x, [n for n, _ in groups])
     ax.tick_params(axis="x", length=0)
-    ax.set_xlim(-0.5, 6.1)
-    ax.set_ylim(50, 113)
+    ax.set_xlim(-0.5, len(groups) - 0.5)
+    ax.set_ylim(50, 108)
     ax.set_yticks([50, 60, 70, 80, 90, 100])
     ax.set_ylabel("Held-out share (%)")
     ax.grid(axis="x", visible=False)
@@ -333,33 +324,31 @@ def draw_groups(ax, gen, ops):
 
 
 EXTRAPOLATION = [("held-out codes", "Held-out codes"), ("largest 20%", "Largest 20%"), ("quietest 20%", "Quietest 20%"),
-                 ("next distance", "Next distance"), ("Apollo held out", "Apollo held out"),
-                 ("external circuits", "External")]
+                 ("next distance", "Next distance"), ("external circuits", "External")]
 
 
 def draw_extrapolation(ax, ext):
     y = np.arange(len(EXTRAPOLATION))[::-1].astype(float)
     h = 0.36
-    trees = [ext[k]["trees"] for k, _ in EXTRAPOLATION]
-    laws = [ext[k]["laws"] for k, _ in EXTRAPOLATION]
-    ax.barh(y + h / 2, trees, h, color="#e9e8e3", hatch="////", edgecolor="black", lw=0.4, label="Trees alone",
-            zorder=3)
-    ax.barh(y - h / 2, laws, h, color=MATCHMAKER, edgecolor="black", lw=0.4, label="Scaling laws + trees", zorder=3)
-    for yi, v in zip(y + h / 2, trees):
-        ax.text(v + 0.03, yi, f"{v:.2f}", ha="left", va="center", fontsize=5.5, color=INK2)
-    for yi, v in zip(y - h / 2, laws):
-        ax.text(v + 0.03, yi, f"{v:.2f}", ha="left", va="center", fontsize=5.5, color=INK)
+    for k, yi in zip([k for k, _ in EXTRAPOLATION], y):
+        e = ext[k]
+        if "trees" in e:          # held-out codes and external circuits: the packaged model, laws only
+            v = e["trees"]["ler_median_error"]
+            ax.barh(yi + h / 2, v, h, color="#e9e8e3", hatch="////", edgecolor="black", lw=0.4, zorder=3,
+                    label="Trees alone" if k == "largest 20%" else None)
+            ax.text(v + 0.01, yi + h / 2, f"{v:.2f}", ha="left", va="center", fontsize=5.5, color=INK2)
+        v = e["laws"]["ler_median_error"]
+        ax.barh(yi - h / 2, v, h, color=MATCHMAKER, edgecolor="black", lw=0.4, zorder=3,
+                label="Scaling laws + trees" if k == "largest 20%" else None)
+        ax.text(v + 0.01, yi - h / 2, f"{v:.2f}", ha="left", va="center", fontsize=5.5, color=INK)
     ax.set_yticks(y, [n for _, n in EXTRAPOLATION])
     ax.tick_params(axis="y", length=0)
     ax.set_ylim(-0.6, len(EXTRAPOLATION) - 0.4)
-    ax.set_xlim(0, 1.55)
-    ax.set_xticks([0, 0.5, 1.0, 1.5])
+    ax.set_xlim(0, 0.62)
+    ax.set_xticks([0, 0.2, 0.4, 0.6])
     ax.set_xlabel("Best-LER median error (decades)")
     ax.grid(axis="y", visible=False)
-    ax.text(0.98, 0.03, "older table\n(1,810 circuits)", transform=ax.transAxes, ha="right", va="bottom",
-            fontsize=5.5, color=INK2)
-    ax.legend(loc="upper right", bbox_to_anchor=(1.0, 1.0), handlelength=1.4, handletextpad=0.3, borderaxespad=0.2,
-              labelspacing=0.3)
+    ax.legend(loc="lower right", handlelength=1.4, handletextpad=0.3, borderaxespad=0.2, labelspacing=0.3)
     better(ax, "left")
 
 
@@ -411,11 +400,11 @@ def main():
             "decoder's ler_high; median_time_vs_cheapest_good: median over circuits of the chosen decoder's ms per "
             "shot over the cheapest good-enough decoder's; a choice not measured falls back to BP-OSD",
             "families": fams, "reproduction": checks},
-        "b_held_out_groups": {"note": "GENERALIZATION.md groups use an older 1,810-circuit table (ECCentric "
-                              "1649beb); OPERATIONS.md uses the current 5,624-circuit table with its own baseline",
-                              "generalization": gen, "operations": ops},
-        "c_extrapolation": {"note": "older 1,810-circuit table; best-LER median |log10| error in decades; trees "
-                            "alone = evaluate --no-laws", "splits": ext},
+        "b_held_out_groups": {"note": "current 5,624-circuit table (Current results sections); choice good "
+                              "enough over every circuit with two measured decoders", "generalization": gen,
+                              "operations": ops},
+        "c_extrapolation": {"note": "current table; best-LER median |log10| error in decades; trees alone = "
+                            "evaluate --no-laws; external circuits: packaged model (laws) only", "splits": ext},
     }
     (HERE / f"{NAME}.json").write_text(json.dumps(data, indent=1))
     for f, v in fams.items():

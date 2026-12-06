@@ -92,13 +92,15 @@ def draw(pts, n, codes):
     place = {"Always BP-OSD": (4, 0, "left"), "Always tuned BP-OSD": (3, 5.5, "left"),
              "Always Relay-BP": (4, -4, "left"), "Always Tesseract": (0, -7, "center"),
              "Rule of thumb": (4, -5, "left"), "Family's best": (4, -1, "left"),
-             "Matchmaker (accurate)": (3, 11, "left"), "Matchmaker (cheapest)": (4, -6, "left")}
+             "Matchmaker (accurate)": (4, -6, "left")}
     for name, (g, t) in pts.items():
+        if name == "Matchmaker (cheapest)":
+            continue                  # Figure 1 shows the default objective; the tradeoff is in fig_objectives.py
         mm = name.startswith("Matchmaker")
         ax.scatter(t, 100 * g, s=26 if mm else 16, color=MATCHMAKER if mm else BASELINE, edgecolor="white",
                    lw=0.8, zorder=3)
         dx, dy, ha = place[name]
-        ax.annotate(name, (t, 100 * g), xytext=(dx, dy), textcoords="offset points", ha=ha, va="center",
+        ax.annotate("Matchmaker" if mm else name, (t, 100 * g), xytext=(dx, dy), textcoords="offset points", ha=ha, va="center",
                     fontsize=6.5, color=INK if mm else INK2, fontweight="bold" if mm else "normal")
     ax.scatter(1, 100, marker="*", s=40, color=INK, lw=0, zorder=3)
     ax.annotate("Ideal", (1, 100), xytext=(0, 5.5), textcoords="offset points", ha="center", va="center",

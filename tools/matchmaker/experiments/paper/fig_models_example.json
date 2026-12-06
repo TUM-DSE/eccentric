@@ -15,7 +15,7 @@
  "lowest_predicted_decoder": "tesseract",
  "lowest_predicted_ler": 0.13633929386803076,
  "tie": 1.1,
- "tolerance": 1.25,
+ "tolerance": 1.5,
  "confidence": 0.8,
  "not_applicable": [
   "chromobius"
@@ -23,7 +23,7 @@
  "accurate": "mwpm_corr",
  "accurate_reason": "fastest (0.00221 ms per shot) of the decoders predicted within 1.1x of the lowest LER (0.14); its predicted LER is 0.15",
  "cheapest": "mwpm",
- "cheapest_reason": "cheapest (0.000884 ms per shot) of the decoders predicted within 1.25x of the lowest LER (0.14) with 80% confidence; its predicted LER is 0.16",
+ "cheapest_reason": "cheapest (0.000884 ms per shot) of the decoders predicted within 1.5x of the lowest LER (0.14) with 80% confidence; its predicted LER is 0.16",
  "measured_best": {
   "decoder": "mwpm_corr",
   "ler": 0.08733333333333333

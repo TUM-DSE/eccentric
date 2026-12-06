@@ -2,7 +2,7 @@
 shot (x) and predicted LER (y). Each applicable decoder is a point at (median time, best LER x median regret), with
 its time interval [q10, q90] and a whisker up to its pessimistic LER (best LER x 80% regret quantile, which the
 "cheapest" objective tests); the band marks the "accurate" objective's tie (within TIE of the lowest predicted LER),
-the dashed line the "cheapest" objective's tolerance (1.25x). The circuit is predicted by a model that never saw its
+the dashed line the "cheapest" objective's tolerance (1.5x). The circuit is predicted by a model that never saw its
 code (the 10-fold held-out cache), and the measured outcome is written into the JSON.
 
     ~/Documents/GitHub/qec-matchmaker/.venv/bin/python experiments/paper/fig_models_example.py
@@ -23,11 +23,11 @@ from matplotlib.ticker import FixedLocator, NullLocator
 
 from _style import (apply, DECODER_COLOR, DECODER_NAME, MATCHMAKER, MUTED, INK, INK2, OUT, MARKERS, save)
 import matplotlib.pyplot as plt
-from qec_matchmaker.recommend import recommend, TIE
+from qec_matchmaker.recommend import recommend, TIE, TOLERANCE
 
 CIRCUIT = "sweep_bposd_tuned/circuit.noise_scaling.code=hh.distance=3.cycles=3.backend=real_loon.error_type=real_flamingo"
 CACHE = ROOT / "experiments/cache/cv_code_d91b1e55a5c2.pkl"
-TOLERANCE, CONFIDENCE = 1.25, 0.8
+CONFIDENCE = 0.8                 # the package defaults: TIE 1.1, TOLERANCE 1.5
 
 
 def main():
@@ -48,7 +48,7 @@ def main():
 
     apply()
     fig, ax = plt.subplots(figsize=(2.3, 1.85))
-    lo, hi = lowest * 0.93, app.pess.max() * 1.06
+    lo, hi = lowest * 0.93, max(app.pess.max(), TOLERANCE * lowest) * 1.05
     ax.axhspan(lowest, TIE * lowest, color=MATCHMAKER, alpha=0.13, lw=0, zorder=0)
     ax.axhline(TOLERANCE * lowest, color=MATCHMAKER, lw=0.8, ls="--", zorder=1)
     ax.text(1.4e-4, lowest * 1.004, f"tie: ≤{TIE:g}× lowest", fontsize=5.5, color=MATCHMAKER, va="bottom")
