@@ -20,6 +20,10 @@ MAX_MS = 3 * 3600 * 1000 / 100
 # below what the models resolve (their LER error is ~0.1 decades), and without it a decoder predicted 0.5% better
 # wins over one a thousand times faster
 TIE = 1.1
+# "cheapest": the LER slack it trades for time. On held-out codes (experiments/objective_sweep.py) 1.5 at 80% confidence
+# gives 82% good enough at 1.8x the cheapest good decoder's time (geometric mean), against "accurate"'s 93% at 4.5x;
+# 1.25 lands on "accurate"'s point
+TOLERANCE = 1.5
 
 
 @dataclass
@@ -31,8 +35,8 @@ class Recommendation:
     table: pd.DataFrame = field(default=None, repr=False)  # the candidates, best first
 
 
-def recommend(predictions: pd.DataFrame, objective: str = "cheapest", budget_ms: float | None = None,
-              rounds: int | None = None, tolerance: float = 1.25, confidence: float = 0.8,
+def recommend(predictions: pd.DataFrame, objective: str = "accurate", budget_ms: float | None = None,
+              rounds: int | None = None, tolerance: float = TOLERANCE, confidence: float = 0.8,
               max_ms: float | None = MAX_MS, tie: float = TIE) -> Recommendation:
     """The decoder to use on one circuit, given its rows of `ModelBundle.predict`. For "cheapest", a decoder is
     eligible if its regret (its LER over the best decoder's) is predicted within the tolerance with the given

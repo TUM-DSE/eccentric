@@ -1,0 +1,207 @@
+{
+ "circuit": "sweep_bposd_tuned/circuit.noise_scaling.code=hh.distance=3.cycles=3.backend=real_loon.error_type=real_flamingo",
+ "code": "heavy-hex",
+ "distance": 3,
+ "device": "IBM Loon (real_loon)",
+ "noise": "real_flamingo",
+ "detectors": 32,
+ "fold_held_out": 1,
+ "p_above": 0.0005889535352647367,
+ "best_ler_pred_q10_q50_q90": [
+  0.0442010648381695,
+  0.13633851718321618,
+  0.2628161924938219
+ ],
+ "lowest_predicted_decoder": "tesseract",
+ "lowest_predicted_ler": 0.13633929386803076,
+ "tie": 1.1,
+ "tolerance": 1.25,
+ "confidence": 0.8,
+ "not_applicable": [
+  "chromobius"
+ ],
+ "accurate": "mwpm_corr",
+ "accurate_reason": "fastest (0.00221 ms per shot) of the decoders predicted within 1.1x of the lowest LER (0.14); its predicted LER is 0.15",
+ "cheapest": "mwpm",
+ "cheapest_reason": "cheapest (0.000884 ms per shot) of the decoders predicted within 1.25x of the lowest LER (0.14) with 80% confidence; its predicted LER is 0.16",
+ "measured_best": {
+  "decoder": "mwpm_corr",
+  "ler": 0.08733333333333333
+ },
+ "measured_cheapest_good_enough": {
+  "decoder": "mwpm",
+  "ms_per_shot": 0.000894533
+ },
+ "measured": [
+  {
+   "decoder": "bposd",
+   "ler": 0.096,
+   "ler_low": 0.08210722126768547,
+   "ler_high": 0.11195675878669883,
+   "ms_per_shot": 3.2388593355814614,
+   "good": true
+  },
+  {
+   "decoder": "mwpm",
+   "ler": 0.08866666666666667,
+   "ler_low": 0.07531202519974432,
+   "ler_high": 0.10412275317245882,
+   "ms_per_shot": 0.000894533,
+   "good": true
+  },
+  {
+   "decoder": "tesseract",
+   "ler": 0.08866666666666667,
+   "ler_low": 0.07531202519974432,
+   "ler_high": 0.10412275317245882,
+   "ms_per_shot": 1.397294044494629,
+   "good": true
+  },
+  {
+   "decoder": "bposd_tuned",
+   "ler": 0.09133333333333334,
+   "ler_low": 0.07777978083585423,
+   "ler_high": 0.10697470723896026,
+   "ms_per_shot": 0.7255563735961914,
+   "good": true
+  },
+  {
+   "decoder": "belief_find",
+   "ler": 0.09466666666666666,
+   "ler_low": 0.08086969093567323,
+   "ler_high": 0.11053443426740539,
+   "ms_per_shot": 5.948038260142009,
+   "good": true
+  },
+  {
+   "decoder": "bplsd",
+   "ler": 0.10066666666666667,
+   "ler_low": 0.08644532736544563,
+   "ler_high": 0.11692814466850848,
+   "ms_per_shot": 3.1718552907307944,
+   "good": true
+  },
+  {
+   "decoder": "relay_bp",
+   "ler": 0.09133333333333334,
+   "ler_low": 0.07777978083585423,
+   "ler_high": 0.10697470723896026,
+   "ms_per_shot": 0.25011348724365234,
+   "good": true
+  },
+  {
+   "decoder": "gari",
+   "ler": 0.15714285714285714,
+   "ler_low": 0.13206253519313127,
+   "ler_high": 0.18596570263911505,
+   "ms_per_shot": 0.09533984320504325,
+   "good": false
+  },
+  {
+   "decoder": "gari_pp",
+   "ler": 0.15142857142857144,
+   "ler_low": 0.12678028655241375,
+   "ler_high": 0.17988175524370337,
+   "ms_per_shot": 0.16298873083932058,
+   "good": false
+  },
+  {
+   "decoder": "mwpm_corr",
+   "ler": 0.08733333333333333,
+   "ler_low": 0.0740795893617058,
+   "ler_high": 0.10269533415919169,
+   "ms_per_shot": 0.00218704,
+   "good": true
+  }
+ ],
+ "predicted": [
+  {
+   "decoder": "mwpm",
+   "ler_decoder_q50": 0.15544139854767205,
+   "pess": 0.16500039260397378,
+   "ms_q10": 0.0005963641793353022,
+   "ms_q50": 0.0008840860162365272,
+   "ms_q90": 0.001969401564721734
+  },
+  {
+   "decoder": "mwpm_corr",
+   "ler_decoder_q50": 0.14576838465262737,
+   "pess": 0.1643041997736142,
+   "ms_q10": 0.0015092358651758273,
+   "ms_q50": 0.0022102777375345977,
+   "ms_q90": 0.004963529760219027
+  },
+  {
+   "decoder": "mwpf",
+   "ler_decoder_q50": 0.14954370974382264,
+   "pess": 0.1724212352256031,
+   "ms_q10": 0.4446361318765167,
+   "ms_q50": 1.587624558687799,
+   "ms_q90": 3.7385615241195036
+  },
+  {
+   "decoder": "bposd",
+   "ler_decoder_q50": 0.15986104852483093,
+   "pess": 0.1693342314292485,
+   "ms_q10": 2.4588633764999024,
+   "ms_q50": 5.693274616787015,
+   "ms_q90": 8.52775921105539
+  },
+  {
+   "decoder": "bposd_tuned",
+   "ler_decoder_q50": 0.1374194340863574,
+   "pess": 0.1433964190413716,
+   "ms_q10": 0.15635967740302992,
+   "ms_q50": 0.33379965398982475,
+   "ms_q90": 0.5013662661102093
+  },
+  {
+   "decoder": "bplsd",
+   "ler_decoder_q50": 0.17256544703590476,
+   "pess": 0.18876527626815645,
+   "ms_q10": 2.412732786268769,
+   "ms_q50": 5.7458839578468295,
+   "ms_q90": 9.240596618415367
+  },
+  {
+   "decoder": "belief_find",
+   "ler_decoder_q50": 0.16888612341500125,
+   "pess": 0.18100429009222668,
+   "ms_q10": 2.337419933867062,
+   "ms_q50": 5.477130929436948,
+   "ms_q90": 8.19506866878806
+  },
+  {
+   "decoder": "relay_bp",
+   "ler_decoder_q50": 0.14732700745385066,
+   "pess": 0.15777605650504367,
+   "ms_q10": 0.16245262889554832,
+   "ms_q50": 0.40235112684774776,
+   "ms_q90": 0.6805260142266524
+  },
+  {
+   "decoder": "tesseract",
+   "ler_decoder_q50": 0.13633929386803076,
+   "pess": 0.15785357279715836,
+   "ms_q10": 0.33602277580884365,
+   "ms_q50": 0.7946992260547654,
+   "ms_q90": 1.5201979448414766
+  },
+  {
+   "decoder": "gari",
+   "ler_decoder_q50": 0.1630563079385691,
+   "pess": 0.17849065281010956,
+   "ms_q10": 0.07673544692855656,
+   "ms_q50": 0.12499318871819684,
+   "ms_q90": 0.19575447694063808
+  },
+  {
+   "decoder": "gari_pp",
+   "ler_decoder_q50": 0.1631051748678743,
+   "pess": 0.17549324010452547,
+   "ms_q10": 0.08980958543571704,
+   "ms_q50": 0.12400931950070387,
+   "ms_q90": 0.2026783435616295
+  }
+ ]
+}

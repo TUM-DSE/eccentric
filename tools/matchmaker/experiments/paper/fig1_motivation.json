@@ -27,8 +27,8 @@
    "median_time_vs_cheapest_good": 6.985300379233951
   },
   "Matchmaker (accurate)": {
-   "good_enough": 0.9512820512820512,
-   "median_time_vs_cheapest_good": 1.879585469373658
+   "good_enough": 0.9256410256410257,
+   "median_time_vs_cheapest_good": 1.2740424214090256
   },
   "Matchmaker (cheapest)": {
    "good_enough": 0.916923076923077,

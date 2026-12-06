@@ -79,8 +79,8 @@ class Advice:
                 "predictions": json.loads(self.predictions.to_json(orient="records"))}
 
 
-def advise(source, objective: str = "cheapest", budget_ms: float = None, per_round: bool = False,
-           model_dir: str = None, speed_factors: dict = None, tolerance: float = 1.25,
+def advise(source, objective: str = "accurate", budget_ms: float = None, per_round: bool = False,
+           model_dir: str = None, speed_factors: dict = None, tolerance: float = 1.5,
            code_distance: float = None, gpu: bool = False, max_ms: float = None) -> Advice:
     """Predict how decoding `source` will go and recommend a decoder. Objectives: "accurate", "cheapest"
     (cheapest decoder within `tolerance` of the most accurate) and "budget" (most accurate within

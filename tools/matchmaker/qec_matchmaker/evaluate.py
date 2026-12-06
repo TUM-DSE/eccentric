@@ -169,7 +169,8 @@ def _time(df, pred):
             "timeouts": {"decodes": len(timeouts), "predicted_above_bound": float(above.mean()) if len(above) else None}}
 
 
-# Circuits on which all of these were measured score every choice without falling back
+# Circuits on which all of these were measured score every fixed policy without falling back (recommendations of
+# other decoders, e.g. bposd_tuned or gari_pp, still can)
 COMPLETE = {"bposd", "bplsd", "belief_find", "relay_bp", "tesseract"}
 
 
@@ -185,6 +186,8 @@ def _aggregate(outcomes):
                       "median_regret": float(np.median([r["regret"] for r in rows])),
                       "p90_regret": float(np.quantile([r["regret"] for r in rows], 0.9)),
                       "median_time_vs_cheapest_good": float(np.median([r["time"] for r in rows])),
+                      # the median is 1 for most policies; the geometric mean shows what the misses cost
+                      "geomean_time_vs_cheapest_good": float(10 ** np.mean(np.log10([r["time"] for r in rows]))),
                       "fallbacks": int(sum(r["fallback"] for r in rows)),
                       "chosen": {str(d): int(n) for d, n in chosen.items()}}
     return out
@@ -338,19 +341,20 @@ def report_markdown(metrics: dict) -> str:
               f"On {rec['circuits']} held-out circuits with at least two measured decoders. Good enough: not "
               "significantly worse than the best; regret: LER over the best's; time: over the cheapest good-enough "
               "decoder's; fallbacks: choices not run on the circuit, scored as BP-OSD.", "",
-              "| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |",
-              "|---|---|---|---|---|---|"]
+              "| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |",
+              "|---|---|---|---|---|---|---|"]
     for name, p in rec["policies"].items():
         lines.append(f"| {name} | {_pct(p['good_enough'])} | {_f(p['median_regret'])} | {_f(p['p90_regret'])} | "
-                     f"{_f(p['median_time_vs_cheapest_good'])} | {p['fallbacks']} |")
+                     f"{_f(p['median_time_vs_cheapest_good'])} | {_f(p.get('geomean_time_vs_cheapest_good'))} | {p['fallbacks']} |")
     c = rec["complete"]
     lines += ["", f"On the {c['circuits']} of them on which all of {', '.join(c['decoders'])} were measured, so that "
-              "no choice falls back:", "",
-              "| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough |",
-              "|---|---|---|---|---|"]
+              "every fixed policy is scored without falling back (a recommendation of another decoder can still fall "
+              "back):", "",
+              "| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |",
+              "|---|---|---|---|---|---|---|"]
     for name, p in c["policies"].items():
         lines.append(f"| {name} | {_pct(p['good_enough'])} | {_f(p['median_regret'])} | {_f(p['p90_regret'])} | "
-                     f"{_f(p['median_time_vs_cheapest_good'])} |")
+                     f"{_f(p['median_time_vs_cheapest_good'])} | {_f(p.get('geomean_time_vs_cheapest_good'))} | {p['fallbacks']} |")
     lines.append("")
     for name, p in rec["policies"].items():
         if name.startswith("recommend"):

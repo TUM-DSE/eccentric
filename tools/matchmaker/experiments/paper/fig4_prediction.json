@@ -1,0 +1,184 @@
+{
+ "cache": "cv_code_d91b1e55a5c2.pkl",
+ "split": "10-fold GroupKFold over codes, conformalized [q10, q90]",
+ "regime": {
+  "circuits": 5621,
+  "above_threshold": 0.17559153175591533,
+  "accuracy": 0.9749154954634407
+ },
+ "ler": {
+  "n": 3931,
+  "median_abs_log10_error": 0.10535417862848828,
+  "p90_abs_log10_error": 0.4169370218036077,
+  "within_3x": 0.9241923174764691,
+  "coverage_q10_q90": 0.8285423556346986
+ },
+ "time": {
+  "n": 34995,
+  "median_abs_log10_error": 0.1248947368793829,
+  "p90_abs_log10_error": 0.37102565641385155,
+  "within_3x": 0.9526503786255179,
+  "coverage_q10_q90": 0.8366909558508359
+ },
+ "time_unpredicted": 168,
+ "time_unpredicted_by_decoder": {
+  "chromobius": 168
+ },
+ "time_per_decoder": {
+  "mwpm": {
+   "n": 1577,
+   "median_abs_log10_error": 0.05724116666931245,
+   "p90_abs_log10_error": 0.19402840210256192,
+   "within_3x": 0.9949270767279645,
+   "coverage_q10_q90": 0.8674698795180723
+  },
+  "mwpm_corr": {
+   "n": 1676,
+   "median_abs_log10_error": 0.053557707785869046,
+   "p90_abs_log10_error": 0.18400997453842927,
+   "within_3x": 0.9964200477326969,
+   "coverage_q10_q90": 0.8597852028639618
+  },
+  "mwpf": {
+   "n": 69,
+   "median_abs_log10_error": 0.27065067937762455,
+   "p90_abs_log10_error": 0.5374824864722393,
+   "within_3x": 0.855072463768116,
+   "coverage_q10_q90": 0.8840579710144928
+  },
+  "bposd": {
+   "n": 3988,
+   "median_abs_log10_error": 0.12314275607714847,
+   "p90_abs_log10_error": 0.34801859549386255,
+   "within_3x": 0.9606318956870612,
+   "coverage_q10_q90": 0.8287362086258776
+  },
+  "bposd_tuned": {
+   "n": 3570,
+   "median_abs_log10_error": 0.11801634606653194,
+   "p90_abs_log10_error": 0.3300745296528082,
+   "within_3x": 0.9677871148459384,
+   "coverage_q10_q90": 0.8232492997198879
+  },
+  "bplsd": {
+   "n": 3197,
+   "median_abs_log10_error": 0.12797343473257872,
+   "p90_abs_log10_error": 0.359600645430514,
+   "within_3x": 0.9624648107600876,
+   "coverage_q10_q90": 0.8282765092274007
+  },
+  "belief_find": {
+   "n": 3162,
+   "median_abs_log10_error": 0.12536677103519278,
+   "p90_abs_log10_error": 0.3584191487243772,
+   "within_3x": 0.963314358001265,
+   "coverage_q10_q90": 0.8266919671094244
+  },
+  "relay_bp": {
+   "n": 4174,
+   "median_abs_log10_error": 0.12257580902129095,
+   "p90_abs_log10_error": 0.3238396022141872,
+   "within_3x": 0.9832295160517489,
+   "coverage_q10_q90": 0.8337326305701964
+  },
+  "gari": {
+   "n": 4263,
+   "median_abs_log10_error": 0.16735875473791229,
+   "p90_abs_log10_error": 0.41647046269382293,
+   "within_3x": 0.9357260145437485,
+   "coverage_q10_q90": 0.8407224958949097
+  },
+  "gari_pp": {
+   "n": 4263,
+   "median_abs_log10_error": 0.1276091371841674,
+   "p90_abs_log10_error": 0.38282091259902573,
+   "within_3x": 0.9547267182735163,
+   "coverage_q10_q90": 0.8505747126436781
+  },
+  "tesseract": {
+   "n": 5056,
+   "median_abs_log10_error": 0.16125420896862042,
+   "p90_abs_log10_error": 0.5079432083496829,
+   "within_3x": 0.8837025316455697,
+   "coverage_q10_q90": 0.8334651898734177
+  }
+ },
+ "decoders_below_min_decodes": {},
+ "min_decodes": 50,
+ "shown": {
+  "a": {
+   "circuits": 3931,
+   "median_error_decades": "0.11",
+   "in_q10_q90": "83%"
+  },
+  "b": {
+   "decodes": 34995,
+   "within_3x": "95%",
+   "in_q10_q90": "84%"
+  },
+  "c": {
+   "All": {
+    "within_3x": "95%",
+    "in_q10_q90": "84%",
+    "decodes": 34995
+   },
+   "MWPM": {
+    "within_3x": "99%",
+    "in_q10_q90": "87%",
+    "decodes": 1577
+   },
+   "Corr. MWPM": {
+    "within_3x": "100%",
+    "in_q10_q90": "86%",
+    "decodes": 1676
+   },
+   "MWPF": {
+    "within_3x": "86%",
+    "in_q10_q90": "88%",
+    "decodes": 69
+   },
+   "BP-OSD": {
+    "within_3x": "96%",
+    "in_q10_q90": "83%",
+    "decodes": 3988
+   },
+   "Tuned BP-OSD": {
+    "within_3x": "97%",
+    "in_q10_q90": "82%",
+    "decodes": 3570
+   },
+   "BP-LSD": {
+    "within_3x": "96%",
+    "in_q10_q90": "83%",
+    "decodes": 3197
+   },
+   "BeliefFind": {
+    "within_3x": "96%",
+    "in_q10_q90": "83%",
+    "decodes": 3162
+   },
+   "Relay-BP": {
+    "within_3x": "98%",
+    "in_q10_q90": "83%",
+    "decodes": 4174
+   },
+   "GARI": {
+    "within_3x": "94%",
+    "in_q10_q90": "84%",
+    "decodes": 4263
+   },
+   "GARI++": {
+    "within_3x": "95%",
+    "in_q10_q90": "85%",
+    "decodes": 4263
+   },
+   "Tesseract": {
+    "within_3x": "88%",
+    "in_q10_q90": "83%",
+    "decodes": 5056
+   },
+   "target": "80%"
+  }
+ },
+ "metrics_json_mismatches": []
+}

@@ -1,6 +1,6 @@
 """Predict, pilot, commit: decoding one circuit with Matchmaker's predictions checked as it goes.
 
-    outcome = execute(predictions, decode, objective="cheapest")
+    outcome = execute(predictions, decode, objective="accurate")
 
 `predictions` are one circuit's rows of `ModelBundle.predict`; `decode(decoder, shots, seconds)` runs a decoder
 on the circuit and returns a `Batch`: with shots and seconds given it is a pilot (at most that many shots,
@@ -52,7 +52,7 @@ class Outcome:
 
 
 def execute(predictions: pd.DataFrame, decode: Callable[[str, Optional[int], Optional[float]], Optional[Batch]],
-            objective: str = "cheapest", *, skip_above: float = 0.9, pilot_shots: int = 100, slack: float = 10.0,
+            objective: str = "accurate", *, skip_above: float = 0.9, pilot_shots: int = 100, slack: float = 10.0,
             min_cap: float = 1.0, max_cap: float = 1800.0, above: float = 0.5, switches: int = 3, **recommend_options) -> Outcome:
     """Decode one circuit as described in the module's docstring. `decode` may return None for a decoder it
     cannot run, which is passed over without counting as a switch"""

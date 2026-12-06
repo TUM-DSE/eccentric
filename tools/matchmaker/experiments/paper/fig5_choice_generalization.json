@@ -1,0 +1,744 @@
+{
+ "tie": null,
+ "prediction_cache": "experiments/cache/cv_code_d91b1e55a5c2.pkl",
+ "a_choice_per_family": {
+  "set": "complete set of fig1_motivation.py (BP-OSD, BP-LSD, BeliefFind, Relay-BP, Tesseract measured)",
+  "codes": 63,
+  "metric": "good_enough: share of circuits whose chosen decoder's ler_low <= best decoder's ler_high; median_time_vs_cheapest_good: median over circuits of the chosen decoder's ms per shot over the cheapest good-enough decoder's; a choice not measured falls back to BP-OSD",
+  "families": {
+   "All": {
+    "circuits": 1950,
+    "cheapest_accurate_decoder": {
+     "bposd_tuned": 530,
+     "mwpm": 328,
+     "gari_pp": 327,
+     "tesseract": 319,
+     "relay_bp": 245,
+     "mwpm_corr": 113,
+     "gari": 70,
+     "bplsd": 7,
+     "bposd": 5,
+     "chromobius": 5,
+     "belief_find": 1
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.9256410256410257,
+      "median_time_vs_cheapest_good": 1.2740424214090256,
+      "fallbacks": 107,
+      "chosen": {
+       "tesseract": 911,
+       "bposd_tuned": 379,
+       "gari_pp": 348,
+       "mwpm": 168,
+       "mwpm_corr": 113,
+       "relay_bp": 25,
+       "mwpf": 4,
+       "gari": 2
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.916923076923077,
+      "median_time_vs_cheapest_good": 1.3036518626494455,
+      "fallbacks": 94,
+      "chosen": {
+       "tesseract": 1002,
+       "gari_pp": 381,
+       "bposd_tuned": 300,
+       "mwpm": 204,
+       "mwpm_corr": 49,
+       "relay_bp": 13,
+       "mwpf": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 0.9564102564102565,
+      "median_time_vs_cheapest_good": 6.985300379233951,
+      "fallbacks": 2,
+      "chosen": {
+       "tesseract": 1570,
+       "relay_bp": 140,
+       "mwpm_corr": 99,
+       "bposd_tuned": 99,
+       "gari_pp": 42
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.7317948717948718,
+      "median_time_vs_cheapest_good": 1.1313826887101228,
+      "fallbacks": 2,
+      "chosen": {
+       "bposd_tuned": 1950
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 0.9989743589743589,
+      "median_time_vs_cheapest_good": 54.630164678537014,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 1950
+      }
+     }
+    }
+   },
+   "Balanced product cyclic": {
+    "circuits": 283,
+    "cheapest_accurate_decoder": {
+     "gari_pp": 93,
+     "tesseract": 59,
+     "bposd_tuned": 57,
+     "relay_bp": 48,
+     "gari": 21,
+     "bposd": 3,
+     "bplsd": 2
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.8833922261484098,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 122,
+       "gari_pp": 110,
+       "bposd_tuned": 50,
+       "relay_bp": 1
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.8657243816254417,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "gari_pp": 114,
+       "tesseract": 110,
+       "bposd_tuned": 58,
+       "relay_bp": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 0.9964664310954063,
+      "median_time_vs_cheapest_good": 59.2036097334249,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 283
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.6042402826855123,
+      "median_time_vs_cheapest_good": 1.052851186656256,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 283
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 0.9964664310954063,
+      "median_time_vs_cheapest_good": 59.2036097334249,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 283
+      }
+     }
+    }
+   },
+   "Lift-connected surface": {
+    "circuits": 193,
+    "cheapest_accurate_decoder": {
+     "bposd_tuned": 126,
+     "tesseract": 36,
+     "gari_pp": 21,
+     "relay_bp": 8,
+     "bposd": 1,
+     "gari": 1
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.8704663212435233,
+      "median_time_vs_cheapest_good": 1.5210593120354916,
+      "fallbacks": 43,
+      "chosen": {
+       "tesseract": 71,
+       "bposd_tuned": 42,
+       "gari_pp": 36,
+       "mwpm_corr": 30,
+       "mwpm": 10,
+       "mwpf": 3,
+       "relay_bp": 1
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.8963730569948186,
+      "median_time_vs_cheapest_good": 1.490149103081971,
+      "fallbacks": 38,
+      "chosen": {
+       "tesseract": 87,
+       "gari_pp": 36,
+       "bposd_tuned": 32,
+       "mwpm": 23,
+       "mwpm_corr": 15
+      }
+     },
+     "Family's best": {
+      "good_enough": 0.8963730569948186,
+      "median_time_vs_cheapest_good": 2.6563782263794447,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 162,
+       "bposd_tuned": 31
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.8704663212435233,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 193
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 3.1187060248061003,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 193
+      }
+     }
+    }
+   },
+   "Bivariate bicycle": {
+    "circuits": 181,
+    "cheapest_accurate_decoder": {
+     "gari_pp": 83,
+     "tesseract": 40,
+     "relay_bp": 30,
+     "bposd_tuned": 14,
+     "gari": 7,
+     "bplsd": 5,
+     "bposd": 1,
+     "belief_find": 1
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.9060773480662984,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "gari_pp": 101,
+       "tesseract": 70,
+       "bposd_tuned": 8,
+       "relay_bp": 1,
+       "gari": 1
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.8453038674033149,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "gari_pp": 112,
+       "tesseract": 60,
+       "bposd_tuned": 8,
+       "relay_bp": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 0.994475138121547,
+      "median_time_vs_cheapest_good": 69.34868809382964,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 181
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.574585635359116,
+      "median_time_vs_cheapest_good": 1.5347077599321615,
+      "fallbacks": 2,
+      "chosen": {
+       "bposd_tuned": 181
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 0.994475138121547,
+      "median_time_vs_cheapest_good": 69.34868809382964,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 181
+      }
+     }
+    }
+   },
+   "Surface": {
+    "circuits": 147,
+    "cheapest_accurate_decoder": {
+     "mwpm": 54,
+     "mwpm_corr": 47,
+     "bposd_tuned": 18,
+     "tesseract": 15,
+     "relay_bp": 5,
+     "gari_pp": 4,
+     "gari": 4
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 323.086767772366,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 114,
+       "bposd_tuned": 22,
+       "mwpm_corr": 11
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 362.46033987144534,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 125,
+       "bposd_tuned": 15,
+       "mwpm_corr": 4,
+       "mwpm": 2,
+       "relay_bp": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 472.14168755414096,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 147
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.8639455782312925,
+      "median_time_vs_cheapest_good": 395.7319800023466,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 147
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 472.14168755414096,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 147
+      }
+     }
+    }
+   },
+   "Heavy-hex": {
+    "circuits": 145,
+    "cheapest_accurate_decoder": {
+     "mwpm": 70,
+     "relay_bp": 44,
+     "bposd_tuned": 23,
+     "tesseract": 6,
+     "mwpm_corr": 2
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.9724137931034482,
+      "median_time_vs_cheapest_good": 5.072278423947329,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 86,
+       "bposd_tuned": 40,
+       "mwpm_corr": 10,
+       "mwpm": 8,
+       "relay_bp": 1
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.9517241379310345,
+      "median_time_vs_cheapest_good": 3.6389811469970375,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 95,
+       "bposd_tuned": 24,
+       "mwpm": 17,
+       "mwpm_corr": 9
+      }
+     },
+     "Family's best": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 125.04934538908634,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 145
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.8551724137931035,
+      "median_time_vs_cheapest_good": 5.417624640741551,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 145
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 125.04934538908634,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 145
+      }
+     }
+    }
+   },
+   "Coprime bivariate bicycle": {
+    "circuits": 131,
+    "cheapest_accurate_decoder": {
+     "bposd_tuned": 53,
+     "relay_bp": 45,
+     "gari_pp": 23,
+     "tesseract": 10
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.9389312977099237,
+      "median_time_vs_cheapest_good": 1.1382237635043697,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 68,
+       "bposd_tuned": 35,
+       "gari_pp": 28
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.9312977099236641,
+      "median_time_vs_cheapest_good": 1.0571320872826722,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 65,
+       "bposd_tuned": 35,
+       "gari_pp": 29,
+       "relay_bp": 2
+      }
+     },
+     "Family's best": {
+      "good_enough": 0.9389312977099237,
+      "median_time_vs_cheapest_good": 2.118982372287293,
+      "fallbacks": 0,
+      "chosen": {
+       "relay_bp": 131
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.6030534351145038,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 131
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 23.127099030788877,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 131
+      }
+     }
+    }
+   },
+   "Color": {
+    "circuits": 122,
+    "cheapest_accurate_decoder": {
+     "tesseract": 65,
+     "bposd_tuned": 38,
+     "gari": 7,
+     "relay_bp": 6,
+     "chromobius": 5,
+     "gari_pp": 1
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 0.9426229508196722,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 5,
+      "chosen": {
+       "tesseract": 76,
+       "bposd_tuned": 40,
+       "mwpm_corr": 3,
+       "mwpm": 2,
+       "relay_bp": 1
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 0.9672131147540983,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 4,
+      "chosen": {
+       "tesseract": 102,
+       "bposd_tuned": 16,
+       "mwpm": 3,
+       "mwpm_corr": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 122
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.4344262295081967,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 122
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 1.0,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 122
+      }
+     }
+    }
+   },
+   "Planar honeycomb": {
+    "circuits": 115,
+    "cheapest_accurate_decoder": {
+     "mwpm": 78,
+     "mwpm_corr": 18,
+     "bposd_tuned": 9,
+     "tesseract": 5,
+     "relay_bp": 5
+    },
+    "policies": {
+     "Matchmaker (accurate)": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 2.2925102176599186,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 43,
+       "mwpm": 26,
+       "mwpm_corr": 23,
+       "bposd_tuned": 17,
+       "relay_bp": 6
+      }
+     },
+     "Matchmaker (cheapest)": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 175.6550973974469,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 67,
+       "mwpm": 28,
+       "bposd_tuned": 16,
+       "mwpm_corr": 3,
+       "relay_bp": 1
+      }
+     },
+     "Family's best": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 482.04248495351567,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 115
+      }
+     },
+     "Always tuned BP-OSD": {
+      "good_enough": 0.8869565217391304,
+      "median_time_vs_cheapest_good": 262.22520012998444,
+      "fallbacks": 0,
+      "chosen": {
+       "bposd_tuned": 115
+      }
+     },
+     "Always Tesseract": {
+      "good_enough": 1.0,
+      "median_time_vs_cheapest_good": 482.04248495351567,
+      "fallbacks": 0,
+      "chosen": {
+       "tesseract": 115
+      }
+     }
+    }
+   }
+  },
+  "reproduction": {
+   "Matchmaker (accurate)": {
+    "reports/metrics.json": [
+     0.9256410256410257,
+     1.2740424214090256,
+     107
+    ],
+    "here": [
+     0.9256410256410257,
+     1.2740424214090256,
+     107
+    ],
+    "match": true
+   },
+   "Matchmaker (cheapest)": {
+    "reports/metrics.json": [
+     0.916923076923077,
+     1.3036518626494455,
+     94
+    ],
+    "here": [
+     0.916923076923077,
+     1.3036518626494455,
+     94
+    ],
+    "match": true
+   },
+   "Family's best": {
+    "fig1_motivation.json": [
+     0.9564102564102565,
+     6.985300379233951
+    ],
+    "here": [
+     0.9564102564102565,
+     6.985300379233951
+    ],
+    "match": true
+   },
+   "Always tuned BP-OSD": {
+    "fig1_motivation.json": [
+     0.7317948717948718,
+     1.1313826887101228
+    ],
+    "here": [
+     0.7317948717948718,
+     1.1313826887101228
+    ],
+    "match": true
+   },
+   "Always Tesseract": {
+    "fig1_motivation.json": [
+     0.9989743589743589,
+     54.630164678537014
+    ],
+    "here": [
+     0.9989743589743589,
+     54.630164678537014
+    ],
+    "match": true
+   }
+  }
+ },
+ "b_held_out_groups": {
+  "note": "GENERALIZATION.md groups use an older 1,810-circuit table (ECCentric 1649beb); OPERATIONS.md uses the current 5,624-circuit table with its own baseline",
+  "generalization": {
+   "code": {
+    "table": "older",
+    "source": "experiments/GENERALIZATION.md",
+    "folds": 10,
+    "regime_correct": 0.95,
+    "ler_median_error": 0.09,
+    "ler_p90_error": 0.5,
+    "time_within_3x": 0.86,
+    "choice_accurate_good_enough": 0.91,
+    "choice_cheapest_good_enough": 0.85
+   },
+   "family": {
+    "table": "older",
+    "source": "experiments/GENERALIZATION.md",
+    "folds": 21,
+    "regime_correct": 0.94,
+    "ler_median_error": 0.11,
+    "ler_p90_error": 0.64,
+    "time_within_3x": 0.83,
+    "choice_accurate_good_enough": 0.91,
+    "choice_cheapest_good_enough": 0.87,
+    "cross_checked": "experiments/generalization/metrics_family.json"
+   },
+   "device": {
+    "table": "older",
+    "source": "experiments/GENERALIZATION.md",
+    "folds": 25,
+    "regime_correct": 0.94,
+    "ler_median_error": 0.07,
+    "ler_p90_error": 0.61,
+    "time_within_3x": 0.88,
+    "choice_accurate_good_enough": 0.92,
+    "choice_cheapest_good_enough": 0.89,
+    "cross_checked": "experiments/generalization/metrics_backend.json"
+   },
+   "noise model": {
+    "table": "older",
+    "source": "experiments/GENERALIZATION.md",
+    "folds": 12,
+    "regime_correct": 0.93,
+    "ler_median_error": 0.09,
+    "ler_p90_error": 0.64,
+    "time_within_3x": 0.87,
+    "choice_accurate_good_enough": 0.91,
+    "choice_cheapest_good_enough": 0.82,
+    "cross_checked": "experiments/generalization/metrics_error_type.json"
+   }
+  },
+  "operations": {
+   "code (current)": {
+    "table": "current",
+    "source": "experiments/OPERATIONS.md",
+    "regime_correct": 0.98,
+    "regime_recall": 0.91,
+    "ler_median_error": 0.1,
+    "ler_p90_error": 0.41,
+    "time_within_3x": 0.94,
+    "choice_accurate_good_enough": 0.92,
+    "choice_cheapest_good_enough": 0.9
+   },
+   "operations": {
+    "table": "current",
+    "source": "experiments/OPERATIONS.md",
+    "regime_correct": 0.96,
+    "regime_recall": 0.63,
+    "ler_median_error": 0.23,
+    "ler_p90_error": 0.8,
+    "time_within_3x": 0.91,
+    "choice_accurate_good_enough": 0.9,
+    "choice_cheapest_good_enough": 0.87,
+    "cross_checked": "experiments/operations/metrics_operations.json"
+   }
+  }
+ },
+ "c_extrapolation": {
+  "note": "older 1,810-circuit table; best-LER median |log10| error in decades; trees alone = evaluate --no-laws",
+  "splits": {
+   "held-out codes": {
+    "source": "experiments/EXTRAPOLATION.md (main table, calibrated)",
+    "trees": 0.09,
+    "laws": 0.09
+   },
+   "largest 20%": {
+    "source": "experiments/EXTRAPOLATION.md (main table, calibrated)",
+    "trees": 0.11,
+    "cross_checked": "experiments/extrapolation/metrics_largest{,_no_laws}.json",
+    "laws": 0.1
+   },
+   "quietest 20%": {
+    "source": "experiments/EXTRAPOLATION.md (main table, calibrated)",
+    "trees": 0.74,
+    "cross_checked": "experiments/extrapolation/metrics_quietest{,_no_laws}.json",
+    "laws": 0.3
+   },
+   "next distance": {
+    "source": "experiments/EXTRAPOLATION.md (main table, calibrated)",
+    "trees": 0.16,
+    "cross_checked": "experiments/extrapolation/metrics_next_distance{,_no_laws}.json",
+    "laws": 0.18
+   },
+   "Apollo held out": {
+    "source": "experiments/EXTRAPOLATION.md (leave-one-device-out, uncalibrated)",
+    "circuits": 108,
+    "trees": 1.27,
+    "laws": 0.47
+   },
+   "external circuits": {
+    "source": "experiments/EXTRAPOLATION.md (circuits from EXTERNAL.md)",
+    "trees": 0.29,
+    "laws": 0.15
+   }
+  }
+ }
+}

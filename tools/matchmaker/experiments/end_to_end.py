@@ -17,7 +17,7 @@ timed out), so that every policy's choice has a measured cost and outcome. Polic
   everything        every decoder that was run (the sweep as it was)
   always <decoder>  one decoder everywhere
   matchmaker        skip the circuit if P(above threshold) > --skip-above, else the recommended decoder
-                    ("accurate", or "cheapest" within 1.25x of the most accurate)
+                    ("accurate", or "cheapest" within 1.5x of the most accurate)
   matchmaker + pilot  qec_matchmaker.runtime.execute: skip only if P(above) > 0.9, pilot the recommended decoder
                     on 100 shots under a time cap (10x its predicted time, at most 30 min), switch decoder if
                     the pilot does not finish, stop if the pilots show the circuit above threshold (pilots

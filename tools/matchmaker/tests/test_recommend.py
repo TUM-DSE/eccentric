@@ -37,8 +37,9 @@ def test_cheapest_within_tolerance(tolerance, decoder):
     assert r.decoder == decoder and r.table.decoder.iloc[0] == decoder
 
 
-def test_cheapest_is_the_default():
-    assert recommend(THREE).decoder == "bposd"
+def test_accurate_is_the_default():
+    assert recommend(THREE).decoder == "tesseract"  # bposd's 1.2x is outside the 1.1x tie
+    assert recommend(THREE, "cheapest").decoder == "bposd"  # within the 1.5x tolerance
 
 
 def test_budget():
@@ -98,8 +99,8 @@ def test_cheapest_needs_confidence_in_the_tolerance():
     # confidence of 0.5 takes it over tesseract
     p = THREE.copy()
     p.loc[p.decoder == "bposd", ["regret_q70", "regret_q80", "regret_q90"]] = 1.5
-    assert recommend(p, "cheapest", confidence=0.5).decoder == "bposd"
-    assert recommend(p, "cheapest").decoder == "tesseract"
+    assert recommend(p, "cheapest", tolerance=1.25, confidence=0.5).decoder == "bposd"
+    assert recommend(p, "cheapest", tolerance=1.25).decoder == "tesseract"
     with pytest.raises(ValueError):
         recommend(p, "cheapest", confidence=0.95)
 

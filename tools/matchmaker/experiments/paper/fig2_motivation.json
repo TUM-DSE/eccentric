@@ -1,0 +1,653 @@
+{
+ "a": {
+  "decoders": {
+   "belief_find": {
+    "circuits": 2697,
+    "measured": 2697,
+    "timeouts": 0,
+    "good": 1002,
+    "good_share": 0.371523915461624,
+    "good_share_of_measured": 0.371523915461624,
+    "ms_median": 496.248361269633,
+    "ms_p10": 3.090126745162472,
+    "ms_p90": 13936.169687747963
+   },
+   "bplsd": {
+    "circuits": 2668,
+    "measured": 2664,
+    "timeouts": 4,
+    "good": 1168,
+    "good_share": 0.43778110944527737,
+    "good_share_of_measured": 0.43843843843843844,
+    "ms_median": 504.4657741274152,
+    "ms_p10": 3.1735369523366295,
+    "ms_p90": 14093.364606618903
+   },
+   "bposd": {
+    "circuits": 3246,
+    "measured": 3240,
+    "timeouts": 6,
+    "good": 1810,
+    "good_share": 0.5576093653727665,
+    "good_share_of_measured": 0.558641975308642,
+    "ms_median": 500.20915530976794,
+    "ms_p10": 2.4777469360722906,
+    "ms_p90": 16318.021423116325
+   },
+   "bposd_tuned": {
+    "circuits": 3087,
+    "measured": 3080,
+    "timeouts": 7,
+    "good": 2246,
+    "good_share": 0.7275672173631357,
+    "good_share_of_measured": 0.7292207792207792,
+    "ms_median": 31.443844920112973,
+    "ms_p10": 0.3022468806543628,
+    "ms_p90": 2174.397620598475
+   },
+   "chromobius": {
+    "circuits": 165,
+    "measured": 165,
+    "timeouts": 0,
+    "good": 37,
+    "good_share": 0.22424242424242424,
+    "good_share_of_measured": 0.22424242424242424,
+    "ms_median": 0.00795461,
+    "ms_p10": 0.0008297968,
+    "ms_p90": 0.06812703999999997
+   },
+   "gari": {
+    "circuits": 3926,
+    "measured": 3926,
+    "timeouts": 0,
+    "good": 1605,
+    "good_share": 0.40881304126337237,
+    "good_share_of_measured": 0.40881304126337237,
+    "ms_median": 16.815329790115356,
+    "ms_p10": 0.06117358390571525,
+    "ms_p90": 1600.3811744848886
+   },
+   "gari_pp": {
+    "circuits": 3898,
+    "measured": 3898,
+    "timeouts": 0,
+    "good": 1626,
+    "good_share": 0.4171369933299128,
+    "good_share_of_measured": 0.4171369933299128,
+    "ms_median": 11.30222225189209,
+    "ms_p10": 0.08583018877082227,
+    "ms_p90": 515.4552315076193
+   },
+   "mwpm": {
+    "circuits": 1428,
+    "measured": 1428,
+    "timeouts": 0,
+    "good": 741,
+    "good_share": 0.5189075630252101,
+    "good_share_of_measured": 0.5189075630252101,
+    "ms_median": 0.00577282,
+    "ms_p10": 0.0003047764,
+    "ms_p90": 0.06686410999999998
+   },
+   "mwpm_corr": {
+    "circuits": 1461,
+    "measured": 1461,
+    "timeouts": 0,
+    "good": 1101,
+    "good_share": 0.7535934291581109,
+    "good_share_of_measured": 0.7535934291581109,
+    "ms_median": 0.0132973,
+    "ms_p10": 0.000707718,
+    "ms_p90": 0.186397
+   },
+   "relay_bp": {
+    "circuits": 3550,
+    "measured": 3550,
+    "timeouts": 0,
+    "good": 2730,
+    "good_share": 0.7690140845070422,
+    "good_share_of_measured": 0.7690140845070422,
+    "ms_median": 59.99588857498844,
+    "ms_p10": 0.38375010187663733,
+    "ms_p90": 3336.4540200708507
+   },
+   "tesseract": {
+    "circuits": 3588,
+    "measured": 3367,
+    "timeouts": 221,
+    "good": 3364,
+    "good_share": 0.9375696767001115,
+    "good_share_of_measured": 0.9991089991089991,
+    "ms_median": 54.0002111026219,
+    "ms_p10": 0.2925825762912599,
+    "ms_p90": 45449.50640439988
+   }
+  },
+  "text": {
+   "circuits": 5116,
+   "left_out": {
+    "mwpf": {
+     "measured": 45,
+     "timeouts": 16,
+     "good": 25
+    }
+   },
+   "ms_per_shot_min": 4.53777e-05,
+   "ms_per_shot_max": 370947.2030416131,
+   "orders_of_magnitude_min_to_max": 9.912469621238024,
+   "orders_of_magnitude_p10_fastest_to_p90_slowest": 8.173547836122074,
+   "orders_of_magnitude_between_medians": 4.94144369037914,
+   "timeouts_all_circuits": {
+    "tesseract": 256,
+    "bposd": 38,
+    "mwpf": 16,
+    "bposd_tuned": 9,
+    "bplsd": 5,
+    "relay_bp": 3,
+    "belief_find": 1
+   },
+   "timeouts_these_circuits": {
+    "tesseract": 221,
+    "mwpf": 16,
+    "bposd_tuned": 7,
+    "bposd": 6,
+    "bplsd": 4
+   },
+   "tesseract_low_statistics_these_circuits": 1214
+  }
+ },
+ "b": {
+  "families": [
+   "Surface",
+   "Balanced product cyclic",
+   "Bivariate bicycle",
+   "Color",
+   "Heavy-hex",
+   "Lift-connected surface",
+   "Coprime bivariate bicycle",
+   "Trivariate bicycle"
+  ],
+  "devices": [
+   "All-to-all",
+   "Heron",
+   "Flamingo",
+   "Loon",
+   "Bicycle",
+   "Willow",
+   "Harvard",
+   "Infleqtion"
+  ],
+  "min_cell": 5,
+  "cells": {
+   "Balanced product cyclic|All-to-all": {
+    "circuits": 61,
+    "winner": "gari_pp",
+    "share": 0.29508196721311475,
+    "shown": true
+   },
+   "Balanced product cyclic|Bicycle": {
+    "circuits": 194,
+    "winner": "relay_bp",
+    "share": 0.29381443298969073,
+    "shown": true
+   },
+   "Balanced product cyclic|Flamingo": {
+    "circuits": 107,
+    "winner": "gari_pp",
+    "share": 0.4672897196261682,
+    "shown": true
+   },
+   "Balanced product cyclic|Harvard": {
+    "circuits": 53,
+    "winner": "tesseract",
+    "share": 0.2641509433962264,
+    "shown": true
+   },
+   "Balanced product cyclic|Heron": {
+    "circuits": 13,
+    "winner": "bposd_tuned",
+    "share": 0.5384615384615384,
+    "shown": true
+   },
+   "Balanced product cyclic|Infleqtion": {
+    "circuits": 76,
+    "winner": "tesseract",
+    "share": 0.23684210526315788,
+    "shown": true
+   },
+   "Balanced product cyclic|Loon": {
+    "circuits": 102,
+    "winner": "gari_pp",
+    "share": 0.35294117647058826,
+    "shown": true
+   },
+   "Balanced product cyclic|Willow": {
+    "circuits": 21,
+    "winner": "relay_bp",
+    "share": 0.5714285714285714,
+    "shown": true
+   },
+   "Bivariate bicycle|All-to-all": {
+    "circuits": 51,
+    "winner": "relay_bp",
+    "share": 0.43137254901960786,
+    "shown": true
+   },
+   "Bivariate bicycle|Bicycle": {
+    "circuits": 122,
+    "winner": "gari_pp",
+    "share": 0.319672131147541,
+    "shown": true
+   },
+   "Bivariate bicycle|Flamingo": {
+    "circuits": 61,
+    "winner": "gari_pp",
+    "share": 0.639344262295082,
+    "shown": true
+   },
+   "Bivariate bicycle|Harvard": {
+    "circuits": 41,
+    "winner": "relay_bp",
+    "share": 0.3170731707317073,
+    "shown": true
+   },
+   "Bivariate bicycle|Heron": {
+    "circuits": 2,
+    "winner": "gari_pp",
+    "share": 1.0,
+    "shown": false
+   },
+   "Bivariate bicycle|Infleqtion": {
+    "circuits": 49,
+    "winner": "relay_bp",
+    "share": 0.42857142857142855,
+    "shown": true
+   },
+   "Bivariate bicycle|Loon": {
+    "circuits": 57,
+    "winner": "gari_pp",
+    "share": 0.43859649122807015,
+    "shown": true
+   },
+   "Bivariate bicycle|Willow": {
+    "circuits": 22,
+    "winner": "gari_pp",
+    "share": 0.4090909090909091,
+    "shown": true
+   },
+   "Color|All-to-all": {
+    "circuits": 25,
+    "winner": "tesseract",
+    "share": 0.36,
+    "shown": true
+   },
+   "Color|Bicycle": {
+    "circuits": 80,
+    "winner": "tesseract",
+    "share": 0.3375,
+    "shown": true
+   },
+   "Color|Flamingo": {
+    "circuits": 110,
+    "winner": "gari_pp",
+    "share": 0.34545454545454546,
+    "shown": true
+   },
+   "Color|Harvard": {
+    "circuits": 48,
+    "winner": "tesseract",
+    "share": 0.4583333333333333,
+    "shown": true
+   },
+   "Color|Heron": {
+    "circuits": 47,
+    "winner": "gari_pp",
+    "share": 0.3404255319148936,
+    "shown": true
+   },
+   "Color|Infleqtion": {
+    "circuits": 52,
+    "winner": "tesseract",
+    "share": 0.5,
+    "shown": true
+   },
+   "Color|Loon": {
+    "circuits": 65,
+    "winner": "gari_pp",
+    "share": 0.4307692307692308,
+    "shown": true
+   },
+   "Color|Willow": {
+    "circuits": 48,
+    "winner": "tesseract",
+    "share": 0.5625,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|All-to-all": {
+    "circuits": 46,
+    "winner": "tesseract",
+    "share": 0.3695652173913043,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|Bicycle": {
+    "circuits": 83,
+    "winner": "relay_bp",
+    "share": 0.39759036144578314,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|Flamingo": {
+    "circuits": 48,
+    "winner": "bposd_tuned",
+    "share": 0.5208333333333334,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|Harvard": {
+    "circuits": 20,
+    "winner": "relay_bp",
+    "share": 0.6,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|Heron": {
+    "circuits": 4,
+    "winner": "gari_pp",
+    "share": 0.5,
+    "shown": false
+   },
+   "Coprime bivariate bicycle|Infleqtion": {
+    "circuits": 30,
+    "winner": "relay_bp",
+    "share": 0.4,
+    "shown": true
+   },
+   "Coprime bivariate bicycle|Loon": {
+    "circuits": 45,
+    "winner": "bposd_tuned",
+    "share": 0.5111111111111111,
+    "shown": true
+   },
+   "Heavy-hex|All-to-all": {
+    "circuits": 26,
+    "winner": "mwpm",
+    "share": 0.3076923076923077,
+    "shown": true
+   },
+   "Heavy-hex|Bicycle": {
+    "circuits": 79,
+    "winner": "mwpm",
+    "share": 0.379746835443038,
+    "shown": true
+   },
+   "Heavy-hex|Flamingo": {
+    "circuits": 110,
+    "winner": "mwpm",
+    "share": 0.38181818181818183,
+    "shown": true
+   },
+   "Heavy-hex|Harvard": {
+    "circuits": 48,
+    "winner": "relay_bp",
+    "share": 0.3333333333333333,
+    "shown": true
+   },
+   "Heavy-hex|Heron": {
+    "circuits": 45,
+    "winner": "mwpm",
+    "share": 0.37777777777777777,
+    "shown": true
+   },
+   "Heavy-hex|Infleqtion": {
+    "circuits": 53,
+    "winner": "mwpm",
+    "share": 0.32075471698113206,
+    "shown": true
+   },
+   "Heavy-hex|Loon": {
+    "circuits": 65,
+    "winner": "mwpm",
+    "share": 0.4153846153846154,
+    "shown": true
+   },
+   "Heavy-hex|Willow": {
+    "circuits": 48,
+    "winner": "mwpm",
+    "share": 0.3333333333333333,
+    "shown": true
+   },
+   "Lift-connected surface|All-to-all": {
+    "circuits": 48,
+    "winner": "tesseract",
+    "share": 0.625,
+    "shown": true
+   },
+   "Lift-connected surface|Bicycle": {
+    "circuits": 93,
+    "winner": "bposd_tuned",
+    "share": 0.7849462365591398,
+    "shown": true
+   },
+   "Lift-connected surface|Flamingo": {
+    "circuits": 82,
+    "winner": "bposd_tuned",
+    "share": 0.7195121951219512,
+    "shown": true
+   },
+   "Lift-connected surface|Harvard": {
+    "circuits": 29,
+    "winner": "tesseract",
+    "share": 0.4827586206896552,
+    "shown": true
+   },
+   "Lift-connected surface|Heron": {
+    "circuits": 9,
+    "winner": "bposd_tuned",
+    "share": 0.7777777777777778,
+    "shown": true
+   },
+   "Lift-connected surface|Infleqtion": {
+    "circuits": 36,
+    "winner": "bposd_tuned",
+    "share": 0.4444444444444444,
+    "shown": true
+   },
+   "Lift-connected surface|Loon": {
+    "circuits": 64,
+    "winner": "bposd_tuned",
+    "share": 0.734375,
+    "shown": true
+   },
+   "Surface|All-to-all": {
+    "circuits": 45,
+    "winner": "mwpm",
+    "share": 0.4222222222222222,
+    "shown": true
+   },
+   "Surface|Bicycle": {
+    "circuits": 84,
+    "winner": "mwpm",
+    "share": 0.2976190476190476,
+    "shown": true
+   },
+   "Surface|Flamingo": {
+    "circuits": 141,
+    "winner": "mwpm",
+    "share": 0.3262411347517731,
+    "shown": true
+   },
+   "Surface|Harvard": {
+    "circuits": 64,
+    "winner": "mwpm_corr",
+    "share": 0.390625,
+    "shown": true
+   },
+   "Surface|Heron": {
+    "circuits": 48,
+    "winner": "mwpm",
+    "share": 0.2916666666666667,
+    "shown": true
+   },
+   "Surface|Infleqtion": {
+    "circuits": 65,
+    "winner": "mwpm",
+    "share": 0.3384615384615385,
+    "shown": true
+   },
+   "Surface|Loon": {
+    "circuits": 77,
+    "winner": "mwpm_corr",
+    "share": 0.33766233766233766,
+    "shown": true
+   },
+   "Surface|Willow": {
+    "circuits": 76,
+    "winner": "mwpm_corr",
+    "share": 0.42105263157894735,
+    "shown": true
+   },
+   "Trivariate bicycle|All-to-all": {
+    "circuits": 30,
+    "winner": "bposd_tuned",
+    "share": 0.3333333333333333,
+    "shown": true
+   },
+   "Trivariate bicycle|Bicycle": {
+    "circuits": 61,
+    "winner": "relay_bp",
+    "share": 0.3770491803278688,
+    "shown": true
+   },
+   "Trivariate bicycle|Flamingo": {
+    "circuits": 43,
+    "winner": "bposd_tuned",
+    "share": 0.4883720930232558,
+    "shown": true
+   },
+   "Trivariate bicycle|Harvard": {
+    "circuits": 22,
+    "winner": "relay_bp",
+    "share": 0.5,
+    "shown": true
+   },
+   "Trivariate bicycle|Heron": {
+    "circuits": 4,
+    "winner": "gari_pp",
+    "share": 0.5,
+    "shown": false
+   },
+   "Trivariate bicycle|Infleqtion": {
+    "circuits": 22,
+    "winner": "relay_bp",
+    "share": 0.5,
+    "shown": true
+   },
+   "Trivariate bicycle|Loon": {
+    "circuits": 40,
+    "winner": "relay_bp",
+    "share": 0.45,
+    "shown": true
+   }
+  },
+  "text": {
+   "circuits": 5116,
+   "circuits_shown": 3430,
+   "cells_shown": 58,
+   "families_where_winner_changes": 8,
+   "families": 8,
+   "distinct_winners_shown": [
+    "bposd_tuned",
+    "gari_pp",
+    "mwpm",
+    "mwpm_corr",
+    "relay_bp",
+    "tesseract"
+   ],
+   "winners_per_family": {
+    "Surface": [
+     "mwpm",
+     "mwpm_corr"
+    ],
+    "Balanced product cyclic": [
+     "bposd_tuned",
+     "gari_pp",
+     "relay_bp",
+     "tesseract"
+    ],
+    "Bivariate bicycle": [
+     "gari_pp",
+     "relay_bp"
+    ],
+    "Color": [
+     "gari_pp",
+     "tesseract"
+    ],
+    "Heavy-hex": [
+     "mwpm",
+     "relay_bp"
+    ],
+    "Lift-connected surface": [
+     "bposd_tuned",
+     "tesseract"
+    ],
+    "Coprime bivariate bicycle": [
+     "bposd_tuned",
+     "relay_bp",
+     "tesseract"
+    ],
+    "Trivariate bicycle": [
+     "bposd_tuned",
+     "relay_bp"
+    ]
+   },
+   "cell_share_median": 0.40454545454545454,
+   "family_modal_winner_share_all_families": 0.39308053166536355,
+   "family_modal_winner_share_shown_families": 0.349862258953168,
+   "winner_counts_all_circuits": {
+    "gari_pp": 1002,
+    "bposd_tuned": 887,
+    "relay_bp": 847,
+    "tesseract": 769,
+    "mwpm": 741,
+    "mwpm_corr": 409,
+    "gari": 341,
+    "bposd": 54,
+    "chromobius": 37,
+    "bplsd": 18,
+    "belief_find": 11
+   }
+  }
+ },
+ "c": {
+  "hours": {
+   "Everything": {
+    "total": 19820.787266844156,
+    "needed": 2408.2465133745973,
+    "not_needed_below": 10315.760857143865,
+    "above": 7096.779896325693
+   },
+   "Always Tesseract": {
+    "total": 8546.14735930264,
+    "needed": 1736.9093703151411,
+    "not_needed_below": 2187.0021325077614,
+    "above": 4622.235856479738
+   },
+   "Oracle": {
+    "total": 2408.2465133745973,
+    "needed": 2408.2465133745973,
+    "not_needed_below": 0.0,
+    "above": 0.0
+   }
+  },
+  "text": {
+   "circuits": 3146,
+   "circuits_below": 2338,
+   "circuits_above": 808,
+   "everything_hours": 19820.787266844156,
+   "everything_above_share": 0.3580473268181963,
+   "everything_not_needed_share": 0.8784989475466968,
+   "oracle_share_of_sweep": 0.12150105245330327,
+   "tesseract_share_of_sweep": 0.43117093404248763,
+   "tesseract_above_share_of_its_hours": 0.5408560913062596,
+   "tesseract_good_below": 0.9061930783242259,
+   "circuits_where_tesseract_is_cheapest_accurate": 332
+  }
+ }
+}

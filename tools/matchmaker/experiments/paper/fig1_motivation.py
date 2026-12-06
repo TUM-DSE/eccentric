@@ -7,13 +7,15 @@ on a circuit falls back to BP-OSD. Fixed policies are computed here from data/da
 come from reports/metrics.json (10-fold GroupKFold over codes, so every circuit's code is unseen).
 
     python experiments/paper/fig1_motivation.py      # writes fig1_motivation.{pdf,png} and .json next to this file
+                                                      # (and copies the PDF to the paper's figures/)
 """
 import json
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+
+from _style import BASELINE, BETTER, COL, INK, INK2, MATCHMAKER, apply, plt, save
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
@@ -80,39 +82,40 @@ def points():
 
 
 def draw(pts, n, codes):
-    ink, ink2, muted, grid, accent = "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#2a78d6"
-    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Inter", "Helvetica Neue", "Arial", "DejaVu Sans"],
-                         "font.size": 8, "axes.edgecolor": "#c3c2b7", "axes.labelcolor": ink2, "xtick.color": ink2,
-                         "ytick.color": ink2, "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42})
-    fig, ax = plt.subplots(figsize=(3.4, 2.35))
-    ax.grid(True, color=grid, lw=0.6)
-    ax.set_axisbelow(True)
+    """Single column (3.33 in), drawn at final size so LaTeX does not rescale it"""
+    apply()
+    fig, ax = plt.subplots(figsize=(COL, 2.3))
     ylo, yhi = 45, 108
     # shaded: at least 90% accurate within 2.5x of the cheapest accurate decoder
-    ax.axvspan(0.85, 2.5, ymin=(90 - ylo) / (yhi - ylo), ymax=1, color=accent, alpha=0.07, lw=0)
-    # label offsets (points) chosen to avoid collisions
-    place = {"Always BP-OSD": (5, 0, "left"), "Always tuned BP-OSD": (5, 5, "left"),
-             "Always Relay-BP": (5, -4, "left"), "Always Tesseract": (0, -8, "center"),
-             "Rule of thumb": (5, -6, "left"), "Family's best": (5, -1, "left"),
-             "Matchmaker (accurate)": (4, 8, "left"), "Matchmaker (cheapest)": (5, -7, "left")}
+    ax.axvspan(0.85, 2.5, ymin=(90 - ylo) / (yhi - ylo), ymax=1, color=MATCHMAKER, alpha=0.08, lw=0)
+    # label offsets (points) chosen to avoid collisions at the final size
+    place = {"Always BP-OSD": (4, 0, "left"), "Always tuned BP-OSD": (3, 5.5, "left"),
+             "Always Relay-BP": (4, -4, "left"), "Always Tesseract": (0, -7, "center"),
+             "Rule of thumb": (4, -5, "left"), "Family's best": (4, -1, "left"),
+             "Matchmaker (accurate)": (3, 11, "left"), "Matchmaker (cheapest)": (4, -6, "left")}
     for name, (g, t) in pts.items():
         mm = name.startswith("Matchmaker")
-        ax.scatter(t, 100 * g, s=34 if mm else 22, color=accent if mm else muted, edgecolor="white", lw=1, zorder=3)
+        ax.scatter(t, 100 * g, s=26 if mm else 16, color=MATCHMAKER if mm else BASELINE, edgecolor="white",
+                   lw=0.8, zorder=3)
         dx, dy, ha = place[name]
         ax.annotate(name, (t, 100 * g), xytext=(dx, dy), textcoords="offset points", ha=ha, va="center",
-                    fontsize=7, color=ink if mm else ink2, fontweight="semibold" if mm else "normal")
-    ax.scatter(1, 100, marker="*", s=60, color=ink, zorder=3)
-    ax.annotate("ideal", (1, 100), xytext=(-5, 0), textcoords="offset points", ha="right", va="center", fontsize=7, color=ink)
+                    fontsize=6.5, color=INK if mm else INK2, fontweight="bold" if mm else "normal")
+    ax.scatter(1, 100, marker="*", s=40, color=INK, lw=0, zorder=3)
+    ax.annotate("Ideal", (1, 100), xytext=(0, 5.5), textcoords="offset points", ha="center", va="center",
+                fontsize=6.5, color=INK)
     ax.set_xscale("log")
     ax.set_xlim(0.6, 120)
     ax.set_ylim(ylo, yhi)
     ax.set_yticks(range(50, 101, 10))
     ax.set_xticks([1, 3, 10, 30, 100], ["1×", "3×", "10×", "30×", "100×"])
+    ax.minorticks_off()
     ax.set_xlabel("Median decode time vs. cheapest accurate decoder")
     ax.set_ylabel("Circuits decoded accurately (%)")
-    fig.tight_layout(pad=0.3)
-    for ext in ("pdf", "png"):
-        fig.savefig(OUT / f"fig1_motivation.{ext}", dpi=300)
+    for x, which in ((0.27, "higher"), (0.73, "left")):
+        ax.text(x, 1.02, {"higher": "Higher is better ↑", "left": "Lower is better ←"}[which],
+                transform=ax.transAxes, ha="center", va="bottom", fontweight="bold", color=BETTER, fontsize=6)
+    fig.subplots_adjust(left=0.115, right=0.985, bottom=0.155, top=0.925)
+    save(fig, "fig1_motivation")
     (OUT / "fig1_motivation.json").write_text(json.dumps(
         {"circuits": n, "codes": codes, "points": {k: {"good_enough": g, "median_time_vs_cheapest_good": t}
                                                    for k, (g, t) in pts.items()}}, indent=1))

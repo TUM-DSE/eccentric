@@ -1,76 +1,95 @@
 # Matchmaker evaluation
 
-Extrapolation: the largest 20% of circuits (detectors) held out and predicted from the rest; scores on the 358 held-out circuits (1212 decodes). Errors are in decades (|log10 error|). Intervals [q10, q90] conformalized within each fold. Training options: {'parametric': False}.
+Extrapolation: the largest 20% of circuits (detectors) held out and predicted from the rest; scores on the 1108 held-out circuits (6889 decodes). Errors are in decades (|log10 error|). Intervals [q10, q90] conformalized within each fold. Training options: {'parametric': False}.
 
 ## Regime (above threshold: best LER > 0.5)
 
 | circuits | above (base rate) | accuracy | recall | precision |
 |---|---|---|---|---|
-| 358 | 43% | 93% | 95% | 90% |
+| 1105 | 23% | 93% | 72% | 99% |
+
+## Applicability of decoders that refuse circuits (rule from the detector types, else learned)
+
+| decoder | circuits | refused | accuracy | refusals caught | wrongly refused |
+|---|---|---|---|---|---|
+| gari | 911 | 141 | 100% | 100% | 0% |
 
 ## Best LER (circuits whose best decode is measured)
 
 | circuits | median error | p90 error | Spearman | in [q10, q90] |
 |---|---|---|---|---|
-| 245 | 0.11 | 0.60 | 0.91 | 87% |
+| 491 | 0.25 | 0.78 | 0.92 | 88% |
 
 ## Regret (a decoder's LER over the best measured)
 
-845 measured decodes: median error 0.04, p90 0.40.
+4180 measured decodes: median error 0.08, p90 0.40.
 
 ## Time per shot
 
 | decoder | decodes | median error | p90 error | within 3x | Spearman | in [q10, q90] |
 |---|---|---|---|---|---|---|
-| all | 1112 | 0.26 | 0.83 | 74% | 0.96 | 64% |
-| mwpm | 46 | 0.15 | 0.68 | 85% | 0.90 | 80% |
-| bposd | 319 | 0.28 | 0.81 | 71% | 0.95 | 56% |
-| bplsd | 151 | 0.32 | 0.68 | 74% | 0.96 | 54% |
-| belief_find | 201 | 0.29 | 0.68 | 79% | 0.94 | 53% |
-| relay_bp | 268 | 0.21 | 1.25 | 74% | 0.88 | 78% |
-| tesseract | 127 | 0.29 | 0.79 | 73% | 0.96 | 80% |
+| all | 6491 | 0.21 | 0.63 | 82% | 0.97 | 73% |
+| mwpm | 244 | 0.10 | 0.29 | 98% | 0.94 | 90% |
+| mwpm_corr | 279 | 0.09 | 0.25 | 98% | 0.96 | 89% |
+| bposd | 816 | 0.23 | 0.63 | 81% | 0.95 | 71% |
+| bposd_tuned | 637 | 0.25 | 0.77 | 75% | 0.93 | 56% |
+| bplsd | 626 | 0.21 | 0.66 | 81% | 0.95 | 68% |
+| belief_find | 624 | 0.22 | 0.69 | 81% | 0.95 | 64% |
+| relay_bp | 875 | 0.20 | 0.57 | 84% | 0.95 | 74% |
+| tesseract | 845 | 0.30 | 0.67 | 73% | 0.96 | 77% |
+| chromobius | 5 | 0.08 | 0.24 | 100% | 0.90 | 80% |
+| gari | 770 | 0.23 | 0.65 | 79% | 0.96 | 74% |
+| gari_pp | 770 | 0.17 | 0.50 | 89% | 0.96 | 80% |
 
-Timed-out decodes: 10, predicted median above their bound for 10%. Decodes without a prediction (decoder not in the fold's training): 0.
+Timed-out decodes: 209, predicted median above their bound for 23%. Decodes without a prediction (decoder not in the fold's training): 0.
 
 ## Decoder choice
 
-On 223 held-out circuits with at least two measured decoders. Good enough: not significantly worse than the best; regret: LER over the best's; time: over the cheapest good-enough decoder's; fallbacks: choices not run on the circuit, scored as BP-OSD.
+On 866 held-out circuits with at least two measured decoders. Good enough: not significantly worse than the best; regret: LER over the best's; time: over the cheapest good-enough decoder's; fallbacks: choices not run on the circuit, scored as BP-OSD.
 
 | policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
 |---|---|---|---|---|---|
-| recommend, accurate | 74% | 1.00 | 1.67 | 1.00 | 59 |
-| recommend, cheapest | 72% | 1.00 | 1.72 | 1.00 | 39 |
-| always bposd | 83% | 1.00 | 1.48 | 2.70 | 40 |
-| always tesseract | 93% | 1.00 | 1.03 | 2.70 | 167 |
+| recommend, accurate | 87% | 1.00 | 1.28 | 1.00 | 494 |
+| recommend, cheapest | 85% | 1.00 | 1.47 | 1.00 | 481 |
+| always bposd | 80% | 1.00 | 1.87 | 2.43 | 379 |
+| always tesseract | 91% | 1.00 | 1.17 | 2.08 | 605 |
 
-On the 36 of them on which all of belief_find, bplsd, bposd, relay_bp, tesseract were measured, so that no choice falls back:
+On the 154 of them on which all of belief_find, bplsd, bposd, relay_bp, tesseract were measured, so that every fixed policy is scored without falling back (a recommendation of another decoder can still fall back):
 
-| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough |
-|---|---|---|---|---|
-| recommend, accurate | 69% | 1.01 | 1.77 | 1.00 |
-| recommend, cheapest | 58% | 1.01 | 2.98 | 1.00 |
-| always bposd | 58% | 1.01 | 1.61 | 2.21 |
-| always tesseract | 97% | 1.00 | 1.01 | 7.95 |
+| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
+|---|---|---|---|---|---|
+| recommend, accurate | 86% | 1.00 | 1.14 | 1.00 | 6 |
+| recommend, cheapest | 84% | 1.01 | 1.17 | 1.00 | 6 |
+| always bposd | 58% | 1.04 | 2.74 | 23.82 | 0 |
+| always tesseract | 99% | 1.00 | 1.01 | 79.62 | 0 |
 
-Chosen by recommend, accurate: relay_bp 132, tesseract 74, mwpm 17.
-Chosen by recommend, cheapest: relay_bp 132, tesseract 42, bposd 26, mwpm 23.
+Chosen by recommend, accurate: tesseract 619, gari_pp 165, mwpm 34, relay_bp 20, bposd_tuned 15, mwpm_corr 11, chromobius 1, gari 1.
+Chosen by recommend, cheapest: tesseract 590, gari_pp 200, mwpm 36, bposd_tuned 29, chromobius 6, mwpm_corr 3, relay_bp 2.
+
+Measured decodes that `applicable()` rules out, so never recommended: mwpm_corr 27.
 
 ## Per held-out code family (worst LER first)
 
 | held out | circuits | above threshold | regime correct | LER median error | LER p90 error | time within 3x | choice good enough (accurate) |
 |---|---|---|---|---|---|---|---|
-| Color | 13 | 8% | 92% | 0.44 | 0.70 | 70% | n/a |
-| Mitten | 3 | 100% | 100% | 0.41 | 0.41 | 33% | 100% |
-| Generalized bicycle | 2 | 100% | 100% | 0.41 | 0.41 | 62% | 100% |
-| Concatenated Steane | 3 | 0% | 100% | 0.31 | 0.31 | 50% | n/a |
-| Planar honeycomb | 2 | 0% | 50% | 0.18 | 0.18 | 100% | 100% |
-| Heavy-hex | 15 | 7% | 93% | 0.18 | 0.52 | 77% | n/a |
-| Honeycomb | 2 | 0% | 100% | 0.17 | 0.17 | 100% | 100% |
-| Semi-hyperbolic Floquet | 25 | 28% | 100% | 0.17 | 1.01 | 82% | 69% |
-| Lift-connected surface | 6 | 83% | 67% | 0.14 | 0.20 | 83% | 17% |
-| Hyperbolic Floquet | 13 | 69% | 100% | 0.13 | 0.30 | 88% | 82% |
-| Surface | 19 | 0% | 100% | 0.11 | 0.32 | 50% | 100% |
-| Bivariate bicycle | 116 | 43% | 92% | 0.09 | 1.75 | 64% | 73% |
-| Bacon-Shor | 13 | 54% | 69% | 0.08 | 0.09 | 75% | n/a |
-| Hypergraph product | 22 | 73% | 95% | 0.07 | 0.23 | 84% | 84% |
-| Balanced product cyclic | 104 | 51% | 95% | 0.04 | 0.26 | 82% | 71% |
+| Lattice surgery | 57 | 5% | 96% | 0.65 | 1.38 | 84% | 100% |
+| Heavy-hex | 102 | 1% | 99% | 0.45 | 0.91 | 81% | 86% |
+| Generalized bicycle | 2 | 100% | 100% | 0.39 | 0.39 | 64% | 100% |
+| Coprime bivariate bicycle | 55 | 33% | 91% | 0.36 | 0.58 | 86% | 84% |
+| Mitten | 3 | 100% | 100% | 0.35 | 0.37 | 71% | 100% |
+| Concatenated Steane | 3 | 0% | 100% | 0.31 | 0.31 | 18% | 100% |
+| Lift-connected surface | 54 | 26% | 94% | 0.31 | 0.50 | 92% | 84% |
+| Quantum Golay | 3 | 33% | 100% | 0.31 | 0.35 | 100% | 100% |
+| Surface | 109 | 0% | 100% | 0.26 | 1.08 | 85% | 92% |
+| Hyperbolic Floquet | 13 | 69% | 77% | 0.25 | 0.37 | 92% | 100% |
+| Many-hypercube | 2 | 100% | 100% | 0.25 | 0.25 | 93% | 100% |
+| Balanced product cyclic | 227 | 41% | 86% | 0.23 | 0.48 | 89% | 87% |
+| Color | 29 | 0% | 100% | 0.22 | 0.41 | 74% | 65% |
+| Trivariate bicycle | 61 | 15% | 100% | 0.20 | 0.55 | 75% | 92% |
+| Bivariate bicycle | 285 | 28% | 91% | 0.20 | 0.74 | 71% | 88% |
+| Planar honeycomb | 26 | 0% | 100% | 0.17 | 0.29 | 95% | 95% |
+| Semi-hyperbolic Floquet | 25 | 28% | 96% | 0.17 | 0.53 | 89% | 50% |
+| Hypergraph product | 30 | 53% | 93% | 0.15 | 0.40 | 88% | 84% |
+| Honeycomb | 2 | 0% | 100% | 0.04 | 0.07 | 100% | 100% |
+| Bacon-Shor | 18 | 6% | 94% | 0.02 | 0.19 | 75% | 100% |
+| XZZX surface | 2 | 0% | 100% | n/a | n/a | 100% | 0% |

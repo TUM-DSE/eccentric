@@ -123,7 +123,7 @@ training range; predictions name the features of a circuit outside it (`outside_
 
 Objectives: `accurate` (lowest predicted LER; decoders within `tie` (default 1.1×, `TIE`) of it are tied and the
 fastest wins, since the models do not resolve smaller differences), `cheapest` (cheapest decoder whose predicted LER is
-within `tolerance` (default 1.25×) of the best predicted), `budget` (lowest predicted LER with
+within `tolerance` (default 1.5×, `TOLERANCE`; at 80% confidence by the regret quantiles) of the best predicted), `budget` (lowest predicted LER with
 `ms_q50 <= budget_ms`; with `rounds`, or `objective="budget_per_round"`, `ms_q50 / rounds` is compared).
 Ties go to the faster decoder. Only applicable decoders, and only those with `ms_q50 <= max_ms` (default
 `MAX_MS` = 108,000 ms, `models.timeout_bound_ms(3 * 3600)`: predicted not to finish a first batch of 100 shots

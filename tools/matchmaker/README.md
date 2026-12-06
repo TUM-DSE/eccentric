@@ -25,7 +25,7 @@ Matchmaker itself needs only Stim, NumPy, pandas and scikit-learn, not the rest 
 $ qec-matchmaker advise surface_d5_p0.001.stim --distance 5
 above threshold: 0%
 logical error rate (best decoder): 1.00e-04 (80% interval 5.5e-05 - 3.2e-04)
-recommended decoder: tesseract (cheapest (0.556 ms per shot) of the decoders predicted within 1.25x of the lowest LER (0.0001); its predicted LER is 0.0001)
+recommended decoder: tesseract (lowest predicted LER (0.0001; 0.556 ms per shot))
 
     decoder  applicable      LER  ms/shot
        mwpm        True 0.000183  0.00685
@@ -51,8 +51,8 @@ advice.expected_cost(errors=100)   # shots and core-hours per decoder
 
 | Option | |
 |---|---|
-| `--objective cheapest` (default) | the cheapest decoder predicted within 1.25× of the most accurate, with 80% confidence |
-| `--objective accurate` | the decoder with the lowest predicted logical error rate (within 1.1×, a tie: the fastest of the tied decoders) |
+| `--objective cheapest [--tolerance 1.5]` | the cheapest decoder predicted within 1.5× of the most accurate, with 80% confidence: trades accuracy for time along one curve ([experiments/results/objective_sweep.csv](experiments/results/objective_sweep.csv): 82% good enough at 1.8× the cheapest good decoder's time, against 93% at 4.5× for accurate; geometric means on held-out codes) |
+| `--objective accurate` (default) | the decoder with the lowest predicted logical error rate (within 1.1×, a tie: the fastest of the tied decoders) |
 | `--objective budget --budget-ms 1 [--per-round]` | the most accurate decoder within a time budget |
 | `--distance 11` | the code distance, if you know it: below threshold, LER predictions that follow the distance scaling |
 | `--gpu` | a GPU is available: predict and recommend ECCentric's GPU decoders where they exist ([experiments/gpu](experiments/gpu/README.md)) |

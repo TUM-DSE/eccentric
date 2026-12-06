@@ -153,10 +153,10 @@ def main(argv=None):
 
     p = sub.add_parser("advise", help="predict how decoding will go and recommend a decoder")
     p.add_argument("input", help=".stim circuit, .dem, or decoder-bench .h5 trace")
-    p.add_argument("--objective", choices=["accurate", "cheapest", "budget"], default="cheapest")
+    p.add_argument("--objective", choices=["accurate", "cheapest", "budget"], default="accurate")
     p.add_argument("--budget-ms", type=float, help="time per shot (or per round, with --per-round) for --objective budget")
     p.add_argument("--per-round", action="store_true")
-    p.add_argument("--tolerance", type=float, default=1.25, help="LER slack of --objective cheapest")
+    p.add_argument("--tolerance", type=float, default=1.5, help="LER slack of --objective cheapest")
     p.add_argument("--max-ms", type=float, help="leave out decoders predicted slower than this per shot (default "
                    "108000: predicted not to finish 100 shots in 3 hours; 0: no limit)")
     p.add_argument("--distance", type=float, help="the code's distance, if known: below threshold, the LER prediction then "
