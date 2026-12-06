@@ -168,22 +168,21 @@
   "circuits": 5116,
   "policies": {
    "recommend, accurate": {
-    "good_enough": 0.9141907740422205,
+    "good_enough": 0.9001172791243158,
     "median_regret": 1.0,
-    "p90_regret": 1.165886050528176,
-    "median_time_vs_cheapest_good": 1.7459770448277858,
-    "fallbacks": 1511,
+    "p90_regret": 1.246734349391693,
+    "median_time_vs_cheapest_good": 1.0810688165752462,
+    "fallbacks": 1549,
     "chosen": {
-     "tesseract": 3893,
-     "gari_pp": 597,
-     "bposd_tuned": 373,
-     "mwpm": 147,
-     "relay_bp": 86,
-     "mwpm_corr": 11,
-     "belief_find": 3,
-     "mwpf": 3,
-     "bposd": 2,
-     "bplsd": 1
+     "tesseract": 3094,
+     "bposd_tuned": 681,
+     "gari_pp": 645,
+     "mwpm": 304,
+     "mwpm_corr": 253,
+     "relay_bp": 126,
+     "mwpf": 7,
+     "gari": 5,
+     "bposd": 1
     }
    },
    "recommend, cheapest": {
@@ -235,19 +234,20 @@
    "circuits": 1950,
    "policies": {
     "recommend, accurate": {
-     "good_enough": 0.9512820512820512,
+     "good_enough": 0.9256410256410257,
      "median_regret": 1.0,
-     "p90_regret": 1.0630017381462469,
-     "median_time_vs_cheapest_good": 1.879585469373658,
-     "fallbacks": 49,
+     "p90_regret": 1.1486193780668392,
+     "median_time_vs_cheapest_good": 1.2740424214090256,
+     "fallbacks": 107,
      "chosen": {
-      "tesseract": 1252,
-      "gari_pp": 340,
-      "bposd_tuned": 240,
-      "mwpm": 112,
-      "mwpm_corr": 3,
-      "relay_bp": 2,
-      "mwpf": 1
+      "tesseract": 911,
+      "bposd_tuned": 379,
+      "gari_pp": 348,
+      "mwpm": 168,
+      "mwpm_corr": 113,
+      "relay_bp": 25,
+      "mwpf": 4,
+      "gari": 2
      }
     },
     "recommend, cheapest": {

@@ -1,46 +1,10 @@
 {
  "accurate": {
   "circuits": 5624,
-  "recommends_a_gpu_decoder": 5306,
-  "same_algorithm_on_the_gpu": 66,
-  "different_algorithm": 5240,
+  "recommends_a_gpu_decoder": 5268,
+  "same_algorithm_on_the_gpu": 89,
+  "different_algorithm": 5179,
   "different_algorithm_examples": [
-   "bplsd -> tcbp_jobs_sc_gpu",
-   "bposd -> tcbp_jobs_sc_gpu",
-   "bposd_tuned -> relay_bp_gpu",
-   "bposd_tuned -> tcbp_jobs_sc_gpu",
-   "gari -> tcbp_jobs_sc_gpu",
-   "gari_pp -> relay_bp_gpu",
-   "gari_pp -> tcbp_jobs_sc_gpu",
-   "mwpf -> tcbp_jobs_sc_gpu",
-   "mwpm -> relay_bp_gpu",
-   "mwpm_corr -> tcbp_jobs_sc_gpu",
-   "relay_bp -> tcbp_jobs_sc_gpu",
-   "tesseract -> tcbp_jobs_sc_gpu"
-  ],
-  "speedup_where_gpu_chosen_median": 583.1876244409143,
-  "speedup_where_gpu_chosen_p10_p90": [
-   15.17567836507606,
-   36085.754850354686
-  ],
-  "gpu_choices": {
-   "bposd_tuned_gpu": 65,
-   "relay_bp_gpu": 14,
-   "tcbp_jobs_sc_gpu": 5227
-  },
-  "cpu_choices_kept": {
-   "mwpm": 150,
-   "mwpm_corr": 14,
-   "tesseract": 154
-  }
- },
- "cheapest": {
-  "circuits": 5624,
-  "recommends_a_gpu_decoder": 5084,
-  "same_algorithm_on_the_gpu": 77,
-  "different_algorithm": 5009,
-  "different_algorithm_examples": [
-   "bposd_tuned -> bplsd_gpu",
    "bposd_tuned -> relay_bp_gpu",
    "bposd_tuned -> tcbp_jobs_sc_gpu",
    "chromobius -> tcbp_jobs_sc_gpu",
@@ -51,25 +15,61 @@
    "mwpf -> tcbp_jobs_sc_gpu",
    "mwpm -> relay_bp_gpu",
    "mwpm -> tcbp_jobs_sc_gpu",
-   "mwpm_corr -> mwpm"
+   "mwpm_corr -> relay_bp_gpu",
+   "mwpm_corr -> tcbp_jobs_sc_gpu"
   ],
-  "speedup_where_gpu_chosen_median": 433.02971081992973,
+  "speedup_where_gpu_chosen_median": 444.06773109206586,
   "speedup_where_gpu_chosen_p10_p90": [
-   13.255415757145217,
-   17866.8081894592
+   8.71394234643758,
+   21844.499963550057
   ],
   "gpu_choices": {
-   "bplsd_gpu": 1,
-   "bposd_tuned_gpu": 16,
-   "relay_bp_gpu": 256,
-   "tcbp_jobs_sc_gpu": 4811
+   "bposd_tuned_gpu": 38,
+   "relay_bp_gpu": 335,
+   "tcbp_jobs_sc_gpu": 4895
   },
   "cpu_choices_kept": {
-   "chromobius": 31,
-   "mwpf": 4,
-   "mwpm": 352,
-   "mwpm_corr": 30,
-   "tesseract": 123
+   "chromobius": 7,
+   "mwpm": 267,
+   "mwpm_corr": 79,
+   "tesseract": 3
+  }
+ },
+ "cheapest": {
+  "circuits": 5624,
+  "recommends_a_gpu_decoder": 4776,
+  "same_algorithm_on_the_gpu": 80,
+  "different_algorithm": 5041,
+  "different_algorithm_examples": [
+   "bposd_tuned -> relay_bp_gpu",
+   "bposd_tuned -> tcbp_jobs_sc_gpu",
+   "chromobius -> tcbp_jobs_sc_gpu",
+   "gari -> tcbp_jobs_sc_gpu",
+   "gari_pp -> relay_bp_gpu",
+   "gari_pp -> tcbp_jobs_sc_gpu",
+   "mwpf -> tcbp_jobs_sc_gpu",
+   "mwpm -> mwpm_corr",
+   "mwpm -> relay_bp_gpu",
+   "mwpm -> tcbp_jobs_sc_gpu",
+   "mwpm_corr -> mwpm",
+   "mwpm_corr -> relay_bp_gpu"
+  ],
+  "speedup_where_gpu_chosen_median": 426.4194652463225,
+  "speedup_where_gpu_chosen_p10_p90": [
+   12.084116604140046,
+   21105.829517426755
+  ],
+  "gpu_choices": {
+   "bposd_tuned_gpu": 17,
+   "gari_gpu": 194,
+   "relay_bp_gpu": 172,
+   "tcbp_jobs_sc_gpu": 4393
+  },
+  "cpu_choices_kept": {
+   "chromobius": 141,
+   "mwpm": 555,
+   "mwpm_corr": 65,
+   "tesseract": 87
   }
  }
 }

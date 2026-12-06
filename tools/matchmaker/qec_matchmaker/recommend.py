@@ -1,6 +1,7 @@
 """Choosing a decoder for one circuit from the models' predictions (`ModelBundle.predict`).
 
-Objectives: `accurate` (lowest predicted LER), `cheapest` (lowest predicted time among the decoders
+Objectives: `accurate` (lowest predicted LER; decoders predicted within `tie` of it count as tied and the
+fastest of them is taken), `cheapest` (lowest predicted time among the decoders
 predicted within `tolerance` of the lowest LER), `budget` (lowest predicted LER among the decoders whose
 median time fits `budget_ms` per shot, or per round when `rounds` is given; `budget_per_round` requires
 it). Only applicable decoders are candidates, and only those not predicted to time out (median time per
@@ -15,6 +16,10 @@ OBJECTIVES = ("accurate", "cheapest", "budget", "budget_per_round")
 # Default max_ms: a decoder this slow per shot does not finish its first batch (100 shots) within ECCentric's
 # 3-hour decode timeout, so it is predicted to time out (models.timeout_bound_ms(3 * 3600))
 MAX_MS = 3 * 3600 * 1000 / 100
+# "accurate": predicted LERs within this factor of the lowest are a tie, broken by time. Differences this small are
+# below what the models resolve (their LER error is ~0.1 decades), and without it a decoder predicted 0.5% better
+# wins over one a thousand times faster
+TIE = 1.1
 
 
 @dataclass
@@ -28,10 +33,11 @@ class Recommendation:
 
 def recommend(predictions: pd.DataFrame, objective: str = "cheapest", budget_ms: float | None = None,
               rounds: int | None = None, tolerance: float = 1.25, confidence: float = 0.8,
-              max_ms: float | None = MAX_MS) -> Recommendation:
+              max_ms: float | None = MAX_MS, tie: float = TIE) -> Recommendation:
     """The decoder to use on one circuit, given its rows of `ModelBundle.predict`. For "cheapest", a decoder is
     eligible if its regret (its LER over the best decoder's) is predicted within the tolerance with the given
     confidence: the regret quantile at that level (0.5, 0.7, 0.8 or 0.9), not the median, must be within it.
+    For "accurate", decoders predicted within `tie` times the lowest LER are tied and the fastest of them wins.
     Decoders whose median predicted time per shot exceeds `max_ms` are left out (None: no limit)"""
     if objective not in OBJECTIVES:
         raise ValueError(f"objective must be one of {', '.join(OBJECTIVES)}")
@@ -73,9 +79,13 @@ def recommend(predictions: pd.DataFrame, objective: str = "cheapest", budget_ms:
                               "as the circuit is likely above threshold", warnings, table)
 
     if objective == "accurate":
-        table = candidates.sort_values(["ler_decoder_q50", "ms_q50"])
+        lowest = candidates.ler_decoder_q50.min()
+        table = candidates.assign(tied=candidates.ler_decoder_q50 <= tie * lowest).sort_values(
+            ["tied", "ms_q50", "ler_decoder_q50"], ascending=[False, True, True])
         top = table.iloc[0]
-        reason = f"lowest predicted LER ({top.ler_decoder_q50:.2g}; {top.ms_q50:.3g} ms per shot)"
+        reason = (f"lowest predicted LER ({top.ler_decoder_q50:.2g}; {top.ms_q50:.3g} ms per shot)" if top.ler_decoder_q50 == lowest
+                  else f"fastest ({top.ms_q50:.3g} ms per shot) of the decoders predicted within {tie:g}x of the lowest LER "
+                       f"({lowest:.2g}); its predicted LER is {top.ler_decoder_q50:.2g}")
     elif objective == "cheapest":
         lowest = candidates.ler_decoder_q50.min()
         column = f"regret_q{round(100 * confidence)}"

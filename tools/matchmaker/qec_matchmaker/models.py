@@ -8,6 +8,8 @@ per-decoder models also take the decoder, as a categorical input.
 - regime: per circuit, P(best LER > 0.5)
 - ler: per circuit, quantiles of log10 best LER, on circuits whose best decode is measured
 - regret: per decoder, median of log10(LER / best LER), on circuits with at least two measured decoders
+The best LER is the best CPU decoder's: the GPU-only decoders (gpu.GPU_ONLY) are left out of it, so the CPU
+baseline does not depend on them; their regret against it may be negative (better than every CPU decoder).
 - time: per decoder, quantiles of log10 ms per shot. A timed-out decode is right-censored: its time per
   shot exceeds timeout_s over a nominal first batch of 100 shots. After a first fit on the decodes with a
   time, each censored decode joins a second fit at max(its predicted median, that bound).
@@ -87,10 +89,16 @@ def circuit_features(df: pd.DataFrame) -> pd.DataFrame:
     return df.groupby("circuit_key", sort=False)[[c for c in [*FEATURE_NAMES, *LAW_INPUTS] if c in df.columns]].first()
 
 
+def _cpu_rows(df: pd.DataFrame) -> pd.Series:
+    """The decodes by decoders that run on a CPU (not gpu.GPU_ONLY): the best LER is theirs"""
+    from .gpu import GPU_ONLY
+    return ~df.decoder.isin(list(GPU_ONLY))
+
+
 def circuit_labels(df: pd.DataFrame) -> pd.DataFrame:
-    """Per circuit with a rate: its best LER (an upper bound counts as its bound), the status of the decode
-    that gave it, and whether it is above threshold; indexed by circuit key"""
-    rated = df[df.status.isin(RATED)]
+    """Per circuit with a rate: its best CPU decoder's LER (an upper bound counts as its bound), the status of the
+    decode that gave it, and whether it is above threshold; indexed by circuit key"""
+    rated = df[df.status.isin(RATED) & _cpu_rows(df)]
     rated = rated.assign(rate=np.where(rated.errors > 0, rated.ler, rated.ler_high)).dropna(subset=["rate"])
     best = rated.loc[rated.groupby("circuit_key").rate.idxmin()]
     return pd.DataFrame({"best_ler": best.rate.to_numpy(float), "best_status": best.status.to_numpy(),
@@ -98,10 +106,13 @@ def circuit_labels(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def regret_rows(df: pd.DataFrame) -> pd.DataFrame:
-    """Measured decodes of circuits with at least two measured decoders, with log10(LER / best measured LER)"""
+    """Measured decodes of circuits with at least two measured decoders, one of them a CPU decoder, with
+    log10(LER / best measured CPU decoder's LER): negative for a GPU-only decoder that beats every CPU decoder"""
     m = df[(df.status == "measured") & (df.ler > 0)]
+    best = m[_cpu_rows(m)].groupby("circuit_key").ler.min()
+    m = m[m.circuit_key.isin(best.index)]
     m = m[m.groupby("circuit_key").decoder.transform("size") >= 2]
-    return m.assign(regret=np.log10(m.ler / m.groupby("circuit_key").ler.transform("min")))
+    return m.assign(regret=np.log10(m.ler / m.circuit_key.map(best)))
 
 
 def applicability_rows(df: pd.DataFrame, decoder: str) -> pd.Series:
@@ -496,8 +507,10 @@ class ModelBundle:
         ler = 10 ** ler
         Xd, dec = np.repeat(X, k, axis=0), np.tile(np.asarray(decoders, dtype=object), n)
         regret_vocab, time_vocab = self.meta["decoders"]["regret"], self.meta["decoders"]["time"]
+        # A CPU decoder is never better than the best CPU decoder; a GPU-only one can be
+        floor = np.where(np.isin(dec, list(GPU_ONLY)), -np.inf, 0.0)[:, None]
         regret = 10 ** np.maximum(_predict_quantiles(models["regret"], _with_decoder(Xd, dec, regret_vocab),
-                                                     REGRET_QUANTILES), 0)
+                                                     REGRET_QUANTILES), floor)
         regret[~np.isin(dec, regret_vocab)] = np.nan
         ms = models["time"].predict(frame.iloc[np.repeat(np.arange(n), k)].reset_index(drop=True), dec)
         if conformal:

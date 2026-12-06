@@ -1,21 +1,21 @@
 {
- "slice_circuits": 306,
+ "tcbp_circuits": 5621,
  "folds": 10,
  "held_out": "code",
  "tcbp_jobs_sc_gpu": {
-  "decodes": 242,
-  "ler_median_abs_log10": 0.15428974562822867,
-  "ler_p90_abs_log10": 0.6342784721632353,
-  "ler_within_3x": 0.8347107438016529,
-  "regret_median_abs_log10": 2.4995983069115503e-06,
-  "regret_p90_abs_log10": 0.011199452736536677
+  "decodes": 4830,
+  "ler_median_abs_log10": 0.11918733316579658,
+  "ler_p90_abs_log10": 0.47473142752350656,
+  "ler_within_3x": 0.9008281573498965,
+  "regret_median_abs_log10": 0.006898028896591061,
+  "regret_p90_abs_log10": 0.25855181883782286
  },
  "cpu decoders, same circuits": {
-  "decodes": 1506,
-  "ler_median_abs_log10": 0.16909326770539013,
-  "ler_p90_abs_log10": 0.6441300139954496,
-  "ler_within_3x": 0.8154050464807437,
-  "regret_median_abs_log10": 0.0919171374168479,
-  "regret_p90_abs_log10": 0.5580567757320134
+  "decodes": 29753,
+  "ler_median_abs_log10": 0.10757974898570244,
+  "ler_p90_abs_log10": 0.5265835457300645,
+  "ler_within_3x": 0.876987194568615,
+  "regret_median_abs_log10": 0.03867578280847386,
+  "regret_p90_abs_log10": 0.2897078904655191
  }
 }

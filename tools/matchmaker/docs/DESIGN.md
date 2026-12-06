@@ -121,7 +121,8 @@ training range; predictions name the features of a circuit outside it (`outside_
 
 ## Recommendation (`recommend.py`)
 
-Objectives: `accurate` (lowest predicted LER), `cheapest` (cheapest decoder whose predicted LER is
+Objectives: `accurate` (lowest predicted LER; decoders within `tie` (default 1.1×, `TIE`) of it are tied and the
+fastest wins, since the models do not resolve smaller differences), `cheapest` (cheapest decoder whose predicted LER is
 within `tolerance` (default 1.25×) of the best predicted), `budget` (lowest predicted LER with
 `ms_q50 <= budget_ms`; with `rounds`, or `objective="budget_per_round"`, `ms_q50 / rounds` is compared).
 Ties go to the faster decoder. Only applicable decoders, and only those with `ms_q50 <= max_ms` (default

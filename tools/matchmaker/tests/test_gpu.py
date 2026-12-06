@@ -98,6 +98,23 @@ def test_gpu_only_rows_follow_eccentric_status_rules(tmp_path):
     assert len(pilots) == 4 and pilots.gpu_ms_per_shot.iloc[0] == pytest.approx(0.25) and pilots.cpu_ms_per_shot.isna().all()
 
 
+def test_gpu_only_rows_include_the_full_table(tmp_path):
+    import pandas as pd
+    for sub, recs in (("results_tcbp_jobs_sc_gpu", [_slice_result("a", 120, 5000)]),
+                      ("full/results", [_slice_result("b", 0, 1000, timing=False),
+                                        {"index": 2, "key": "c", "settings": {"target_errors": 100},
+                                         "ler": {"failed": True, "shots": 0}}])):
+        d = tmp_path / sub
+        d.mkdir(parents=True)
+        for i, r in enumerate(recs):
+            (d / f"{i}.json").write_text(json.dumps(r))
+    table = pd.DataFrame({"circuit_key": ["a", "b", "c"], "decoder": "mwpm", "code": "surface", "status": "measured",
+                          "ler": 0.01, "ms_per_shot": 1.0, "detectors": 10})
+    rows = load_gpu_only_rows(str(tmp_path), table)
+    assert sorted(rows.circuit_key) == ["a", "b"]  # the failed decode is left out
+    assert list(load_gpu_only_pilots(str(tmp_path)).circuit_key) == ["a"]  # full table: error rates only
+
+
 def test_gpu_only_decoders_only_with_a_gpu(bundle):
     circuit = _one_circuit(bundle)
     cpu, gpu = bundle.predict(circuit), bundle.predict(circuit, gpu=True)

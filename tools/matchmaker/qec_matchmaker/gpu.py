@@ -20,12 +20,12 @@ from .models import TimeModel, _cqr
 
 GPU_VERSIONS = {"bposd": "bposd_gpu", "bposd_tuned": "bposd_tuned_gpu", "bplsd": "bplsd_gpu",
                 "belief_find": "belief_find_gpu", "relay_bp": "relay_bp_gpu", "gari": "gari_gpu"}
-# Decoders that exist on the GPU only: their accuracy is learned from their own decodes of the GPU slice
-# (experiments/gpu_tcbp: same settings and shots as the CPU decoders' jobs), joined to the training table; they
-# are predicted only with gpu=True
+# Decoders that exist on the GPU only: their accuracy is learned from their own decodes (experiments/gpu_tcbp: the
+# 306-circuit GPU slice, with timing, and the full table's other 5,318 circuits, error rates only; same settings and
+# shots as the CPU decoders' jobs), joined to the training table; they are predicted only with gpu=True
 GPU_ONLY = {"tcbp_jobs_sc_gpu": "TCBP-JOBS (arXiv:2611.21321, preprint) with JOBS on every shot: CUDA-Q QEC "
                                 "nv-qldpc's tcbp-jobs-sc preset, the code family's TCBP model"}
-GPU_ONLY_RESULTS = {"tcbp_jobs_sc_gpu": "results_tcbp_jobs_sc_gpu"}
+GPU_ONLY_RESULTS = {"tcbp_jobs_sc_gpu": ("results_tcbp_jobs_sc_gpu", "full/results")}
 Z95 = 1.959963984540054
 DEVICE = "NVIDIA H200 NVL"
 COVERAGE = 0.8  # of the [q10, q90] interval, after calibration
@@ -56,14 +56,15 @@ def _wilson(errors, shots):
 
 
 def _gpu_only_records(gpu_only_dir: str):
-    for decoder, sub in GPU_ONLY_RESULTS.items():
-        for path in sorted(glob.glob(os.path.join(gpu_only_dir, sub, "*.json"))):
-            with open(path) as f:
-                yield decoder, json.load(f)
+    for decoder, subs in GPU_ONLY_RESULTS.items():
+        for sub in subs:
+            for path in sorted(glob.glob(os.path.join(gpu_only_dir, sub, "*.json"))):
+                with open(path) as f:
+                    yield decoder, json.load(f)
 
 
 def load_gpu_only_rows(gpu_only_dir: str, table: pd.DataFrame) -> pd.DataFrame:
-    """Training rows of the GPU-only decoders (experiments/gpu_tcbp/results_<decoder>/<i>.json), one per circuit,
+    """Training rows of the GPU-only decoders (experiments/gpu_tcbp/{results_<decoder>,full/results}/<i>.json), one per circuit,
     with the circuit's columns from `table` and ECCentric's status rules (sweep/collect.py): measured at the target
     errors, low statistics below, an upper bound without errors. ms_per_shot stays empty: their time is the GPU
     time model's (load_pilots)"""

@@ -22,6 +22,15 @@ def test_accurate_picks_the_lowest_predicted_ler():
     assert r.table.decoder.iloc[0] == "tesseract" and len(r.table) == 3
 
 
+def test_accurate_breaks_near_ties_by_time():
+    near = predictions([("tesseract", 1.0e-3, 100.0, True), ("tcbp_jobs_sc_gpu", 1.005e-3, 0.1, True),
+                        ("bposd", 1.2e-3, 0.01, True)])
+    r = recommend(near, "accurate")
+    assert r.decoder == "tcbp_jobs_sc_gpu" and "within 1.1x" in r.reason  # 0.5% worse, 1000x faster
+    assert recommend(near, "accurate", tie=1.0).decoder == "tesseract"
+    assert recommend(near, "accurate", tie=1.25).decoder == "bposd"
+
+
 @pytest.mark.parametrize("tolerance, decoder", [(1.25, "bposd"), (1.1, "tesseract"), (3.0, "mwpm")])
 def test_cheapest_within_tolerance(tolerance, decoder):
     r = recommend(THREE, "cheapest", tolerance=tolerance)

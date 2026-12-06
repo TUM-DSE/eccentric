@@ -12,8 +12,8 @@ Not decoded: skipped on the prediction, stopped by a pilot, or given up; "useful
 | always bposd | 4,801 | 24.2% | 38.8% | 0.0% | 0.0% | 0.0% | 1,030 |
 | always relay_bp | 1,122 | 5.7% | 70.0% | 0.0% | 0.0% | 0.0% | 113 |
 | always tesseract | 8,546 | 43.1% | 90.6% | 0.0% | 0.0% | 0.0% | 4,622 |
-| matchmaker, accurate | 3,518 | 17.8% | 90.9% | 1.0% | 0.1% | 95.5% | 22 |
+| matchmaker, accurate | 3,277 | 16.5% | 90.9% | 1.0% | 0.1% | 95.5% | 21 |
 | matchmaker, cheapest | 2,902 | 14.6% | 89.3% | 1.0% | 0.1% | 95.5% | 21 |
-| matchmaker + pilot, accurate | 2,717 | 13.7% | 90.8% | 3.3% | 0.4% | 99.1% | 20 |
-| matchmaker + pilot, cheapest | 2,530 | 12.8% | 88.9% | 3.2% | 0.6% | 98.5% | 20 |
+| matchmaker + pilot, accurate | 2,588 | 13.1% | 89.0% | 3.0% | 0.5% | 98.3% | 20 |
+| matchmaker + pilot, cheapest | 2,528 | 12.8% | 88.8% | 3.0% | 0.5% | 99.3% | 18 |
 | oracle | 2,408 | 12.2% | 100.0% | 0.0% | 0.0% | 100.0% | 0 |

@@ -90,6 +90,22 @@ def test_labels_follow_the_definitions():
     assert reg.set_index("decoder").regret.to_dict() == pytest.approx({"bposd": 0.0, "tesseract": math.log10(0.7 / 0.6)})
 
 
+def test_best_ler_is_the_cpu_decoders():
+    """A GPU-only decoder neither sets the best LER nor the regret reference; its own regret may be negative"""
+    rows = [("a", "bposd", "measured", 200, 0.02, 0.018, 0.022), ("a", "tesseract", "measured", 100, 0.01, 0.009, 0.011),
+            ("a", "tcbp_jobs_sc_gpu", "measured", 100, 0.005, 0.004, 0.006),
+            ("b", "tcbp_jobs_sc_gpu", "measured", 100, 0.003, 0.002, 0.004),  # no CPU decode: no label, no regret
+            ("c", "bposd", "measured", 100, 0.04, 0.03, 0.05), ("c", "tcbp_jobs_sc_gpu", "measured", 100, 0.08, 0.07, 0.09)]
+    df = pd.DataFrame(rows, columns=["circuit_key", "decoder", "status", "errors", "ler", "ler_low", "ler_high"])
+    labels = circuit_labels(df)
+    assert list(labels.index) == ["a", "c"] and labels.loc["a"].best_ler == 0.01
+    reg = regret_rows(df).set_index(["circuit_key", "decoder"]).regret
+    assert set(reg.index.get_level_values(0)) == {"a", "c"}
+    assert reg[("a", "tesseract")] == 0.0 and reg[("a", "bposd")] == pytest.approx(math.log10(2))
+    assert reg[("a", "tcbp_jobs_sc_gpu")] == pytest.approx(math.log10(0.5))
+    assert reg[("c", "tcbp_jobs_sc_gpu")] == pytest.approx(math.log10(2))
+
+
 def test_features_used_are_those_present_and_filled(bundle):
     assert bundle.features == ["detectors", "mechanisms", "error_mass", "det_fire_mean", "decomposable"]
     assert bundle.meta["decoders"]["time"] == ["bposd", "mwpm", "tesseract"]

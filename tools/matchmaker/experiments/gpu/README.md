@@ -24,15 +24,20 @@ limit; `results/<i>.jsonl` holds the timings. The scripts are as run on the clus
 Times are steady-state ms per shot on that GPU, CPU post-processing (BP-LSD's and BeliefFind's) included.
 Building a decoder takes a further 0–0.7 s (median per decoder; `meta.json`, `gpu.build_seconds`).
 
-## The GPU-only decoder (25 November 2026)
+## The GPU-only decoder (25 November 2026; whole table 6 December 2026)
 
 `tcbp_jobs_sc_gpu` (TCBP-JOBS, arXiv:2611.21321, preprint; ECCentric's `analysis/GPU.md`) has no CPU version, so
 its accuracy cannot come from a CPU decoder's. It decoded the same 306 circuits (`../gpu_tcbp`: the settings and
-shots of the circuits' CPU decode jobs, then this directory's timing protocol). `qec-matchmaker train` joins those
-306 decodes to the training table (`--gpu-only`; the regret and best-LER models learn from them, the CPU time model
-does not) and its 306 timings to the pilots below; without `--gpu` it is not predicted. On codes held out of
-training (`../gpu_tcbp/heldout.py`, `heldout.json`), its predicted LER is within 3× of the measured one on 83% of
-242 decodes (median error 0.15 decades), as for the CPU decoders on the same circuits (82%, 0.17 decades).
+shots of the circuits' CPU decode jobs, then this directory's timing protocol) and, with the same settings but
+without timing, the other 5,318 circuits of the table (`../gpu_tcbp/full`, 78 GPU-hours; 3 Steane d = 27 Apollo
+circuits failed). `qec-matchmaker train` joins its 5,621 decodes to the training table (`--gpu-only`; the regret
+model learns from them, the CPU time model does not) and its 306 timings to the pilots below; without `--gpu` it is
+not predicted. The best LER, and so every decoder's regret, is the best CPU decoder's: TCBP-JOBS's regret against
+it is negative where it beats every CPU decoder, and the CPU-only predictions do not depend on it. It was
+significantly worse than the best CPU decoder on 13 of the 5,349 circuits with a measured CPU decode (12 of them
+against Tesseract) and better on 1,359. On codes held out of training (`../gpu_tcbp/heldout.py`, `heldout.json`),
+its predicted LER is within 3× of the measured one on 90% of 4,830 decodes (median error 0.12 decades), as for the
+CPU decoders on the same circuits (88%, 0.11 decades); on the 306 slice circuits alone it was 83%.
 
 ## The model
 
@@ -59,17 +64,18 @@ training circuits, without and with a GPU.
 
 | | accurate | cheapest |
 | --- | --- | --- |
-| Circuits recommended a GPU decoder | 5,306 (94%) | 5,084 (90%) |
-| of which TCBP-JOBS | 5,227 | 4,811 |
-| of which the CPU choice's algorithm, on the GPU | 66 | 77 |
-| Recommended decoder's time per shot, CPU choice ÷ GPU choice (median; 10th–90th percentile) | 583× (15–36,000×) | 433× (13–18,000×) |
-| Circuits still recommended Tesseract | 154 | 123 |
+| Circuits recommended a GPU decoder | 5,268 (94%) | 4,776 (85%) |
+| of which TCBP-JOBS | 4,895 | 4,393 |
+| of which the CPU choice's algorithm, on the GPU | 89 | 80 |
+| Recommended decoder's time per shot, CPU choice ÷ GPU choice (median; 10th–90th percentile) | 444× (9–22,000×) | 426× (12–21,000×) |
+| Circuits still recommended Tesseract | 3 | 87 |
 
 Before TCBP-JOBS (22 November) a GPU decoder was recommended for 1,087 / 1,781 circuits and Tesseract kept 4,349 /
 3,377: TCBP-JOBS matched Tesseract's error rate on all 181 slice circuits Tesseract measured, at GPU speed, so it
-takes Tesseract's place. Its accuracy was measured on the 306 slice circuits only, all below threshold: the
-predictions for the other 5,318 circuits extrapolate from them (the held-out-code check covers new codes, not
-other regimes or larger circuits); decoding the whole table with it is planned. Decoders predicted to time out
+takes Tesseract's place. Since 6 December its accuracy is learned from the whole table, above threshold and the
+largest circuits included; its GPU time still comes from the 306 slice circuits. The "accurate" objective counts
+decoders predicted within 1.1× of the lowest LER as tied and takes the fastest (`recommend.TIE`), so TCBP-JOBS wins
+over a Tesseract predicted a fraction of a percent better. Decoders predicted to time out
 (over 108 s per shot) are not recommended, on either device. Times compare one GPU against one CPU core, so they
 are latency per shot, not cost.
 

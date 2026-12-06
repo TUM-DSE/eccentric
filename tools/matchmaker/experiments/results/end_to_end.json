@@ -64,10 +64,10 @@
    "skipped_above": 0.0
   },
   "matchmaker, accurate": {
-   "cpu_hours": 3518.258785638525,
-   "cpu_hours_below": 3496.3008054331735,
-   "cpu_hours_above": 21.957980205350452,
-   "good_below": 0.9089253187613844,
+   "cpu_hours": 3277.4083261809587,
+   "cpu_hours_below": 3255.945220415943,
+   "cpu_hours_above": 21.46310576501521,
+   "good_below": 0.9093806921675774,
    "scored_below": 2196,
    "skipped_below": 0.009837467921300257,
    "skipped_useful": 0.0009789525208027412,
@@ -84,24 +84,24 @@
    "skipped_above": 0.9554455445544554
   },
   "matchmaker + pilot, accurate": {
-   "cpu_hours": 2716.8331601609407,
-   "cpu_hours_below": 2697.1111824370796,
-   "cpu_hours_above": 19.72197772386178,
-   "good_below": 0.9084699453551912,
+   "cpu_hours": 2588.3419246684257,
+   "cpu_hours_below": 2568.5058747019625,
+   "cpu_hours_above": 19.836049966463893,
+   "good_below": 0.8897996357012751,
    "scored_below": 2196,
-   "skipped_below": 0.032506415739948676,
-   "skipped_useful": 0.004405286343612335,
-   "skipped_above": 0.9913366336633663
+   "skipped_below": 0.02951240376390077,
+   "skipped_useful": 0.004894762604013705,
+   "skipped_above": 0.9826732673267327
   },
   "matchmaker + pilot, cheapest": {
-   "cpu_hours": 2529.9035451877116,
-   "cpu_hours_below": 2509.502108311418,
-   "cpu_hours_above": 20.4014368762939,
-   "good_below": 0.8888888888888888,
+   "cpu_hours": 2528.418144637955,
+   "cpu_hours_below": 2509.9462779059436,
+   "cpu_hours_above": 18.47186673201211,
+   "good_below": 0.8884335154826958,
    "scored_below": 2196,
-   "skipped_below": 0.03165098374679213,
-   "skipped_useful": 0.005873715124816446,
-   "skipped_above": 0.9851485148514851
+   "skipped_below": 0.02951240376390077,
+   "skipped_useful": 0.004894762604013705,
+   "skipped_above": 0.9925742574257426
   },
   "oracle": {
    "cpu_hours": 2408.2465133745973,

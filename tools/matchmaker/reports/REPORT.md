@@ -49,7 +49,7 @@ On 5116 held-out circuits with at least two measured decoders. Good enough: not 
 
 | policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
 |---|---|---|---|---|---|
-| recommend, accurate | 91% | 1.00 | 1.17 | 1.75 | 1511 |
+| recommend, accurate | 90% | 1.00 | 1.25 | 1.08 | 1549 |
 | recommend, cheapest | 89% | 1.00 | 1.27 | 1.04 | 1475 |
 | always bposd | 72% | 1.02 | 2.02 | 10.62 | 1876 |
 | always tesseract | 94% | 1.00 | 1.08 | 6.40 | 1749 |
@@ -58,12 +58,12 @@ On the 1950 of them on which all of belief_find, bplsd, bposd, relay_bp, tessera
 
 | policy | good enough | median regret | p90 regret | median time vs cheapest good-enough |
 |---|---|---|---|---|
-| recommend, accurate | 95% | 1.00 | 1.06 | 1.88 |
+| recommend, accurate | 93% | 1.00 | 1.15 | 1.27 |
 | recommend, cheapest | 92% | 1.00 | 1.15 | 1.30 |
 | always bposd | 53% | 1.27 | 2.62 | 20.27 |
 | always tesseract | 100% | 1.00 | 1.02 | 54.63 |
 
-Chosen by recommend, accurate: tesseract 3893, gari_pp 597, bposd_tuned 373, mwpm 147, relay_bp 86, mwpm_corr 11, belief_find 3, mwpf 3, bposd 2, bplsd 1.
+Chosen by recommend, accurate: tesseract 3094, bposd_tuned 681, gari_pp 645, mwpm 304, mwpm_corr 253, relay_bp 126, mwpf 7, gari 5, bposd 1.
 Chosen by recommend, cheapest: tesseract 3246, gari_pp 762, bposd_tuned 535, mwpm 389, mwpm_corr 115, relay_bp 65, mwpf 2, gari 2.
 
 Measured decodes that `applicable()` rules out, so never recommended: mwpm_corr 81.
