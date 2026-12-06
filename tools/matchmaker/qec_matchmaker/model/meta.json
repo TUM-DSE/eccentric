@@ -1,5 +1,5 @@
 {
- "created": "2026-12-06T12:21:47+00:00",
+ "created": "2026-12-06T14:38:36+00:00",
  "sklearn_version": "1.9.1",
  "model_version": 4,
  "feature_version": 2,
@@ -680,6 +680,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.246734349391693,
      "median_time_vs_cheapest_good": 1.0810688165752462,
+     "geomean_time_vs_cheapest_good": 4.953621378881068,
      "fallbacks": 1549,
      "chosen": {
       "tesseract": 3094,
@@ -694,20 +695,21 @@
      }
     },
     "recommend, cheapest": {
-     "good_enough": 0.8893666927286943,
+     "good_enough": 0.8491008600469117,
      "median_regret": 1.0,
-     "p90_regret": 1.2707634455815628,
-     "median_time_vs_cheapest_good": 1.0382112315161134,
-     "fallbacks": 1475,
+     "p90_regret": 1.438224580385629,
+     "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 2.3381793230137067,
+     "fallbacks": 1642,
      "chosen": {
-      "tesseract": 3246,
-      "gari_pp": 762,
-      "bposd_tuned": 535,
-      "mwpm": 389,
-      "mwpm_corr": 115,
-      "relay_bp": 65,
-      "mwpf": 2,
-      "gari": 2
+      "tesseract": 2127,
+      "bposd_tuned": 768,
+      "mwpm": 728,
+      "gari_pp": 708,
+      "relay_bp": 405,
+      "mwpm_corr": 345,
+      "gari": 23,
+      "mwpf": 12
      }
     },
     "always bposd": {
@@ -715,6 +717,7 @@
      "median_regret": 1.0170940670438076,
      "p90_regret": 2.0174141395688707,
      "median_time_vs_cheapest_good": 10.624056831519361,
+     "geomean_time_vs_cheapest_good": 21.486650321936917,
      "fallbacks": 1876,
      "chosen": {
       "bposd": 5116
@@ -725,6 +728,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0759734739899858,
      "median_time_vs_cheapest_good": 6.4025979626084215,
+     "geomean_time_vs_cheapest_good": 21.29229124912728,
      "fallbacks": 1749,
      "chosen": {
       "tesseract": 5116
@@ -746,6 +750,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.1486193780668392,
       "median_time_vs_cheapest_good": 1.2740424214090256,
+      "geomean_time_vs_cheapest_good": 4.503211405744815,
       "fallbacks": 107,
       "chosen": {
        "tesseract": 911,
@@ -759,19 +764,21 @@
       }
      },
      "recommend, cheapest": {
-      "good_enough": 0.916923076923077,
-      "median_regret": 1.0,
-      "p90_regret": 1.1460948204987669,
-      "median_time_vs_cheapest_good": 1.3036518626494455,
-      "fallbacks": 94,
+      "good_enough": 0.8205128205128205,
+      "median_regret": 1.0205479452054793,
+      "p90_regret": 1.4456567656765678,
+      "median_time_vs_cheapest_good": 1.0,
+      "geomean_time_vs_cheapest_good": 1.779996693590984,
+      "fallbacks": 161,
       "chosen": {
-       "tesseract": 1002,
-       "gari_pp": 381,
-       "bposd_tuned": 300,
-       "mwpm": 204,
-       "mwpm_corr": 49,
-       "relay_bp": 13,
-       "mwpf": 1
+       "tesseract": 534,
+       "bposd_tuned": 385,
+       "gari_pp": 370,
+       "mwpm": 344,
+       "mwpm_corr": 154,
+       "relay_bp": 153,
+       "mwpf": 6,
+       "gari": 4
       }
      },
      "always bposd": {
@@ -779,6 +786,7 @@
       "median_regret": 1.2688238626064892,
       "p90_regret": 2.623607573558401,
       "median_time_vs_cheapest_good": 20.26678240446219,
+      "geomean_time_vs_cheapest_good": 43.056984955631975,
       "fallbacks": 0,
       "chosen": {
        "bposd": 1950
@@ -789,6 +797,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0167190109270545,
       "median_time_vs_cheapest_good": 54.630164678537014,
+      "geomean_time_vs_cheapest_good": 50.12427659690301,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 1950

@@ -134,7 +134,7 @@ code it is predicting.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/choice-dark.png">
-  <img alt="Decoder choice on held-out circuits: Matchmaker's accurate choice is good enough on 93% at 1.3 times the cheapest good decoder's time, its cheapest choice on 92% at 1.3 times, always Tesseract on 100% at 55 times, always BP-OSD on 53% at 20 times" src="docs/figures/choice-light.png">
+  <img alt="Decoder choice on held-out circuits: Matchmaker's accurate choice is good enough on 93% at a median 1.3 times the cheapest good decoder's time, its cheapest choice on 82% at 1.0 times, always Tesseract on 100% at 55 times, always BP-OSD on 53% at 20 times" src="docs/figures/choice-light.png">
 </picture>
 
 Threshold regime: 97% correct. Matchmaker's "accurate" choice is as good as always running Tesseract at a
@@ -144,14 +144,18 @@ Replaying ECCentric's whole sweep with Matchmaker deciding what to decode and wi
 ([experiments/END_TO_END.md](experiments/END_TO_END.md)) reaches the quality of always running Tesseract (91% of circuits good enough for both) at 38% of its CPU time
 and 17% of the sweep's, mostly by skipping 95% of the circuits that are above threshold. Piloting each decode on
 its first 100 shots (`qec_matchmaker.runtime.execute`) then checks each prediction as it runs: 89% good enough at
-30% of always-Tesseract's CPU time with either objective, with 98–99% of the above-threshold circuits caught.
+30% of always-Tesseract's CPU time (82% at 28% with the cheapest objective), with 99% of the above-threshold
+circuits caught. The cheapest objective (1.5× tolerance) trades accuracy for time: on held-out codes 82% good
+enough at a geometric-mean 1.8× the cheapest good decoder's time, against 93% at 4.5× for accurate
+([experiments/results/objective_sweep.csv](experiments/results/objective_sweep.csv) for the whole curve); over a
+campaign the saving is small (7% fewer CPU-hours), because the expensive circuits dominate the total.
 
 With a GPU (`--gpu`), Matchmaker predicts the GPU decoders' times from 1,451 GPU pilots (93% within 3× on
 held-out codes), and adds TCBP-JOBS (`tcbp_jobs_sc_gpu`, GPU only; arXiv:2611.21321, preprint), whose accuracy it
 learned from its decodes of 5,621 of the 5,624 circuits (it was significantly worse than the best CPU decoder on 13
 of the 5,349 with a measured CPU decode, and better on 1,359); held out by code, its predicted LER is within 3× on
-90%. With it, 85–94% of the circuits move to a GPU decoder, mostly TCBP-JOBS, whose predicted time per shot is a
-median 430–440× below the CPU choice's ([experiments/gpu](experiments/gpu/README.md)). The best LER that every
+90%. With it, 82–94% of the circuits move to a GPU decoder, mostly TCBP-JOBS, whose predicted time per shot is a
+median 320–440× below the CPU choice's ([experiments/gpu](experiments/gpu/README.md)). The best LER that every
 decoder's regret is measured against is the best CPU decoder's, so the CPU-only predictions do not depend on it.
 
 More: the full report ([reports/REPORT.md](reports/REPORT.md)), whole code families, devices and noise models

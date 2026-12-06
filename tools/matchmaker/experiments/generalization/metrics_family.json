@@ -172,6 +172,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.2475443813643325,
     "median_time_vs_cheapest_good": 1.0818466023177677,
+    "geomean_time_vs_cheapest_good": 4.918107937693101,
     "fallbacks": 1553,
     "chosen": {
      "tesseract": 3114,
@@ -185,20 +186,21 @@
     }
    },
    "recommend, cheapest": {
-    "good_enough": 0.8915168100078186,
+    "good_enough": 0.8555512118842846,
     "median_regret": 1.0,
-    "p90_regret": 1.2611391052069019,
-    "median_time_vs_cheapest_good": 1.059582675657773,
-    "fallbacks": 1478,
+    "p90_regret": 1.4219098613102548,
+    "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 2.4010427000284538,
+    "fallbacks": 1622,
     "chosen": {
-     "tesseract": 3268,
-     "gari_pp": 748,
-     "bposd_tuned": 556,
-     "mwpm": 385,
-     "mwpm_corr": 82,
-     "relay_bp": 71,
-     "mwpf": 4,
-     "gari": 2
+     "tesseract": 2165,
+     "bposd_tuned": 766,
+     "gari_pp": 697,
+     "mwpm": 678,
+     "relay_bp": 435,
+     "mwpm_corr": 349,
+     "mwpf": 20,
+     "gari": 6
     }
    },
    "always bposd": {
@@ -206,6 +208,7 @@
     "median_regret": 1.0170940670438076,
     "p90_regret": 2.0174141395688707,
     "median_time_vs_cheapest_good": 10.624056831519361,
+    "geomean_time_vs_cheapest_good": 21.486650321936917,
     "fallbacks": 1876,
     "chosen": {
      "bposd": 5116
@@ -216,6 +219,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.0759734739899858,
     "median_time_vs_cheapest_good": 6.4025979626084215,
+    "geomean_time_vs_cheapest_good": 21.29229124912728,
     "fallbacks": 1749,
     "chosen": {
      "tesseract": 5116
@@ -237,6 +241,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.1463862161557394,
      "median_time_vs_cheapest_good": 1.2740424214090256,
+     "geomean_time_vs_cheapest_good": 4.50917981675336,
      "fallbacks": 104,
      "chosen": {
       "tesseract": 927,
@@ -249,19 +254,21 @@
      }
     },
     "recommend, cheapest": {
-     "good_enough": 0.9194871794871795,
-     "median_regret": 1.0,
-     "p90_regret": 1.1455063131313132,
-     "median_time_vs_cheapest_good": 1.299487794511056,
-     "fallbacks": 87,
+     "good_enough": 0.8282051282051283,
+     "median_regret": 1.0171232876712328,
+     "p90_regret": 1.445568412262913,
+     "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 1.8253008053956394,
+     "fallbacks": 159,
      "chosen": {
-      "tesseract": 1011,
-      "gari_pp": 377,
-      "bposd_tuned": 307,
-      "mwpm": 208,
-      "mwpm_corr": 28,
-      "relay_bp": 17,
-      "mwpf": 2
+      "tesseract": 576,
+      "gari_pp": 372,
+      "bposd_tuned": 369,
+      "mwpm": 318,
+      "mwpm_corr": 173,
+      "relay_bp": 128,
+      "mwpf": 11,
+      "gari": 3
      }
     },
     "always bposd": {
@@ -269,6 +276,7 @@
      "median_regret": 1.2688238626064892,
      "p90_regret": 2.623607573558401,
      "median_time_vs_cheapest_good": 20.26678240446219,
+     "geomean_time_vs_cheapest_good": 43.056984955631975,
      "fallbacks": 0,
      "chosen": {
       "bposd": 1950
@@ -279,6 +287,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0167190109270545,
      "median_time_vs_cheapest_good": 54.630164678537014,
+     "geomean_time_vs_cheapest_good": 50.12427659690301,
      "fallbacks": 0,
      "chosen": {
       "tesseract": 1950
@@ -302,7 +311,7 @@
    "time_coverage": 0.4968314321926489,
    "choice_circuits": 146,
    "accurate_good_enough": 0.773972602739726,
-   "cheapest_good_enough": 0.7808219178082192
+   "cheapest_good_enough": 0.7602739726027398
   },
   "Balanced product cyclic": {
    "circuits": 706,
@@ -315,7 +324,7 @@
    "time_coverage": 0.9261440869959221,
    "choice_circuits": 635,
    "accurate_good_enough": 0.8598425196850393,
-   "cheapest_good_enough": 0.8062992125984252
+   "cheapest_good_enough": 0.8488188976377953
   },
   "Bivariate bicycle": {
    "circuits": 662,
@@ -328,7 +337,7 @@
    "time_coverage": 0.7859007832898173,
    "choice_circuits": 520,
    "accurate_good_enough": 0.7980769230769231,
-   "cheapest_good_enough": 0.7942307692307692
+   "cheapest_good_enough": 0.7711538461538462
   },
   "Color": {
    "circuits": 488,
@@ -341,7 +350,7 @@
    "time_coverage": 0.7381377095968605,
    "choice_circuits": 480,
    "accurate_good_enough": 0.9,
-   "cheapest_good_enough": 0.9125
+   "cheapest_good_enough": 0.8625
   },
   "Concatenated Steane": {
    "circuits": 47,
@@ -354,7 +363,7 @@
    "time_coverage": 0.770392749244713,
    "choice_circuits": 45,
    "accurate_good_enough": 0.8888888888888888,
-   "cheapest_good_enough": 0.9111111111111111
+   "cheapest_good_enough": 0.8222222222222222
   },
   "Coprime bivariate bicycle": {
    "circuits": 314,
@@ -367,7 +376,7 @@
    "time_coverage": 0.8542212899842685,
    "choice_circuits": 277,
    "accurate_good_enough": 0.8916967509025271,
-   "cheapest_good_enough": 0.8592057761732852
+   "cheapest_good_enough": 0.8267148014440433
   },
   "Generalized bicycle": {
    "circuits": 153,
@@ -380,7 +389,7 @@
    "time_coverage": 0.7047713717693836,
    "choice_circuits": 145,
    "accurate_good_enough": 0.7448275862068966,
-   "cheapest_good_enough": 0.7448275862068966
+   "cheapest_good_enough": 0.7310344827586207
   },
   "Heavy-hex": {
    "circuits": 492,
@@ -393,7 +402,7 @@
    "time_coverage": 0.7685335059889932,
    "choice_circuits": 480,
    "accurate_good_enough": 0.9291666666666667,
-   "cheapest_good_enough": 0.925
+   "cheapest_good_enough": 0.8666666666666667
   },
   "Honeycomb": {
    "circuits": 50,
@@ -419,7 +428,7 @@
    "time_coverage": 0.9141689373297003,
    "choice_circuits": 85,
    "accurate_good_enough": 0.9411764705882353,
-   "cheapest_good_enough": 0.9411764705882353
+   "cheapest_good_enough": 0.9294117647058824
   },
   "Hypergraph product": {
    "circuits": 125,
@@ -432,7 +441,7 @@
    "time_coverage": 0.6695402298850575,
    "choice_circuits": 118,
    "accurate_good_enough": 0.8389830508474576,
-   "cheapest_good_enough": 0.9067796610169492
+   "cheapest_good_enough": 0.7711864406779662
   },
   "Lattice surgery": {
    "circuits": 136,
@@ -445,7 +454,7 @@
    "time_coverage": 0.8643067846607669,
    "choice_circuits": 121,
    "accurate_good_enough": 0.9917355371900827,
-   "cheapest_good_enough": 0.9669421487603306
+   "cheapest_good_enough": 0.8760330578512396
   },
   "Lift-connected surface": {
    "circuits": 397,
@@ -458,7 +467,7 @@
    "time_coverage": 0.6781223805532272,
    "choice_circuits": 379,
    "accurate_good_enough": 0.9445910290237467,
-   "cheapest_good_enough": 0.941952506596306
+   "cheapest_good_enough": 0.841688654353562
   },
   "Lifted product": {
    "circuits": 74,
@@ -471,7 +480,7 @@
    "time_coverage": 0.8701298701298701,
    "choice_circuits": 71,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.971830985915493
   },
   "Many-hypercube": {
    "circuits": 115,
@@ -484,7 +493,7 @@
    "time_coverage": 0.7751937984496124,
    "choice_circuits": 115,
    "accurate_good_enough": 0.9217391304347826,
-   "cheapest_good_enough": 0.9217391304347826
+   "cheapest_good_enough": 0.8956521739130435
   },
   "Mitten": {
    "circuits": 48,
@@ -497,7 +506,7 @@
    "time_coverage": 0.7290322580645161,
    "choice_circuits": 45,
    "accurate_good_enough": 0.9555555555555556,
-   "cheapest_good_enough": 0.7777777777777778
+   "cheapest_good_enough": 0.8888888888888888
   },
   "Planar honeycomb": {
    "circuits": 180,
@@ -510,7 +519,7 @@
    "time_coverage": 0.7421383647798742,
    "choice_circuits": 164,
    "accurate_good_enough": 0.9634146341463414,
-   "cheapest_good_enough": 0.9695121951219512
+   "cheapest_good_enough": 0.9390243902439024
   },
   "Quantum Golay": {
    "circuits": 105,
@@ -523,7 +532,7 @@
    "time_coverage": 0.640926640926641,
    "choice_circuits": 97,
    "accurate_good_enough": 0.8144329896907216,
-   "cheapest_good_enough": 0.8865979381443299
+   "cheapest_good_enough": 0.7938144329896907
   },
   "Quantum Reed-Muller": {
    "circuits": 8,
@@ -536,7 +545,7 @@
    "time_coverage": 0.6304347826086957,
    "choice_circuits": 8,
    "accurate_good_enough": 0.75,
-   "cheapest_good_enough": 0.875
+   "cheapest_good_enough": 0.75
   },
   "Quantum Tanner": {
    "circuits": 109,
@@ -549,7 +558,7 @@
    "time_coverage": 0.9090909090909091,
    "choice_circuits": 109,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.8715596330275229
   },
   "Repetition": {
    "circuits": 12,
@@ -575,7 +584,7 @@
    "time_coverage": 0.8214285714285714,
    "choice_circuits": 47,
    "accurate_good_enough": 0.8297872340425532,
-   "cheapest_good_enough": 0.8297872340425532
+   "cheapest_good_enough": 0.851063829787234
   },
   "Surface": {
    "circuits": 716,
@@ -588,7 +597,7 @@
    "time_coverage": 0.8874923981350091,
    "choice_circuits": 636,
    "accurate_good_enough": 0.9685534591194969,
-   "cheapest_good_enough": 0.970125786163522
+   "cheapest_good_enough": 0.9292452830188679
   },
   "Toric": {
    "circuits": 59,
@@ -601,7 +610,7 @@
    "time_coverage": 0.7846607669616519,
    "choice_circuits": 53,
    "accurate_good_enough": 0.9433962264150944,
-   "cheapest_good_enough": 0.9433962264150944
+   "cheapest_good_enough": 0.9056603773584906
   },
   "Trivariate bicycle": {
    "circuits": 254,
@@ -614,7 +623,7 @@
    "time_coverage": 0.7352355673523556,
    "choice_circuits": 223,
    "accurate_good_enough": 0.9372197309417041,
-   "cheapest_good_enough": 0.9327354260089686
+   "cheapest_good_enough": 0.9147982062780269
   },
   "XZZX surface": {
    "circuits": 72,
@@ -627,7 +636,7 @@
    "time_coverage": 0.9747126436781609,
    "choice_circuits": 68,
    "accurate_good_enough": 0.9411764705882353,
-   "cheapest_good_enough": 0.9117647058823529
+   "cheapest_good_enough": 0.8676470588235294
   }
  }
 }

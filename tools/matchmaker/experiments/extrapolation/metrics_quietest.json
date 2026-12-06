@@ -180,6 +180,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.0480501022973967,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 3.1012263482143405,
     "fallbacks": 257,
     "chosen": {
      "tesseract": 643,
@@ -190,14 +191,18 @@
     }
    },
    "recommend, cheapest": {
-    "good_enough": 0.9821917808219178,
+    "good_enough": 0.9808219178082191,
     "median_regret": 1.0,
-    "p90_regret": 1.0,
+    "p90_regret": 1.015373202367761,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 3.5496557859613325,
     "fallbacks": 246,
     "chosen": {
-     "tesseract": 722,
-     "bposd_tuned": 8
+     "tesseract": 673,
+     "mwpm_corr": 22,
+     "relay_bp": 18,
+     "mwpm": 13,
+     "bposd_tuned": 4
     }
    },
    "always bposd": {
@@ -205,6 +210,7 @@
     "median_regret": 1.0,
     "p90_regret": 3.259958463520012,
     "median_time_vs_cheapest_good": 1.7006728935135078,
+    "geomean_time_vs_cheapest_good": 8.211988301196097,
     "fallbacks": 437,
     "chosen": {
      "bposd": 730
@@ -215,6 +221,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.0,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 4.506666348503052,
     "fallbacks": 246,
     "chosen": {
      "tesseract": 730
@@ -236,6 +243,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.1360803045962549,
      "median_time_vs_cheapest_good": 1.6994238043339855,
+     "geomean_time_vs_cheapest_good": 5.614109443929993,
      "fallbacks": 3,
      "chosen": {
       "tesseract": 158,
@@ -246,14 +254,18 @@
      }
     },
     "recommend, cheapest": {
-     "good_enough": 1.0,
+     "good_enough": 0.9948979591836735,
      "median_regret": 1.0,
-     "p90_regret": 1.0,
-     "median_time_vs_cheapest_good": 2.7968901923994864,
-     "fallbacks": 0,
+     "p90_regret": 1.0578818384044038,
+     "median_time_vs_cheapest_good": 1.9692431412292635,
+     "geomean_time_vs_cheapest_good": 7.88343895218743,
+     "fallbacks": 1,
      "chosen": {
-      "tesseract": 192,
-      "bposd_tuned": 4
+      "tesseract": 173,
+      "mwpm_corr": 10,
+      "relay_bp": 7,
+      "mwpm": 5,
+      "bposd_tuned": 1
      }
     },
     "always bposd": {
@@ -261,6 +273,7 @@
      "median_regret": 2.182320918896628,
      "p90_regret": 4.825336941226801,
      "median_time_vs_cheapest_good": 18.800718447801078,
+     "geomean_time_vs_cheapest_good": 65.46527795450413,
      "fallbacks": 0,
      "chosen": {
       "bposd": 196
@@ -271,6 +284,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0022665669887938,
      "median_time_vs_cheapest_good": 2.7968901923994864,
+     "geomean_time_vs_cheapest_good": 11.853857717543848,
      "fallbacks": 0,
      "chosen": {
       "tesseract": 196
@@ -333,7 +347,7 @@
    "time_coverage": 0.7212121212121212,
    "choice_circuits": 133,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.9924812030075187
   },
   "Concatenated Steane": {
    "circuits": 5,

@@ -94,6 +94,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.024604058518169,
      "median_time_vs_cheapest_good": 1.689604737816969,
+     "geomean_time_vs_cheapest_good": 4.811589520493404,
      "fallbacks": 4,
      "chosen": {
       "tesseract": 15,
@@ -104,12 +105,14 @@
     "recommend, cheapest": {
      "good_enough": 1.0,
      "median_regret": 1.0,
-     "p90_regret": 1.042057731958763,
-     "median_time_vs_cheapest_good": 1.3030391607378573,
-     "fallbacks": 4,
+     "p90_regret": 1.1911988304093566,
+     "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 2.935647570308262,
+     "fallbacks": 2,
      "chosen": {
-      "tesseract": 14,
-      "relay_bp": 4
+      "tesseract": 8,
+      "relay_bp": 8,
+      "mwpm": 2
      }
     },
     "always bposd": {
@@ -117,6 +120,7 @@
      "median_regret": 1.1602375479469402,
      "p90_regret": 3.1058225418291574,
      "median_time_vs_cheapest_good": 11.709969776407629,
+     "geomean_time_vs_cheapest_good": 12.267415205832554,
      "fallbacks": 6,
      "chosen": {
       "bposd": 18
@@ -127,6 +131,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0,
      "median_time_vs_cheapest_good": 2.83356934316413,
+     "geomean_time_vs_cheapest_good": 5.811898944857872,
      "fallbacks": 4,
      "chosen": {
       "tesseract": 18
@@ -148,6 +153,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0338121755545069,
       "median_time_vs_cheapest_good": 2.83356934316413,
+      "geomean_time_vs_cheapest_good": 3.2752525626588094,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 9,
@@ -157,13 +163,15 @@
      },
      "recommend, cheapest": {
       "good_enough": 1.0,
-      "median_regret": 1.0,
-      "p90_regret": 1.0540082474226804,
-      "median_time_vs_cheapest_good": 2.733273570688336,
+      "median_regret": 1.063,
+      "p90_regret": 1.1870842105263157,
+      "median_time_vs_cheapest_good": 1.0,
+      "geomean_time_vs_cheapest_good": 1.5630385349023608,
       "fallbacks": 0,
       "chosen": {
-       "tesseract": 8,
-       "relay_bp": 4
+       "relay_bp": 5,
+       "tesseract": 5,
+       "mwpm": 2
       }
      },
      "always bposd": {
@@ -171,6 +179,7 @@
       "median_regret": 1.2620122699386505,
       "p90_regret": 3.3446732220673403,
       "median_time_vs_cheapest_good": 17.389372833776818,
+      "geomean_time_vs_cheapest_good": 13.3334193012638,
       "fallbacks": 0,
       "chosen": {
        "bposd": 12
@@ -181,6 +190,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0,
       "median_time_vs_cheapest_good": 4.915232113963118,
+      "geomean_time_vs_cheapest_good": 4.34799485117486,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 12
@@ -286,6 +296,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0,
      "median_time_vs_cheapest_good": 36.89791815190938,
+     "geomean_time_vs_cheapest_good": 58.44764351618699,
      "fallbacks": 3,
      "chosen": {
       "tesseract": 5
@@ -294,12 +305,13 @@
     "recommend, cheapest": {
      "good_enough": 1.0,
      "median_regret": 1.0,
-     "p90_regret": 1.1104,
-     "median_time_vs_cheapest_good": 14.98990536977392,
-     "fallbacks": 3,
+     "p90_regret": 1.1860561403508771,
+     "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 16.527488176966553,
+     "fallbacks": 2,
      "chosen": {
-      "tesseract": 4,
-      "relay_bp": 1
+      "relay_bp": 3,
+      "tesseract": 2
      }
     },
     "always bposd": {
@@ -307,6 +319,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.2610994152046784,
      "median_time_vs_cheapest_good": 5.409215213211858,
+     "geomean_time_vs_cheapest_good": 31.77038848828616,
      "fallbacks": 3,
      "chosen": {
       "bposd": 5
@@ -317,6 +330,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0,
      "median_time_vs_cheapest_good": 36.89791815190938,
+     "geomean_time_vs_cheapest_good": 58.44764351618699,
      "fallbacks": 3,
      "chosen": {
       "tesseract": 5
@@ -338,6 +352,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0,
       "median_time_vs_cheapest_good": 25.94391176084165,
+      "geomean_time_vs_cheapest_good": 23.517999520341547,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 2
@@ -345,13 +360,13 @@
      },
      "recommend, cheapest": {
       "good_enough": 1.0,
-      "median_regret": 1.092,
-      "p90_regret": 1.1656,
-      "median_time_vs_cheapest_good": 7.99495268488696,
+      "median_regret": 1.1857134502923976,
+      "p90_regret": 1.1870842105263157,
+      "median_time_vs_cheapest_good": 1.0,
+      "geomean_time_vs_cheapest_good": 1.0,
       "fallbacks": 0,
       "chosen": {
-       "tesseract": 1,
-       "relay_bp": 1
+       "relay_bp": 2
       }
      },
      "always bposd": {
@@ -359,6 +374,7 @@
       "median_regret": 1.256374269005848,
       "p90_regret": 1.2752748538011696,
       "median_time_vs_cheapest_good": 5.130737755927966,
+      "geomean_time_vs_cheapest_good": 5.123174818985729,
       "fallbacks": 0,
       "chosen": {
        "bposd": 2
@@ -369,6 +385,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0,
       "median_time_vs_cheapest_good": 25.94391176084165,
+      "geomean_time_vs_cheapest_good": 23.517999520341547,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 2
@@ -474,6 +491,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0322774893817839,
      "median_time_vs_cheapest_good": 1.0167693561345392,
+     "geomean_time_vs_cheapest_good": 1.8415413700353174,
      "fallbacks": 1,
      "chosen": {
       "tesseract": 10,
@@ -484,12 +502,14 @@
     "recommend, cheapest": {
      "good_enough": 1.0,
      "median_regret": 1.0,
-     "p90_regret": 1.0359353517268894,
-     "median_time_vs_cheapest_good": 1.0167693561345392,
-     "fallbacks": 1,
+     "p90_regret": 1.1811420481359132,
+     "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 1.5102503330130495,
+     "fallbacks": 0,
      "chosen": {
-      "tesseract": 10,
-      "relay_bp": 3
+      "tesseract": 6,
+      "relay_bp": 5,
+      "mwpm": 2
      }
     },
     "always bposd": {
@@ -497,6 +517,7 @@
      "median_regret": 1.2256401729298305,
      "p90_regret": 3.3048647753609766,
      "median_time_vs_cheapest_good": 16.760065906252702,
+     "geomean_time_vs_cheapest_good": 8.507525748699589,
      "fallbacks": 3,
      "chosen": {
       "bposd": 13
@@ -507,6 +528,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0,
      "median_time_vs_cheapest_good": 1.5893089653411756,
+     "geomean_time_vs_cheapest_good": 2.3919977413337006,
      "fallbacks": 1,
      "chosen": {
       "tesseract": 13
@@ -528,6 +550,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.0354204229771873,
       "median_time_vs_cheapest_good": 1.689604737816969,
+      "geomean_time_vs_cheapest_good": 2.20807427828854,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 7,
@@ -537,13 +560,15 @@
      },
      "recommend, cheapest": {
       "good_enough": 1.0,
-      "median_regret": 1.0,
-      "p90_regret": 1.0380742268041239,
-      "median_time_vs_cheapest_good": 2.733273570688336,
+      "median_regret": 1.028,
+      "p90_regret": 1.1151392166116092,
+      "median_time_vs_cheapest_good": 1.0,
+      "geomean_time_vs_cheapest_good": 1.7090848412524433,
       "fallbacks": 0,
       "chosen": {
-       "tesseract": 7,
-       "relay_bp": 3
+       "tesseract": 5,
+       "relay_bp": 3,
+       "mwpm": 2
       }
      },
      "always bposd": {
@@ -551,6 +576,7 @@
       "median_regret": 1.3333025925192956,
       "p90_regret": 3.4839989446609123,
       "median_time_vs_cheapest_good": 19.642234310748165,
+      "geomean_time_vs_cheapest_good": 16.1444037062686,
       "fallbacks": 0,
       "chosen": {
        "bposd": 10
@@ -561,6 +587,7 @@
       "median_regret": 1.0,
       "p90_regret": 1.001,
       "median_time_vs_cheapest_good": 2.83356934316413,
+      "geomean_time_vs_cheapest_good": 3.1021782594904534,
       "fallbacks": 0,
       "chosen": {
        "tesseract": 10
@@ -591,7 +618,7 @@
    "p_above": 0.0005520632992307245,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -624,7 +651,7 @@
    "p_above": 0.00012059677256330048,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -646,7 +673,7 @@
    "p_above": 7.826422891921737e-05,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -745,7 +772,7 @@
    "p_above": 0.00010843764020425275,
    "above": false,
    "accurate": "relay_bp",
-   "cheapest": "tesseract",
+   "cheapest": "mwpm",
    "outside_training": false
   },
   {
@@ -756,7 +783,7 @@
    "p_above": 8.807068498923551e-05,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -767,7 +794,7 @@
    "p_above": 0.0001037029876374705,
    "above": false,
    "accurate": "mwpm",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -811,7 +838,7 @@
    "p_above": 9.814055516302812e-05,
    "above": false,
    "accurate": "relay_bp",
-   "cheapest": "relay_bp",
+   "cheapest": "mwpm",
    "outside_training": false
   },
   {
@@ -822,7 +849,7 @@
    "p_above": 9.814055516302812e-05,
    "above": false,
    "accurate": "relay_bp",
-   "cheapest": "relay_bp",
+   "cheapest": "mwpm",
    "outside_training": false
   },
   {
@@ -844,7 +871,7 @@
    "p_above": 8.075780481443794e-05,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -855,7 +882,7 @@
    "p_above": 8.075780481443794e-05,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {
@@ -888,7 +915,7 @@
    "p_above": 7.826422891921737e-05,
    "above": false,
    "accurate": "tesseract",
-   "cheapest": "tesseract",
+   "cheapest": "relay_bp",
    "outside_training": false
   },
   {

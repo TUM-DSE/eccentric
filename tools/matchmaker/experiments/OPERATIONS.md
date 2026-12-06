@@ -6,12 +6,12 @@ Same table and packaged model as the README (5,624 circuits, 36,480 decodes, 70 
 
 | held out | folds | regime correct | best LER median / p90 error (decades) | in [q10, q90] | time within 3x | Relay-BP / Tesseract time within 3x | choice good enough (accurate / cheapest) | all five measured: accurate good enough |
 |---|---|---|---|---|---|---|---|---|
-| code (baseline) | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 89% | 93% |
-| all operations, from memory only | 1 | 96% | 0.21 / 0.74 | 68% | 93% | 96% / 85% | 86% / 88% | – |
+| code (baseline) | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 85% | 93% |
+| all operations, from memory only | 1 | 96% | 0.21 / 0.74 | 68% | 93% | 96% / 85% | 86% / 82% | – |
 
 With no operation circuit in training, the 580 operation circuits are predicted with a median LER error of 0.21
 decades (p90 0.74) and 68% interval coverage, against 0.11 / 0.42 and 83% for unseen codes of memory experiments;
-times stay within 3x for 93%, and the decoder choice is good enough on 86% (accurate) / 88% (cheapest).
+times stay within 3x for 93%, and the decoder choice is good enough on 86% (accurate) / 82% (cheapest, 1.5x tolerance).
 
 ## Earlier results (1,810-circuit table or earlier model; kept for the record)
 

@@ -35,20 +35,20 @@ Timed-out decodes: 135, predicted median above their bound for 84%. Decodes with
 
 On 451 held-out circuits with at least two measured decoders. Good enough: not significantly worse than the best; regret: LER over the best's; time: over the cheapest good-enough decoder's; fallbacks: choices not run on the circuit, scored as BP-OSD.
 
-| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
-|---|---|---|---|---|---|
-| recommend, accurate | 86% | 1.00 | 1.61 | 4.42 | 161 |
-| recommend, cheapest | 88% | 1.00 | 1.44 | 4.67 | 155 |
-| always bposd | 53% | 1.34 | 2.76 | 11.36 | 22 |
-| always tesseract | 91% | 1.00 | 1.26 | 6.62 | 122 |
+| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |
+|---|---|---|---|---|---|---|
+| recommend, accurate | 86% | 1.00 | 1.61 | 4.42 | 10.22 | 161 |
+| recommend, cheapest | 82% | 1.00 | 1.71 | 2.76 | 4.97 | 172 |
+| always bposd | 53% | 1.34 | 2.76 | 11.36 | 43.43 | 22 |
+| always tesseract | 91% | 1.00 | 1.26 | 6.62 | 24.09 | 122 |
 
 On the 0 of them on which all of belief_find, bplsd, bposd, relay_bp, tesseract were measured, so that every fixed policy is scored without falling back (a recommendation of another decoder can still fall back):
 
-| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
-|---|---|---|---|---|---|
+| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |
+|---|---|---|---|---|---|---|
 
 Chosen by recommend, accurate: tesseract 291, bposd_tuned 69, relay_bp 28, mwpm 22, mwpm_corr 22, gari_pp 18, gari 1.
-Chosen by recommend, cheapest: tesseract 325, bposd_tuned 64, gari_pp 23, mwpm 19, mwpm_corr 11, relay_bp 7, mwpf 2.
+Chosen by recommend, cheapest: tesseract 234, bposd_tuned 74, mwpm 44, mwpm_corr 39, relay_bp 30, gari_pp 25, mwpf 4, gari 1.
 
 Measured decodes that `applicable()` rules out, so never recommended: mwpm_corr 15.
 

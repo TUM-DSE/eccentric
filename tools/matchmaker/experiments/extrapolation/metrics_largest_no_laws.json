@@ -175,6 +175,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.2782249049854686,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 3.546591923109793,
     "fallbacks": 494,
     "chosen": {
      "tesseract": 619,
@@ -188,19 +189,21 @@
     }
    },
    "recommend, cheapest": {
-    "good_enough": 0.8452655889145496,
+    "good_enough": 0.8556581986143187,
     "median_regret": 1.0,
-    "p90_regret": 1.4676761583011584,
+    "p90_regret": 1.3263808875519925,
     "median_time_vs_cheapest_good": 1.0,
-    "fallbacks": 481,
+    "geomean_time_vs_cheapest_good": 2.8874009542264103,
+    "fallbacks": 477,
     "chosen": {
-     "tesseract": 590,
-     "gari_pp": 200,
-     "mwpm": 36,
-     "bposd_tuned": 29,
-     "chromobius": 6,
-     "mwpm_corr": 3,
-     "relay_bp": 2
+     "tesseract": 570,
+     "gari_pp": 166,
+     "relay_bp": 51,
+     "mwpm": 47,
+     "bposd_tuned": 18,
+     "mwpm_corr": 7,
+     "gari": 4,
+     "chromobius": 3
     }
    },
    "always bposd": {
@@ -208,6 +211,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.8748795761078998,
     "median_time_vs_cheapest_good": 2.4318276525106346,
+    "geomean_time_vs_cheapest_good": 10.198295096954226,
     "fallbacks": 379,
     "chosen": {
      "bposd": 866
@@ -218,6 +222,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.1732888484480841,
     "median_time_vs_cheapest_good": 2.0766114243261597,
+    "geomean_time_vs_cheapest_good": 12.165706981765371,
     "fallbacks": 605,
     "chosen": {
      "tesseract": 866
@@ -239,6 +244,7 @@
      "median_regret": 1.0033444816053512,
      "p90_regret": 1.1403019276160506,
      "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 1.9714437327922674,
      "fallbacks": 6,
      "chosen": {
       "gari_pp": 76,
@@ -249,15 +255,18 @@
      }
     },
     "recommend, cheapest": {
-     "good_enough": 0.8441558441558441,
-     "median_regret": 1.0065003587860368,
-     "p90_regret": 1.165621897571394,
+     "good_enough": 0.7662337662337663,
+     "median_regret": 1.0067567567567566,
+     "p90_regret": 1.261798780487805,
      "median_time_vs_cheapest_good": 1.0,
+     "geomean_time_vs_cheapest_good": 1.0665236923416899,
      "fallbacks": 6,
      "chosen": {
-      "gari_pp": 79,
-      "tesseract": 59,
-      "mwpm": 16
+      "gari_pp": 76,
+      "tesseract": 39,
+      "relay_bp": 20,
+      "mwpm": 17,
+      "mwpm_corr": 2
      }
     },
     "always bposd": {
@@ -265,6 +274,7 @@
      "median_regret": 1.0444347088192925,
      "p90_regret": 2.7438738458346377,
      "median_time_vs_cheapest_good": 23.821057143475763,
+     "geomean_time_vs_cheapest_good": 16.517702626577385,
      "fallbacks": 0,
      "chosen": {
       "bposd": 154
@@ -275,6 +285,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0135135135135136,
      "median_time_vs_cheapest_good": 79.61854336305365,
+     "geomean_time_vs_cheapest_good": 59.622361381216095,
      "fallbacks": 0,
      "chosen": {
       "tesseract": 154
@@ -311,7 +322,7 @@
    "time_coverage": 0.7066085693536674,
    "choice_circuits": 186,
    "accurate_good_enough": 0.8709677419354839,
-   "cheapest_good_enough": 0.7903225806451613
+   "cheapest_good_enough": 0.8118279569892473
   },
   "Bivariate bicycle": {
    "circuits": 285,
@@ -324,7 +335,7 @@
    "time_coverage": 0.5860927152317881,
    "choice_circuits": 183,
    "accurate_good_enough": 0.8797814207650273,
-   "cheapest_good_enough": 0.8524590163934426
+   "cheapest_good_enough": 0.8688524590163934
   },
   "Color": {
    "circuits": 29,
@@ -363,7 +374,7 @@
    "time_coverage": 0.7870036101083032,
    "choice_circuits": 44,
    "accurate_good_enough": 0.8409090909090909,
-   "cheapest_good_enough": 0.7727272727272727
+   "cheapest_good_enough": 0.8636363636363636
   },
   "Generalized bicycle": {
    "circuits": 2,
@@ -389,7 +400,7 @@
    "time_coverage": 0.7565674255691769,
    "choice_circuits": 93,
    "accurate_good_enough": 0.8602150537634409,
-   "cheapest_good_enough": 0.8494623655913979
+   "cheapest_good_enough": 0.8387096774193549
   },
   "Honeycomb": {
    "circuits": 2,
@@ -454,7 +465,7 @@
    "time_coverage": 0.9621451104100947,
    "choice_circuits": 49,
    "accurate_good_enough": 0.8367346938775511,
-   "cheapest_good_enough": 0.8367346938775511
+   "cheapest_good_enough": 0.7959183673469388
   },
   "Many-hypercube": {
    "circuits": 2,
@@ -532,7 +543,7 @@
    "time_coverage": 0.8085106382978723,
    "choice_circuits": 83,
    "accurate_good_enough": 0.9156626506024096,
-   "cheapest_good_enough": 0.9036144578313253
+   "cheapest_good_enough": 0.9156626506024096
   },
   "Trivariate bicycle": {
    "circuits": 61,

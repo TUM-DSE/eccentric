@@ -6,13 +6,13 @@ Same table and packaged model as the README (5,624 circuits, 36,480 decodes, 70 
 
 | split | model | folds | regime correct | best LER median / p90 error (decades) | in [q10, q90] | time within 3x | Relay-BP / Tesseract time within 3x | choice good enough (accurate / cheapest) | all five measured: accurate good enough |
 |---|---|---|---|---|---|---|---|---|---|
-| held-out codes | laws | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 89% | 93% |
-| largest 20% | trees | 1 | 93% | 0.25 / 0.78 | 88% | 82% | 84% / 73% | 87% / 85% | 86% |
-| largest 20% | **laws** | 1 | 93% | 0.25 / 0.67 | 84% | 91% | 95% / 85% | 86% / 83% | 81% |
+| held-out codes | laws | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 85% | 93% |
+| largest 20% | trees | 1 | 93% | 0.25 / 0.78 | 88% | 82% | 84% / 73% | 87% / 86% | 86% |
+| largest 20% | **laws** | 1 | 93% | 0.25 / 0.67 | 84% | 91% | 95% / 85% | 86% / 84% | 81% |
 | quietest 20% | trees | 1 | 100% | 0.39 / 1.30 | 50% | 82% | 97% / 68% | 96% / 97% | 93% |
 | quietest 20% | **laws** | 1 | 100% | 0.22 / 0.66 | 67% | 73% | 88% / 67% | 97% / 98% | 96% |
-| next distance | trees | 1 | 99% | 0.11 / 0.66 | 82% | 95% | 98% / 86% | 91% / 90% | 96% |
-| next distance | **laws** | 1 | 99% | 0.12 / 0.59 | 84% | 96% | 99% / 90% | 91% / 90% | 98% |
+| next distance | trees | 1 | 99% | 0.11 / 0.66 | 82% | 95% | 98% / 86% | 91% / 92% | 96% |
+| next distance | **laws** | 1 | 99% | 0.12 / 0.59 | 84% | 96% | 99% / 90% | 91% / 92% | 98% |
 
 - **The laws still help most where the trees must extrapolate:** on the quietest 20% the LER error falls from
   0.39 / 1.30 to 0.22 / 0.66 decades (median / p90) and coverage rises from 50% to 67%; on the largest 20% the

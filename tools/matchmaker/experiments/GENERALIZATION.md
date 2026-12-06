@@ -6,17 +6,17 @@ Same table and packaged model as the README (5,624 circuits, 36,480 decodes, 70 
 
 | held out | folds | regime correct | best LER median / p90 error (decades) | in [q10, q90] | time within 3x | Relay-BP / Tesseract time within 3x | choice good enough (accurate / cheapest) | all five measured: accurate good enough |
 |---|---|---|---|---|---|---|---|---|
-| code (baseline) | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 89% | 93% |
-| code family | 26 | 97% | 0.11 / 0.46 | 80% | 94% | 97% / 88% | 90% / 89% | 93% |
-| device | 25 | 97% | 0.07 / 0.46 | 85% | 95% | 98% / 91% | 92% / 91% | 97% |
-| noise model | 27 | 96% | 0.07 / 0.37 | 90% | 95% | 98% / 91% | 92% / 91% | 96% |
+| code (baseline) | 10 | 97% | 0.11 / 0.42 | 83% | 95% | 98% / 88% | 90% / 85% | 93% |
+| code family | 26 | 97% | 0.11 / 0.46 | 80% | 94% | 97% / 88% | 90% / 86% | 93% |
+| device | 25 | 97% | 0.07 / 0.46 | 85% | 95% | 98% / 91% | 92% / 90% | 97% |
+| noise model | 27 | 96% | 0.07 / 0.37 | 90% | 95% | 98% / 91% | 92% / 89% | 96% |
 
-- worst familys (median best-LER error, decades; circuits): Repetition 0.66 (12), Toric 0.29 (59), Lattice surgery 0.28 (136), Color 0.22 (488), Surface 0.17 (716)
+- worst families (median best-LER error, decades; circuits): Repetition 0.66 (12), Toric 0.29 (59), Lattice surgery 0.28 (136), Color 0.22 (488), Surface 0.17 (716)
 - worst devices (median best-LER error, decades; circuits): real_harvard 0.53 (468), real_apollo 0.43 (287), custom_grid 0.21 (11), custom_cube 0.14 (10), custom_full 0.13 (815)
 - worst noise models (median best-LER error, decades; circuits): real_apollo 0.52 (286), real_harvard 0.32 (294), real_infleqtion_x0.1 0.24 (56), modsi1000 0.18 (61), real_infleqtion_x0.25 0.16 (58)
 
 - **Unseen families, devices and noise models cost little:** the median LER error stays at 0.07–0.11 decades,
-  time within 3x at 94–95% and the decoder choice at 90–92% good enough, as for unseen codes.
+  time within 3x at 94–95% and the accurate choice at 90–92% good enough, as for unseen codes.
 - **The weak spots are still the regimes nothing else covers:** Harvard's heralded atom loss (0.53 decades held
   out as a device) and Apollo's very low noise (0.43), much better than the 1.3–1.5 decades of the earlier table
   below, since the noise-scaling sweep and the scaling laws now cover low noise; the repetition code (a classical

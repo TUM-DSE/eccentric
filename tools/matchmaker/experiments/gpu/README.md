@@ -62,13 +62,13 @@ whenever these directories exist.
 `experiments/gpu_decisions.py` (`results/gpu_decisions.json`): the recommendation for each of the 5,624
 training circuits, without and with a GPU.
 
-| | accurate | cheapest |
+| | accurate | cheapest (1.5× tolerance) |
 | --- | --- | --- |
-| Circuits recommended a GPU decoder | 5,268 (94%) | 4,776 (85%) |
-| of which TCBP-JOBS | 4,895 | 4,393 |
-| of which the CPU choice's algorithm, on the GPU | 89 | 80 |
-| Recommended decoder's time per shot, CPU choice ÷ GPU choice (median; 10th–90th percentile) | 444× (9–22,000×) | 426× (12–21,000×) |
-| Circuits still recommended Tesseract | 3 | 87 |
+| Circuits recommended a GPU decoder | 5,268 (94%) | 4,611 (82%) |
+| of which TCBP-JOBS | 4,895 | 3,822 |
+| of which the CPU choice's algorithm, on the GPU | 89 | 107 |
+| Recommended decoder's time per shot, CPU choice ÷ GPU choice (median; 10th–90th percentile) | 444× (9–22,000×) | 316× (7–8,300×) |
+| Circuits still recommended Tesseract | 3 | 14 |
 
 Before TCBP-JOBS (22 November) a GPU decoder was recommended for 1,087 / 1,781 circuits and Tesseract kept 4,349 /
 3,377: TCBP-JOBS matched Tesseract's error rate on all 181 slice circuits Tesseract measured, at GPU speed, so it

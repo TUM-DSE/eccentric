@@ -183,6 +183,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.0975864323801352,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 3.0056616225963664,
     "fallbacks": 267,
     "chosen": {
      "tesseract": 594,
@@ -193,15 +194,18 @@
     }
    },
    "recommend, cheapest": {
-    "good_enough": 0.9671232876712329,
+    "good_enough": 0.9712328767123287,
     "median_regret": 1.0,
-    "p90_regret": 1.0,
+    "p90_regret": 1.1325674458828143,
     "median_time_vs_cheapest_good": 1.0,
-    "fallbacks": 270,
+    "geomean_time_vs_cheapest_good": 3.51838807404462,
+    "fallbacks": 274,
     "chosen": {
-     "tesseract": 662,
-     "bposd_tuned": 66,
-     "relay_bp": 2
+     "tesseract": 554,
+     "relay_bp": 91,
+     "bposd_tuned": 50,
+     "mwpm_corr": 22,
+     "mwpm": 13
     }
    },
    "always bposd": {
@@ -209,6 +213,7 @@
     "median_regret": 1.0,
     "p90_regret": 3.259958463520012,
     "median_time_vs_cheapest_good": 1.7006728935135078,
+    "geomean_time_vs_cheapest_good": 8.211988301196097,
     "fallbacks": 437,
     "chosen": {
      "bposd": 730
@@ -219,6 +224,7 @@
     "median_regret": 1.0,
     "p90_regret": 1.0,
     "median_time_vs_cheapest_good": 1.0,
+    "geomean_time_vs_cheapest_good": 4.506666348503052,
     "fallbacks": 246,
     "chosen": {
      "tesseract": 730
@@ -240,6 +246,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.2192227438706311,
      "median_time_vs_cheapest_good": 1.6216296850863015,
+     "geomean_time_vs_cheapest_good": 5.325861547491643,
      "fallbacks": 3,
      "chosen": {
       "tesseract": 136,
@@ -250,14 +257,18 @@
      }
     },
     "recommend, cheapest": {
-     "good_enough": 0.9540816326530612,
+     "good_enough": 0.9591836734693877,
      "median_regret": 1.0,
-     "p90_regret": 1.037739207832666,
-     "median_time_vs_cheapest_good": 2.7757435861612447,
-     "fallbacks": 0,
+     "p90_regret": 1.2087223008015087,
+     "median_time_vs_cheapest_good": 1.6216296850863015,
+     "geomean_time_vs_cheapest_good": 7.614534141262164,
+     "fallbacks": 1,
      "chosen": {
-      "tesseract": 169,
-      "bposd_tuned": 27
+      "tesseract": 122,
+      "relay_bp": 34,
+      "bposd_tuned": 25,
+      "mwpm_corr": 10,
+      "mwpm": 5
      }
     },
     "always bposd": {
@@ -265,6 +276,7 @@
      "median_regret": 2.182320918896628,
      "p90_regret": 4.825336941226801,
      "median_time_vs_cheapest_good": 18.800718447801078,
+     "geomean_time_vs_cheapest_good": 65.46527795450413,
      "fallbacks": 0,
      "chosen": {
       "bposd": 196
@@ -275,6 +287,7 @@
      "median_regret": 1.0,
      "p90_regret": 1.0022665669887938,
      "median_time_vs_cheapest_good": 2.7968901923994864,
+     "geomean_time_vs_cheapest_good": 11.853857717543848,
      "fallbacks": 0,
      "chosen": {
       "tesseract": 196
@@ -311,7 +324,7 @@
    "time_coverage": 0.7542533081285444,
    "choice_circuits": 37,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.972972972972973
   },
   "Bivariate bicycle": {
    "circuits": 97,
@@ -337,7 +350,7 @@
    "time_coverage": 0.8109090909090909,
    "choice_circuits": 133,
    "accurate_good_enough": 0.9849624060150376,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.9924812030075187
   },
   "Concatenated Steane": {
    "circuits": 5,
@@ -363,7 +376,7 @@
    "time_coverage": 0.6069651741293532,
    "choice_circuits": 5,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.8
   },
   "Generalized bicycle": {
    "circuits": 16,
@@ -438,7 +451,7 @@
    "time_coverage": 0.72,
    "choice_circuits": 30,
    "accurate_good_enough": 0.8666666666666667,
-   "cheapest_good_enough": 0.8666666666666667
+   "cheapest_good_enough": 1.0
   },
   "Lift-connected surface": {
    "circuits": 46,
@@ -542,7 +555,7 @@
    "time_coverage": 0.6,
    "choice_circuits": 12,
    "accurate_good_enough": 1.0,
-   "cheapest_good_enough": 1.0
+   "cheapest_good_enough": 0.8333333333333334
   },
   "Repetition": {
    "circuits": 9,
@@ -581,7 +594,7 @@
    "time_coverage": 0.8218801539307312,
    "choice_circuits": 197,
    "accurate_good_enough": 0.9543147208121827,
-   "cheapest_good_enough": 0.9695431472081218
+   "cheapest_good_enough": 0.9847715736040609
   },
   "Toric": {
    "circuits": 21,
@@ -620,7 +633,7 @@
    "time_coverage": 0.8045977011494253,
    "choice_circuits": 8,
    "accurate_good_enough": 0.875,
-   "cheapest_good_enough": 0.875
+   "cheapest_good_enough": 1.0
   }
  }
 }

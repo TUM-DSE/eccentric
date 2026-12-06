@@ -57,7 +57,7 @@ def main(what):
         for g, name in (("family", "code family"), ("backend", "device"), ("error_type", "noise model")):
             m = load(f"experiments/generalization/metrics_{g}.json")
             out.append(line(name, row(m)))
-        out += [""] + [f'- worst {name}s (median best-LER error, decades; circuits): '
+        out += [""] + [f'- worst {"families" if name == "family" else name + "s"} (median best-LER error, decades; circuits): '
                        f'{worst(load(f"experiments/generalization/metrics_{g}.json"))}'
                        for g, name in (("family", "family"), ("backend", "device"), ("error_type", "noise model"))]
     elif what == "extrapolation":

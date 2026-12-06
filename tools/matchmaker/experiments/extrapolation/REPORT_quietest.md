@@ -48,24 +48,24 @@ Timed-out decodes: 2, predicted median above their bound for 100%. Decodes witho
 
 On 730 held-out circuits with at least two measured decoders. Good enough: not significantly worse than the best; regret: LER over the best's; time: over the cheapest good-enough decoder's; fallbacks: choices not run on the circuit, scored as BP-OSD.
 
-| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
-|---|---|---|---|---|---|
-| recommend, accurate | 97% | 1.00 | 1.05 | 1.00 | 257 |
-| recommend, cheapest | 98% | 1.00 | 1.00 | 1.00 | 246 |
-| always bposd | 73% | 1.00 | 3.26 | 1.70 | 437 |
-| always tesseract | 98% | 1.00 | 1.00 | 1.00 | 246 |
+| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |
+|---|---|---|---|---|---|---|
+| recommend, accurate | 97% | 1.00 | 1.05 | 1.00 | 3.10 | 257 |
+| recommend, cheapest | 98% | 1.00 | 1.02 | 1.00 | 3.55 | 246 |
+| always bposd | 73% | 1.00 | 3.26 | 1.70 | 8.21 | 437 |
+| always tesseract | 98% | 1.00 | 1.00 | 1.00 | 4.51 | 246 |
 
 On the 196 of them on which all of belief_find, bplsd, bposd, relay_bp, tesseract were measured, so that every fixed policy is scored without falling back (a recommendation of another decoder can still fall back):
 
-| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | fallbacks |
-|---|---|---|---|---|---|
-| recommend, accurate | 96% | 1.00 | 1.14 | 1.70 | 3 |
-| recommend, cheapest | 100% | 1.00 | 1.00 | 2.80 | 0 |
-| always bposd | 24% | 2.18 | 4.83 | 18.80 | 0 |
-| always tesseract | 100% | 1.00 | 1.00 | 2.80 | 0 |
+| policy | good enough | median regret | p90 regret | median time vs cheapest good-enough | geometric mean time | fallbacks |
+|---|---|---|---|---|---|---|
+| recommend, accurate | 96% | 1.00 | 1.14 | 1.70 | 5.61 | 3 |
+| recommend, cheapest | 99% | 1.00 | 1.06 | 1.97 | 7.88 | 1 |
+| always bposd | 24% | 2.18 | 4.83 | 18.80 | 65.47 | 0 |
+| always tesseract | 100% | 1.00 | 1.00 | 2.80 | 11.85 | 0 |
 
 Chosen by recommend, accurate: tesseract 643, mwpm_corr 69, bposd_tuned 10, mwpm 4, relay_bp 4.
-Chosen by recommend, cheapest: tesseract 722, bposd_tuned 8.
+Chosen by recommend, cheapest: tesseract 673, mwpm_corr 22, relay_bp 18, mwpm 13, bposd_tuned 4.
 
 Measured decodes that `applicable()` rules out, so never recommended: mwpm_corr 2.
 
