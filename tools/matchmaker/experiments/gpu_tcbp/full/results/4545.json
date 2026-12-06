@@ -1,0 +1,23 @@
+{
+ "index": 4545,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=bpc36.distance=4.cycles=4.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled_m700",
+ "code": "bpc36",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=bpc36.distance=4.cycles=4.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 208,
+  "logical_error_rate": 0.29714285714285715,
+  "seconds": 1.3493247032165527,
+  "wall_seconds": 1.3493409156799316
+ }
+}

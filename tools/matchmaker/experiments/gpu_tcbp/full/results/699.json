@@ -1,0 +1,23 @@
+{
+ "index": 699,
+ "key": "sweep_basis_all/circuit.basis_x.code=cbb30.distance=6.cycles=6.backend=custom_full.backend_size=60.error_type=sd6.error_probability=0.002.basis=X",
+ "code": "cbb30",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=cbb30.distance=6.cycles=6.backend=custom_full.backend_size=60.error_type=sd6.error_probability=0.002.basis=X.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 151,
+  "logical_error_rate": 0.02396825396825397,
+  "seconds": 2.660745859146118,
+  "wall_seconds": 2.6607561111450195
+ }
+}

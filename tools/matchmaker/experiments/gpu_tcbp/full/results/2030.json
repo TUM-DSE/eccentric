@@ -1,0 +1,23 @@
+{
+ "index": 2030,
+ "key": "sweep_basis_x/circuit.basis_x.code=xzzx.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo.basis=X",
+ "code": "xzzx",
+ "family": "XZZX surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=xzzx.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo.basis=X.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 160,
+  "logical_error_rate": 0.05161290322580645,
+  "seconds": 1.0659246444702148,
+  "wall_seconds": 1.0659308433532715
+ }
+}

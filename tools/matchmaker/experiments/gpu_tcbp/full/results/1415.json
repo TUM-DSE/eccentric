@@ -1,0 +1,23 @@
+{
+ "index": 1415,
+ "key": "sweep_basis_all/circuit.basis_x.code=lp.schedule=edge_coloring.distance=3.cycles=3.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "lp",
+ "family": "Lifted product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=lp.schedule=edge_coloring.distance=3.cycles=3.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 107,
+  "logical_error_rate": 0.034516129032258064,
+  "seconds": 1.1307604312896729,
+  "wall_seconds": 1.1307692527770996
+ }
+}

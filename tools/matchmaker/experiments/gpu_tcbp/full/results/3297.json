@@ -1,0 +1,23 @@
+{
+ "index": 3297,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=bb98.schedule=zxcoloration.distance=12.cycles=12.backend=real_apollo.error_type=real_apollo",
+ "code": "bb98",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=bb98.schedule=zxcoloration.distance=12.cycles=12.backend=real_apollo.error_type=real_apollo.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 100.32766509056091,
+  "wall_seconds": 100.32768607139587
+ }
+}

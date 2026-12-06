@@ -1,0 +1,23 @@
+{
+ "index": 2024,
+ "key": "sweep_basis_x/circuit.basis_x.code=surface.distance=9.cycles=9.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=surface.distance=9.cycles=9.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 16300,
+  "errors": 105,
+  "logical_error_rate": 0.006441717791411043,
+  "seconds": 5.051398754119873,
+  "wall_seconds": 5.051420211791992
+ }
+}

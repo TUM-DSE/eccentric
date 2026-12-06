@@ -1,0 +1,23 @@
+{
+ "index": 2677,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=hh.distance=3.cycles=6.backend=real_infleqtion.error_type=real_infleqtion_x0.25",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=hh.distance=3.cycles=6.backend=real_infleqtion.error_type=real_infleqtion_x0.25.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 61300,
+  "errors": 103,
+  "logical_error_rate": 0.0016802610114192496,
+  "seconds": 1.8641676902770996,
+  "wall_seconds": 1.86417818069458
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 2872,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=planar_honeycomb.distance=5.cycles=10.backend=real_bicycle.error_type=real_flamingo_x0.25",
+ "code": "planar_honeycomb",
+ "family": "Planar honeycomb",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=planar_honeycomb.distance=5.cycles=10.backend=real_bicycle.error_type=real_flamingo_x0.25.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 220,
+  "logical_error_rate": 0.07096774193548387,
+  "seconds": 1.7003657817840576,
+  "wall_seconds": 1.7003817558288574
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "index": 32,
+ "key": "sweep1/circuit.reference.code=bb90.distance=10.cycles=10.backend=custom_full.backend_size=180.error_type=sd6.error_probability=0.0005",
+ "code": "bb90",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=bb90.distance=10.cycles=10.backend=custom_full.backend_size=180.error_type=sd6.error_probability=0.0005.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [
+  "max_shots",
+  "time_budget"
+ ],
+ "ler": {
+  "shots": 100000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 10.670871257781982,
+  "wall_seconds": 10.670897483825684
+ }
+}

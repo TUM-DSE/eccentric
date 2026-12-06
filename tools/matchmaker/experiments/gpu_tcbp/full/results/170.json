@@ -1,0 +1,23 @@
+{
+ "index": 170,
+ "key": "sweep1/circuit.reference.code=lcs65.distance=5.cycles=5.backend=custom_full.backend_size=125.error_type=sd6.error_probability=0.002",
+ "code": "lcs65",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=lcs65.distance=5.cycles=5.backend=custom_full.backend_size=125.error_type=sd6.error_probability=0.002.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 164,
+  "logical_error_rate": 0.10933333333333334,
+  "seconds": 2.5184214115142822,
+  "wall_seconds": 2.518435001373291
+ }
+}

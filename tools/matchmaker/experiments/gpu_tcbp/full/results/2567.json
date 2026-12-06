@@ -1,0 +1,23 @@
+{
+ "index": 2567,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=color.distance=7.cycles=14.backend=real_infleqtion.error_type=real_infleqtion_x0.5",
+ "code": "color",
+ "family": "Color",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=color.distance=7.cycles=14.backend=real_infleqtion.error_type=real_infleqtion_x0.5.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 116300,
+  "errors": 104,
+  "logical_error_rate": 0.0008942390369733448,
+  "seconds": 28.835726499557495,
+  "wall_seconds": 28.835755348205566
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 5130,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=tb48.distance=6.cycles=6.backend=custom_full.backend_size=192.error_type=sd6.error_probability=0.002.operation=transversal_cnot",
+ "code": "tb48",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=tb48.distance=6.cycles=6.backend=custom_full.backend_size=192.error_type=sd6.error_probability=0.002.operation=transversal_cnot.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 177,
+  "logical_error_rate": 0.028095238095238097,
+  "seconds": 5.938290357589722,
+  "wall_seconds": 5.9383063316345215
+ }
+}

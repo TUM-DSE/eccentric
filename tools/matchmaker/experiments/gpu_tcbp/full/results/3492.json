@@ -1,0 +1,23 @@
+{
+ "index": 3492,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=lp.schedule=edge_coloring_xz.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard",
+ "code": "lp",
+ "family": "Lifted product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=lp.schedule=edge_coloring_xz.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 102,
+  "logical_error_rate": 0.1457142857142857,
+  "seconds": 1.107252597808838,
+  "wall_seconds": 1.1072616577148438
+ }
+}

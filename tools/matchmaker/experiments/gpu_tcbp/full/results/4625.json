@@ -1,0 +1,23 @@
+{
+ "index": 4625,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=hh.distance=3.cycles=3.backend=real_loon_1_qpu.error_type=real_flamingo_downscaled_m700",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=hh.distance=3.cycles=3.backend=real_loon_1_qpu.error_type=real_flamingo_downscaled_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 151,
+  "logical_error_rate": 0.01336283185840708,
+  "seconds": 1.1365411281585693,
+  "wall_seconds": 1.1365480422973633
+ }
+}

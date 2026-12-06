@@ -1,0 +1,26 @@
+{
+ "index": 184,
+ "key": "sweep1/circuit.reference.code=planar_honeycomb.distance=5.cycles=5.backend=custom_full.backend_size=194.error_type=sd6.error_probability=0.001",
+ "code": "planar_honeycomb",
+ "family": "Planar honeycomb",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=planar_honeycomb.distance=5.cycles=5.backend=custom_full.backend_size=194.error_type=sd6.error_probability=0.001.decoder=bposd.long",
+ "settings_differ_across_cpu_jobs": [
+  "max_shots",
+  "time_budget"
+ ],
+ "ler": {
+  "shots": 236300,
+  "errors": 102,
+  "logical_error_rate": 0.0004316546762589928,
+  "seconds": 13.1356201171875,
+  "wall_seconds": 13.135640144348145
+ }
+}

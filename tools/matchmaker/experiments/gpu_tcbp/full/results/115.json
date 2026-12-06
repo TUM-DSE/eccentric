@@ -1,0 +1,26 @@
+{
+ "index": 115,
+ "key": "sweep1/circuit.reference.code=hh.distance=7.cycles=7.backend=custom_full.backend_size=115.error_type=sd6.error_probability=0.0005",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=hh.distance=7.cycles=7.backend=custom_full.backend_size=115.error_type=sd6.error_probability=0.0005.decoder=bposd.long",
+ "settings_differ_across_cpu_jobs": [
+  "max_shots",
+  "time_budget"
+ ],
+ "ler": {
+  "shots": 971300,
+  "errors": 100,
+  "logical_error_rate": 0.00010295480284155256,
+  "seconds": 102.26174402236938,
+  "wall_seconds": 102.2617609500885
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 2171,
+ "key": "sweep_bposd_tuned/circuit.floquet_devices.code=honeycomb.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion",
+ "code": "honeycomb",
+ "family": "Honeycomb",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 7200,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.floquet_devices.code=honeycomb.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 115,
+  "logical_error_rate": 0.037096774193548385,
+  "seconds": 1.7522449493408203,
+  "wall_seconds": 1.752263069152832
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 4747,
+ "key": "sweep_bposd_tuned/circuit.reference.code=mhc36.distance=4.cycles=4.backend=custom_full.backend_size=56.error_type=sd6.error_probability=0.004",
+ "code": "mhc36",
+ "family": "Many-hypercube",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=mhc36.distance=4.cycles=4.backend=custom_full.backend_size=56.error_type=sd6.error_probability=0.004.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 290,
+  "logical_error_rate": 0.9666666666666667,
+  "seconds": 2.161515951156616,
+  "wall_seconds": 2.161532402038574
+ }
+}

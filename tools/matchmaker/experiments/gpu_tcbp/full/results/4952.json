@@ -1,0 +1,23 @@
+{
+ "index": 4952,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=gross.distance=12.cycles=12.backend=real_flamingo.error_type=real_flamingo.basis=X.operation=measure_x",
+ "code": "gross",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=gross.distance=12.cycles=12.backend=real_flamingo.error_type=real_flamingo.basis=X.operation=measure_x.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 144,
+  "logical_error_rate": 0.48,
+  "seconds": 44.97386693954468,
+  "wall_seconds": 44.9738883972168
+ }
+}

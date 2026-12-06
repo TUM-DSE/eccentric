@@ -1,0 +1,23 @@
+{
+ "index": 1450,
+ "key": "sweep_basis_all/circuit.basis_x.code=mitten150.schedule=custom.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "mitten150",
+ "family": "Mitten",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=mitten150.schedule=custom.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 270,
+  "logical_error_rate": 0.9,
+  "seconds": 1.8952598571777344,
+  "wall_seconds": 1.8952744007110596
+ }
+}

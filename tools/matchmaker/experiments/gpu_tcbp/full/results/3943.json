@@ -1,0 +1,23 @@
+{
+ "index": 3943,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle_chain.code=lcs150.schedule=zxcoloration.distance=6.cycles=6.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled",
+ "code": "lcs150",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle_chain.code=lcs150.schedule=zxcoloration.distance=6.cycles=6.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 202,
+  "logical_error_rate": 0.032063492063492065,
+  "seconds": 2.7959108352661133,
+  "wall_seconds": 2.795929193496704
+ }
+}

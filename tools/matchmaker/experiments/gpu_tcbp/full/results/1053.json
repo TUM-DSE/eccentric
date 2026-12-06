@@ -1,0 +1,23 @@
+{
+ "index": 1053,
+ "key": "sweep_basis_all/circuit.basis_x.code=hgp_hamming.distance=3.cycles=3.backend=custom_full.backend_size=100.error_type=sd6.error_probability=0.002.basis=X",
+ "code": "hgp_hamming",
+ "family": "Hypergraph product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=hgp_hamming.distance=3.cycles=3.backend=custom_full.backend_size=100.error_type=sd6.error_probability=0.002.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 122,
+  "logical_error_rate": 0.1742857142857143,
+  "seconds": 1.041193962097168,
+  "wall_seconds": 1.0412013530731201
+ }
+}

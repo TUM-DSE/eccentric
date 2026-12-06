@@ -1,0 +1,23 @@
+{
+ "index": 3739,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=gb126.schedule=edge_coloring_xz.distance=8.cycles=8.backend=real_bicycle_lr.error_type=real_flamingo_downscaled",
+ "code": "gb126",
+ "family": "Generalized bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=gb126.schedule=edge_coloring_xz.distance=8.cycles=8.backend=real_bicycle_lr.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100,
+  "errors": 100,
+  "logical_error_rate": 1.0,
+  "seconds": 2.9514048099517822,
+  "wall_seconds": 2.951420783996582
+ }
+}

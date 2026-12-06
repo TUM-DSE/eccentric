@@ -1,0 +1,23 @@
+{
+ "index": 5017,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=lcs52.distance=4.cycles=4.backend=real_harvard.error_type=real_harvard.operation=memory_ec",
+ "code": "lcs52",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=lcs52.distance=4.cycles=4.backend=real_harvard.error_type=real_harvard.operation=memory_ec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 123,
+  "logical_error_rate": 0.1757142857142857,
+  "seconds": 1.1965031623840332,
+  "wall_seconds": 1.1965148448944092
+ }
+}

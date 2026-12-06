@@ -1,0 +1,23 @@
+{
+ "index": 2267,
+ "key": "sweep_bposd_tuned/circuit.floquet_devices.code=planar_honeycomb.distance=5.cycles=5.backend=real_willow.error_type=real_willow_spec",
+ "code": "planar_honeycomb",
+ "family": "Planar honeycomb",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 7200,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.floquet_devices.code=planar_honeycomb.distance=5.cycles=5.backend=real_willow.error_type=real_willow_spec.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 145,
+  "logical_error_rate": 0.09666666666666666,
+  "seconds": 1.3444595336914062,
+  "wall_seconds": 1.3444738388061523
+ }
+}

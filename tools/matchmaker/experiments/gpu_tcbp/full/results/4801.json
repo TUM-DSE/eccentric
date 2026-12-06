@@ -1,0 +1,23 @@
+{
+ "index": 4801,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_infleqtion.error_type=real_infleqtion.basis=X.operation=joint_xx",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_infleqtion.error_type=real_infleqtion.basis=X.operation=joint_xx.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 150,
+  "logical_error_rate": 0.04838709677419355,
+  "seconds": 5.332718133926392,
+  "wall_seconds": 5.3327414989471436
+ }
+}

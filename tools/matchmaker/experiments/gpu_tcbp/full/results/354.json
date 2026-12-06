@@ -1,0 +1,23 @@
+{
+ "index": 354,
+ "key": "sweep_basis_all/circuit.basis_x.code=bb180.schedule=zxcoloration.distance=16.cycles=16.backend=native.error_type=real_flamingo_downscaled.basis=X",
+ "code": "bb180",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bb180.schedule=zxcoloration.distance=16.cycles=16.backend=native.error_type=real_flamingo_downscaled.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 295.84105134010315,
+  "wall_seconds": 295.8410737514496
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 5303,
+ "key": "sweep_lattice_surgery/circuit.lattice_surgery.code=ls_merge.distance=5.cycles=5.backend=real_willow.error_type=real_willow",
+ "code": "ls_merge",
+ "family": "Lattice surgery",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.lattice_surgery.code=ls_merge.distance=5.cycles=5.backend=real_willow.error_type=real_willow.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 165,
+  "logical_error_rate": 0.02619047619047619,
+  "seconds": 2.665562868118286,
+  "wall_seconds": 2.665579080581665
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 3622,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=bpc126.schedule=zxcoloration.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo",
+ "code": "bpc126",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=bpc126.schedule=zxcoloration.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 299,
+  "logical_error_rate": 0.9966666666666667,
+  "seconds": 4.0494349002838135,
+  "wall_seconds": 4.049470663070679
+ }
+}

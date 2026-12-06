@@ -1,0 +1,23 @@
+{
+ "index": 967,
+ "key": "sweep_basis_all/circuit.basis_x.code=gb46.distance=9.cycles=9.backend=real_loon_1_qpu.error_type=real_flamingo_downscaled_m700.basis=X",
+ "code": "gb46",
+ "family": "Generalized bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=gb46.distance=9.cycles=9.backend=real_loon_1_qpu.error_type=real_flamingo_downscaled_m700.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 102,
+  "logical_error_rate": 0.34,
+  "seconds": 2.802746057510376,
+  "wall_seconds": 2.802760124206543
+ }
+}

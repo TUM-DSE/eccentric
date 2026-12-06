@@ -1,0 +1,23 @@
+{
+ "index": 4998,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=lcs52.distance=4.cycles=4.backend=custom_full.backend_size=231.error_type=sd6.error_probability=0.001.basis=X.operation=joint_xx",
+ "code": "lcs52",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=lcs52.distance=4.cycles=4.backend=custom_full.backend_size=231.error_type=sd6.error_probability=0.001.basis=X.operation=joint_xx.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 36300,
+  "errors": 100,
+  "logical_error_rate": 0.0027548209366391185,
+  "seconds": 5.760472297668457,
+  "wall_seconds": 5.7604875564575195
+ }
+}

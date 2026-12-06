@@ -1,0 +1,23 @@
+{
+ "index": 4285,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm.code=lcs150.schedule=cardinal.distance=6.cycles=6.backend=real_flamingo.error_type=real_flamingo",
+ "code": "lcs150",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm.code=lcs150.schedule=cardinal.distance=6.cycles=6.backend=real_flamingo.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100,
+  "errors": 100,
+  "logical_error_rate": 1.0,
+  "seconds": 1.7426300048828125,
+  "wall_seconds": 1.7426447868347168
+ }
+}

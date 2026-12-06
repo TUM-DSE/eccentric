@@ -1,0 +1,23 @@
+{
+ "index": 4980,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=hgp_hamming.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo.operation=transversal_cnot",
+ "code": "hgp_hamming",
+ "family": "Hypergraph product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=hgp_hamming.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo.operation=transversal_cnot.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100,
+  "errors": 100,
+  "logical_error_rate": 1.0,
+  "seconds": 2.412240982055664,
+  "wall_seconds": 2.412260055541992
+ }
+}

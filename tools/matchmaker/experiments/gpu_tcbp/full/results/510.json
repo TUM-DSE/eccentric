@@ -1,0 +1,23 @@
+{
+ "index": 510,
+ "key": "sweep_basis_all/circuit.basis_x.code=bpc144.schedule=zxcoloration.distance=12.cycles=12.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "bpc144",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bpc144.schedule=zxcoloration.distance=12.cycles=12.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 137,
+  "logical_error_rate": 0.09133333333333334,
+  "seconds": 4.478588581085205,
+  "wall_seconds": 4.4786057472229
+ }
+}

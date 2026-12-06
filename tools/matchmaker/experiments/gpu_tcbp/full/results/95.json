@@ -1,0 +1,23 @@
+{
+ "index": 95,
+ "key": "sweep1/circuit.reference.code=gb48.distance=8.cycles=8.backend=custom_full.backend_size=96.error_type=sd6.error_probability=0.004",
+ "code": "gb48",
+ "family": "Generalized bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=gb48.distance=8.cycles=8.backend=custom_full.backend_size=96.error_type=sd6.error_probability=0.004.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 190,
+  "logical_error_rate": 0.6333333333333333,
+  "seconds": 2.30910325050354,
+  "wall_seconds": 2.3091180324554443
+ }
+}

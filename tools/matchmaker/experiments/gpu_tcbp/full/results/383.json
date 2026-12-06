@@ -1,0 +1,23 @@
+{
+ "index": 383,
+ "key": "sweep_basis_all/circuit.basis_x.code=bb54.schedule=zxcoloration.distance=6.cycles=6.backend=real_apollo.error_type=real_apollo.basis=X",
+ "code": "bb54",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bb54.schedule=zxcoloration.distance=6.cycles=6.backend=real_apollo.error_type=real_apollo.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 18,
+  "logical_error_rate": 1.8e-05,
+  "seconds": 32.294756174087524,
+  "wall_seconds": 32.29478120803833
+ }
+}

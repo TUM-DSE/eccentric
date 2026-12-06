@@ -1,0 +1,23 @@
+{
+ "index": 4457,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm.code=tb72.schedule=edge_coloring_xz.distance=8.cycles=8.backend=real_flamingo.error_type=real_flamingo",
+ "code": "tb72",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm.code=tb72.schedule=edge_coloring_xz.distance=8.cycles=8.backend=real_flamingo.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 278,
+  "logical_error_rate": 0.9266666666666666,
+  "seconds": 1.5662264823913574,
+  "wall_seconds": 1.5662429332733154
+ }
+}

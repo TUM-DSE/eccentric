@@ -1,0 +1,23 @@
+{
+ "index": 4748,
+ "key": "sweep_bposd_tuned/circuit.reference.code=tb144.distance=12.cycles=12.backend=custom_full.backend_size=288.error_type=sd6.error_probability=0.0005",
+ "code": "tb144",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=tb144.distance=12.cycles=12.backend=custom_full.backend_size=288.error_type=sd6.error_probability=0.0005.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 9.789020776748657,
+  "wall_seconds": 9.789046287536621
+ }
+}

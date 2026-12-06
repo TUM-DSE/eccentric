@@ -1,0 +1,23 @@
+{
+ "index": 2300,
+ "key": "sweep_bposd_tuned/circuit.floquet_devices.code=semi_hyperbolic_floquet_64.distance=3.cycles=3.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled",
+ "code": "semi_hyperbolic_floquet_64",
+ "family": "Semi-hyperbolic Floquet",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 7200,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.floquet_devices.code=semi_hyperbolic_floquet_64.distance=3.cycles=3.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 109,
+  "logical_error_rate": 0.36333333333333334,
+  "seconds": 1.1139519214630127,
+  "wall_seconds": 1.1139609813690186
+ }
+}

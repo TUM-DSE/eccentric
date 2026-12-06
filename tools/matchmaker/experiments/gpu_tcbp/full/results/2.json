@@ -1,0 +1,23 @@
+{
+ "index": 2,
+ "key": "sweep1/circuit.reference.code=bacon.distance=3.cycles=3.backend=custom_full.backend_size=9.error_type=sd6.error_probability=0.004",
+ "code": "bacon",
+ "family": "Bacon-Shor",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=bacon.distance=3.cycles=3.backend=custom_full.backend_size=9.error_type=sd6.error_probability=0.004.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 187,
+  "logical_error_rate": 0.06032258064516129,
+  "seconds": 3.167634963989258,
+  "wall_seconds": 3.1676461696624756
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 1793,
+ "key": "sweep_basis_all/circuit.basis_x.code=tb48.schedule=edge_coloring_xz.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.basis=X",
+ "code": "tb48",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=tb48.schedule=edge_coloring_xz.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 226,
+  "logical_error_rate": 0.32285714285714284,
+  "seconds": 1.328960657119751,
+  "wall_seconds": 1.3289768695831299
+ }
+}

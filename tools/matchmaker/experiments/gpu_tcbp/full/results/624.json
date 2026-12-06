@@ -1,0 +1,23 @@
+{
+ "index": 624,
+ "key": "sweep_basis_all/circuit.basis_x.code=bpc72.distance=8.cycles=8.backend=real_willow.error_type=real_willow_x0.25.basis=X",
+ "code": "bpc72",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bpc72.distance=8.cycles=8.backend=real_willow.error_type=real_willow_x0.25.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 124,
+  "logical_error_rate": 0.010973451327433627,
+  "seconds": 5.130840539932251,
+  "wall_seconds": 5.130880355834961
+ }
+}

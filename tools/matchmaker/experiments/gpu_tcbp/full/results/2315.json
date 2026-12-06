@@ -1,0 +1,23 @@
+{
+ "index": 2315,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=bb72.distance=6.cycles=6.backend=real_flamingo.error_type=real_flamingo_x0.1",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=bb72.distance=6.cycles=6.backend=real_flamingo.error_type=real_flamingo_x0.1.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 140,
+  "logical_error_rate": 0.022222222222222223,
+  "seconds": 2.1698875427246094,
+  "wall_seconds": 2.169904947280884
+ }
+}

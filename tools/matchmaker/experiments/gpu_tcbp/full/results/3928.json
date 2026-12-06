@@ -1,0 +1,23 @@
+{
+ "index": 3928,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle_chain.code=bpc180.schedule=cardinalNSmerge.distance=16.cycles=16.backend=real_bicycle_lr_2_qpus.error_type=real_flamingo_downscaled",
+ "code": "bpc180",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle_chain.code=bpc180.schedule=cardinalNSmerge.distance=16.cycles=16.backend=real_bicycle_lr_2_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 178,
+  "logical_error_rate": 0.028253968253968254,
+  "seconds": 26.846909046173096,
+  "wall_seconds": 26.846929788589478
+ }
+}

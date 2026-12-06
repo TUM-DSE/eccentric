@@ -1,0 +1,23 @@
+{
+ "index": 3125,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=surface.distance=9.cycles=18.backend=real_harvard.error_type=real_harvard_x0.5",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=surface.distance=9.cycles=18.backend=real_harvard.error_type=real_harvard_x0.5.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 161300,
+  "errors": 100,
+  "logical_error_rate": 0.0006199628022318661,
+  "seconds": 121.16708207130432,
+  "wall_seconds": 121.16711282730103
+ }
+}

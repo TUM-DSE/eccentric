@@ -1,0 +1,23 @@
+{
+ "index": 5091,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=surface.distance=3.cycles=3.backend=real_infleqtion.error_type=real_infleqtion.operation=transversal_cnot",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=surface.distance=3.cycles=3.backend=real_infleqtion.error_type=real_infleqtion.operation=transversal_cnot.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 178,
+  "logical_error_rate": 0.01575221238938053,
+  "seconds": 1.430863380432129,
+  "wall_seconds": 1.4308733940124512
+ }
+}

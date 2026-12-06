@@ -1,0 +1,23 @@
+{
+ "index": 395,
+ "key": "sweep_basis_all/circuit.basis_x.code=bb72.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard_x0.1.basis=X",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bb72.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard_x0.1.basis=X.decoder=bplsd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 60,
+  "logical_error_rate": 6e-05,
+  "seconds": 94.03357863426208,
+  "wall_seconds": 94.03360891342163
+ }
+}

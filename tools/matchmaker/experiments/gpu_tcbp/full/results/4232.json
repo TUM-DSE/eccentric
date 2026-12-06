@@ -1,0 +1,23 @@
+{
+ "index": 4232,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm.code=golay23.schedule=edge_coloring_xz.distance=7.cycles=7.backend=real_flamingo.error_type=real_flamingo_downscaled",
+ "code": "golay23",
+ "family": "Quantum Golay",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm.code=golay23.schedule=edge_coloring_xz.distance=7.cycles=7.backend=real_flamingo.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 110,
+  "logical_error_rate": 0.15714285714285714,
+  "seconds": 1.2078959941864014,
+  "wall_seconds": 1.2079060077667236
+ }
+}

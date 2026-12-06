@@ -1,0 +1,23 @@
+{
+ "index": 202,
+ "key": "sweep1/circuit.reference.code=repetition.distance=5.cycles=5.backend=custom_full.backend_size=9.error_type=sd6.error_probability=0.001",
+ "code": "repetition",
+ "family": "Repetition",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=repetition.distance=5.cycles=5.backend=custom_full.backend_size=9.error_type=sd6.error_probability=0.001.decoder=bposd.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 1,
+  "logical_error_rate": 1e-06,
+  "seconds": 10.885056734085083,
+  "wall_seconds": 10.885075569152832
+ }
+}

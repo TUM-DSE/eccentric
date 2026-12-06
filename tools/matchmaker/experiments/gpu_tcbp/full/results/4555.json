@@ -1,0 +1,23 @@
+{
+ "index": 4555,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=bpc72.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_downscaled_m700",
+ "code": "bpc72",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=bpc72.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_downscaled_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 26300,
+  "errors": 107,
+  "logical_error_rate": 0.004068441064638783,
+  "seconds": 4.9483020305633545,
+  "wall_seconds": 4.948317050933838
+ }
+}

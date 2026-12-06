@@ -1,0 +1,23 @@
+{
+ "index": 674,
+ "key": "sweep_basis_all/circuit.basis_x.code=cbb108.schedule=edge_coloring_xz.distance=6.cycles=6.backend=real_bicycle.error_type=real_flamingo_downscaled.basis=X",
+ "code": "cbb108",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=cbb108.schedule=edge_coloring_xz.distance=6.cycles=6.backend=real_bicycle.error_type=real_flamingo_downscaled.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 127,
+  "logical_error_rate": 0.18142857142857144,
+  "seconds": 2.750624656677246,
+  "wall_seconds": 2.750638008117676
+ }
+}

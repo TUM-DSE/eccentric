@@ -1,0 +1,23 @@
+{
+ "index": 3356,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=bpc54.schedule=cardinalNSmerge.distance=4.cycles=4.backend=real_infleqtion.error_type=real_infleqtion",
+ "code": "bpc54",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=bpc54.schedule=cardinalNSmerge.distance=4.cycles=4.backend=real_infleqtion.error_type=real_infleqtion.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 105,
+  "logical_error_rate": 0.03387096774193549,
+  "seconds": 1.2342040538787842,
+  "wall_seconds": 1.2342159748077393
+ }
+}

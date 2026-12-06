@@ -1,0 +1,23 @@
+{
+ "index": 4344,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm.code=lp.schedule=edge_coloring.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo_downscaled",
+ "code": "lp",
+ "family": "Lifted product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm.code=lp.schedule=edge_coloring.distance=3.cycles=3.backend=real_flamingo.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 103,
+  "logical_error_rate": 0.0332258064516129,
+  "seconds": 1.2090582847595215,
+  "wall_seconds": 1.2090680599212646
+ }
+}

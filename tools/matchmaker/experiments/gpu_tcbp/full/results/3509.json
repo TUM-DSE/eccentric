@@ -1,0 +1,23 @@
+{
+ "index": 3509,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=mitten150.schedule=hook_error_free.distance=8.cycles=8.backend=real_apollo.error_type=real_apollo",
+ "code": "mitten150",
+ "family": "Mitten",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=mitten150.schedule=hook_error_free.distance=8.cycles=8.backend=real_apollo.error_type=real_apollo.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 3,
+  "logical_error_rate": 3e-06,
+  "seconds": 135.96401572227478,
+  "wall_seconds": 135.96403765678406
+ }
+}

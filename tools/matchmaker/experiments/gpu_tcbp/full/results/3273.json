@@ -1,0 +1,23 @@
+{
+ "index": 3273,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=bb180.schedule=ibm.distance=16.cycles=16.backend=real_harvard.error_type=real_harvard",
+ "code": "bb180",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=bb180.schedule=ibm.distance=16.cycles=16.backend=real_harvard.error_type=real_harvard.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 237,
+  "logical_error_rate": 0.79,
+  "seconds": 8.24872899055481,
+  "wall_seconds": 8.248746633529663
+ }
+}

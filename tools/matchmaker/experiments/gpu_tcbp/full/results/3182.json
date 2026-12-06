@@ -1,0 +1,23 @@
+{
+ "index": 3182,
+ "key": "sweep_bposd_tuned/circuit.paper_dqc.code=steane.distance=9.cycles=9.backend=real_flamingo.error_type=real_flamingo",
+ "code": "steane",
+ "family": "Concatenated Steane",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_dqc.code=steane.distance=9.cycles=9.backend=real_flamingo.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 149,
+  "logical_error_rate": 0.49666666666666665,
+  "seconds": 2.1597564220428467,
+  "wall_seconds": 2.159773588180542
+ }
+}

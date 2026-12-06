@@ -1,0 +1,25 @@
+{
+ "index": 1044,
+ "key": "sweep_basis_all/circuit.basis_x.code=hgp225.distance=6.cycles=6.backend=custom_full.backend_size=441.error_type=sd6.error_probability=0.0005.basis=X",
+ "code": "hgp225",
+ "family": "Hypergraph product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=hgp225.distance=6.cycles=6.backend=custom_full.backend_size=441.error_type=sd6.error_probability=0.0005.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [
+  "max_shots"
+ ],
+ "ler": {
+  "shots": 1000000,
+  "errors": 26,
+  "logical_error_rate": 2.6e-05,
+  "seconds": 147.74034214019775,
+  "wall_seconds": 147.74035954475403
+ }
+}

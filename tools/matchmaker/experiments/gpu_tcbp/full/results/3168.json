@@ -1,0 +1,23 @@
+{
+ "index": 3168,
+ "key": "sweep_bposd_tuned/circuit.paper_dqc.code=color.distance=13.cycles=13.backend=real_flamingo.error_type=real_flamingo_downscaled",
+ "code": "color",
+ "family": "Color",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_dqc.code=color.distance=13.cycles=13.backend=real_flamingo.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 100,
+  "logical_error_rate": 0.008849557522123894,
+  "seconds": 48.99773359298706,
+  "wall_seconds": 48.99775528907776
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 3244,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=steane.distance=9.cycles=9.backend=real_nsinfleqtion.error_type=real_infleqtion",
+ "code": "steane",
+ "family": "Concatenated Steane",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=steane.distance=9.cycles=9.backend=real_nsinfleqtion.error_type=real_infleqtion.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 109,
+  "logical_error_rate": 0.36333333333333334,
+  "seconds": 1.609133005142212,
+  "wall_seconds": 1.6091482639312744
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 118,
+ "key": "sweep1/circuit.reference.code=honeycomb.distance=4.cycles=4.backend=custom_full.backend_size=60.error_type=sd6.error_probability=0.0005",
+ "code": "honeycomb",
+ "family": "Honeycomb",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=honeycomb.distance=4.cycles=4.backend=custom_full.backend_size=60.error_type=sd6.error_probability=0.0005.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 41300,
+  "errors": 104,
+  "logical_error_rate": 0.0025181598062953997,
+  "seconds": 3.598557949066162,
+  "wall_seconds": 3.5985774993896484
+ }
+}

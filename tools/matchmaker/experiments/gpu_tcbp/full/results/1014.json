@@ -1,0 +1,23 @@
+{
+ "index": 1014,
+ "key": "sweep_basis_all/circuit.basis_x.code=golay23.schedule=edge_coloring_xz.distance=7.cycles=7.backend=real_bicycle.error_type=real_flamingo_downscaled.basis=X",
+ "code": "golay23",
+ "family": "Quantum Golay",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=golay23.schedule=edge_coloring_xz.distance=7.cycles=7.backend=real_bicycle.error_type=real_flamingo_downscaled.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 157,
+  "logical_error_rate": 0.05064516129032258,
+  "seconds": 1.2463726997375488,
+  "wall_seconds": 1.246384859085083
+ }
+}

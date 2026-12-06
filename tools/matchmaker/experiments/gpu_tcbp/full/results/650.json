@@ -1,0 +1,23 @@
+{
+ "index": 650,
+ "key": "sweep_basis_all/circuit.basis_x.code=bpc90.distance=10.cycles=10.backend=real_loon.error_type=real_flamingo_x0.1.basis=X",
+ "code": "bpc90",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bpc90.distance=10.cycles=10.backend=real_loon.error_type=real_flamingo_x0.1.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 26300,
+  "errors": 117,
+  "logical_error_rate": 0.0044486692015209125,
+  "seconds": 11.58695912361145,
+  "wall_seconds": 11.58697772026062
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 511,
+ "key": "sweep_basis_all/circuit.basis_x.code=bpc162.distance=12.cycles=12.backend=custom_full.backend_size=324.error_type=sd6.error_probability=0.001.basis=X",
+ "code": "bpc162",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bpc162.distance=12.cycles=12.backend=custom_full.backend_size=324.error_type=sd6.error_probability=0.001.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 192.96470594406128,
+  "wall_seconds": 192.96473336219788
+ }
+}

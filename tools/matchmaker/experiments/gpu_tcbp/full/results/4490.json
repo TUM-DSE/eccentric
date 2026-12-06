@@ -1,0 +1,23 @@
+{
+ "index": 4490,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm_projected.code=hgp225.schedule=cardinalNSmerge.distance=6.cycles=6.backend=real_flamingo_4_qpus.error_type=real_flamingo_downscaled",
+ "code": "hgp225",
+ "family": "Hypergraph product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm_projected.code=hgp225.schedule=cardinalNSmerge.distance=6.cycles=6.backend=real_flamingo_4_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100,
+  "errors": 100,
+  "logical_error_rate": 1.0,
+  "seconds": 3.745105028152466,
+  "wall_seconds": 3.7451412677764893
+ }
+}

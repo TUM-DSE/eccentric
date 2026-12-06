@@ -1,0 +1,23 @@
+{
+ "index": 1138,
+ "key": "sweep_basis_all/circuit.basis_x.code=hh.distance=3.cycles=6.backend=real_willow.error_type=real_willow.basis=X",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=hh.distance=3.cycles=6.backend=real_willow.error_type=real_willow.basis=X.decoder=mwpm",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 117,
+  "logical_error_rate": 0.078,
+  "seconds": 1.00813627243042,
+  "wall_seconds": 1.0081422328948975
+ }
+}

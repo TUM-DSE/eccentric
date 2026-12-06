@@ -1,0 +1,23 @@
+{
+ "index": 5164,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=toric.distance=3.cycles=3.backend=custom_full.backend_size=72.error_type=sd6.error_probability=0.001.operation=transversal_cnot",
+ "code": "toric",
+ "family": "Toric",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=toric.distance=3.cycles=3.backend=custom_full.backend_size=72.error_type=sd6.error_probability=0.001.operation=transversal_cnot.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 16300,
+  "errors": 128,
+  "logical_error_rate": 0.00785276073619632,
+  "seconds": 2.0579898357391357,
+  "wall_seconds": 2.058000326156616
+ }
+}

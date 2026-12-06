@@ -1,0 +1,23 @@
+{
+ "index": 3214,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=color.distance=17.cycles=17.backend=real_apollo.error_type=modsi1000.error_probability=0.004",
+ "code": "color",
+ "family": "Color",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=color.distance=17.cycles=17.backend=real_apollo.error_type=modsi1000.error_probability=0.004.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 46300,
+  "errors": 103,
+  "logical_error_rate": 0.002224622030237581,
+  "seconds": 608.2230222225189,
+  "wall_seconds": 608.2230460643768
+ }
+}

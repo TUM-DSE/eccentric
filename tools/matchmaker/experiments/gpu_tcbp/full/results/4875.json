@@ -1,0 +1,23 @@
+{
+ "index": 4875,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=cbb42.distance=6.cycles=6.backend=custom_full.backend_size=289.error_type=sd6.error_probability=0.002.basis=X.operation=joint_xx",
+ "code": "cbb42",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=cbb42.distance=6.cycles=6.backend=custom_full.backend_size=289.error_type=sd6.error_probability=0.002.basis=X.operation=joint_xx.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 172,
+  "logical_error_rate": 0.05548387096774193,
+  "seconds": 3.3342385292053223,
+  "wall_seconds": 3.3342537879943848
+ }
+}

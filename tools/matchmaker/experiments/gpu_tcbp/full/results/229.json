@@ -1,0 +1,23 @@
+{
+ "index": 229,
+ "key": "sweep1/circuit.reference.code=steane.distance=3.cycles=3.backend=custom_full.backend_size=13.error_type=sd6.error_probability=0.001",
+ "code": "steane",
+ "family": "Concatenated Steane",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=steane.distance=3.cycles=3.backend=custom_full.backend_size=13.error_type=sd6.error_probability=0.001.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 21300,
+  "errors": 102,
+  "logical_error_rate": 0.004788732394366197,
+  "seconds": 2.8860912322998047,
+  "wall_seconds": 2.8861119747161865
+ }
+}

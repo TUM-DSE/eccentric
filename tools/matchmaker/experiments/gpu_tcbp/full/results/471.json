@@ -1,0 +1,23 @@
+{
+ "index": 471,
+ "key": "sweep_basis_all/circuit.basis_x.code=bpc108.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_downscaled_m700.basis=X",
+ "code": "bpc108",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=bpc108.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_downscaled_m700.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 170,
+  "logical_error_rate": 0.026984126984126985,
+  "seconds": 5.057448387145996,
+  "wall_seconds": 5.057465553283691
+ }
+}

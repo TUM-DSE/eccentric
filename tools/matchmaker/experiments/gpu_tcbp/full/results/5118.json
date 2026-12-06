@@ -1,0 +1,23 @@
+{
+ "index": 5118,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=surface.distance=5.cycles=5.backend=real_harvard.error_type=real_harvard.operation=measure_z",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=surface.distance=5.cycles=5.backend=real_harvard.error_type=real_harvard.operation=measure_z.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 16300,
+  "errors": 128,
+  "logical_error_rate": 0.00785276073619632,
+  "seconds": 2.5055298805236816,
+  "wall_seconds": 2.505549907684326
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 4576,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=cbb70.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_m700",
+ "code": "cbb70",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=cbb70.distance=8.cycles=8.backend=real_bicycle.error_type=real_flamingo_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 274,
+  "logical_error_rate": 0.9133333333333333,
+  "seconds": 2.0399630069732666,
+  "wall_seconds": 2.039977550506592
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 959,
+ "key": "sweep_basis_all/circuit.basis_x.code=gb126.schedule=edge_coloring.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "gb126",
+ "family": "Generalized bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=gb126.schedule=edge_coloring.distance=8.cycles=8.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 248,
+  "logical_error_rate": 0.8266666666666667,
+  "seconds": 3.674114942550659,
+  "wall_seconds": 3.674129009246826
+ }
+}

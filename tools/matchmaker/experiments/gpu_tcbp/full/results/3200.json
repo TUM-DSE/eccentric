@@ -1,0 +1,23 @@
+{
+ "index": 3200,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=bacon.distance=17.cycles=17.backend=real_willow.error_type=real_willow",
+ "code": "bacon",
+ "family": "Bacon-Shor",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=bacon.distance=17.cycles=17.backend=real_willow.error_type=real_willow.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 150,
+  "logical_error_rate": 0.5,
+  "seconds": 4.386916160583496,
+  "wall_seconds": 4.3869311809539795
+ }
+}

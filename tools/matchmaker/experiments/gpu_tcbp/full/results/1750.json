@@ -1,0 +1,23 @@
+{
+ "index": 1750,
+ "key": "sweep_basis_all/circuit.basis_x.code=tb144.schedule=edge_coloring_xz.distance=12.cycles=12.backend=real_loon_3_qpus.error_type=real_flamingo_downscaled.basis=X",
+ "code": "tb144",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=tb144.schedule=edge_coloring_xz.distance=12.cycles=12.backend=real_loon_3_qpus.error_type=real_flamingo_downscaled.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 140,
+  "logical_error_rate": 0.04516129032258064,
+  "seconds": 2.7521774768829346,
+  "wall_seconds": 2.7521932125091553
+ }
+}

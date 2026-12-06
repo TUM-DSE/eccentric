@@ -1,0 +1,23 @@
+{
+ "index": 868,
+ "key": "sweep_basis_all/circuit.basis_x.code=color.distance=5.cycles=5.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled_m700.basis=X",
+ "code": "color",
+ "family": "Color",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=color.distance=5.cycles=5.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled_m700.basis=X.decoder=relay_bp",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 195,
+  "logical_error_rate": 0.017256637168141593,
+  "seconds": 3.234145402908325,
+  "wall_seconds": 3.2341601848602295
+ }
+}

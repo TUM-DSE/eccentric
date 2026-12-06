@@ -1,0 +1,23 @@
+{
+ "index": 3912,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle_chain.code=bb180.schedule=ibm.distance=16.cycles=16.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled",
+ "code": "bb180",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle_chain.code=bb180.schedule=ibm.distance=16.cycles=16.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 185,
+  "logical_error_rate": 0.12333333333333334,
+  "seconds": 10.319587230682373,
+  "wall_seconds": 10.31960678100586
+ }
+}

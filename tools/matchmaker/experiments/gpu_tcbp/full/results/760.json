@@ -1,0 +1,23 @@
+{
+ "index": 760,
+ "key": "sweep_basis_all/circuit.basis_x.code=color.distance=13.cycles=13.backend=real_nsinfleqtion.error_type=modsi1000.error_probability=0.004.basis=X",
+ "code": "color",
+ "family": "Color",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=color.distance=13.cycles=13.backend=real_nsinfleqtion.error_type=modsi1000.error_probability=0.004.basis=X.decoder=belief_find",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 127,
+  "logical_error_rate": 0.08466666666666667,
+  "seconds": 16.269620895385742,
+  "wall_seconds": 16.26965069770813
+ }
+}

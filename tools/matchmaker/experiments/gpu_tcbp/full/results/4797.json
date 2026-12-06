@@ -1,0 +1,23 @@
+{
+ "index": 4797,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.operation=joint_zz",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.operation=joint_zz.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 225,
+  "logical_error_rate": 0.32142857142857145,
+  "seconds": 17.616464376449585,
+  "wall_seconds": 17.616482496261597
+ }
+}

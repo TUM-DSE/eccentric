@@ -1,0 +1,23 @@
+{
+ "index": 157,
+ "key": "sweep1/circuit.reference.code=lcs150.distance=6.cycles=6.backend=custom_full.backend_size=294.error_type=sd6.error_probability=0.0005",
+ "code": "lcs150",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=lcs150.distance=6.cycles=6.backend=custom_full.backend_size=294.error_type=sd6.error_probability=0.0005.decoder=bposd.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 421300,
+  "errors": 101,
+  "logical_error_rate": 0.00023973415618324236,
+  "seconds": 40.44944643974304,
+  "wall_seconds": 40.44946503639221
+ }
+}

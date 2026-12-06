@@ -1,0 +1,23 @@
+{
+ "index": 5243,
+ "key": "sweep_lattice_surgery/circuit.lattice_surgery.code=ls_memory.distance=5.cycles=5.backend=custom_full.backend_size=49.error_type=sd6.error_probability=0.0005",
+ "code": "ls_memory",
+ "family": "Lattice surgery",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.lattice_surgery.code=ls_memory.distance=5.cycles=5.backend=custom_full.backend_size=49.error_type=sd6.error_probability=0.0005.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100000,
+  "errors": 3,
+  "logical_error_rate": 3e-05,
+  "seconds": 2.9626576900482178,
+  "wall_seconds": 2.962664842605591
+ }
+}

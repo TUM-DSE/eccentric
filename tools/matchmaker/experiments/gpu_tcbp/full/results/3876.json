@@ -1,0 +1,23 @@
+{
+ "index": 3876,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=surface.distance=7.cycles=7.backend=real_bicycle.error_type=real_flamingo_downscaled",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=surface.distance=7.cycles=7.backend=real_bicycle.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 22,
+  "logical_error_rate": 2.2e-05,
+  "seconds": 88.93158268928528,
+  "wall_seconds": 88.93161487579346
+ }
+}

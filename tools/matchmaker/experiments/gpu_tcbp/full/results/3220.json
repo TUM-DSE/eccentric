@@ -1,0 +1,23 @@
+{
+ "index": 3220,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=gross.distance=12.cycles=12.backend=real_apollo.error_type=real_apollo",
+ "code": "gross",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=gross.distance=12.cycles=12.backend=real_apollo.error_type=real_apollo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 13.923941612243652,
+  "wall_seconds": 13.923967123031616
+ }
+}

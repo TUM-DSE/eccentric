@@ -1,0 +1,23 @@
+{
+ "index": 3911,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle_chain.code=bb162.schedule=zxcoloration.distance=14.cycles=14.backend=real_bicycle_lr_2_qpus.error_type=real_flamingo_downscaled",
+ "code": "bb162",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle_chain.code=bb162.schedule=zxcoloration.distance=14.cycles=14.backend=real_bicycle_lr_2_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 102,
+  "logical_error_rate": 0.01619047619047619,
+  "seconds": 10.651560306549072,
+  "wall_seconds": 10.651582956314087
+ }
+}

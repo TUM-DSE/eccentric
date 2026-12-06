@@ -1,0 +1,23 @@
+{
+ "index": 3191,
+ "key": "sweep_bposd_tuned/circuit.paper_dqc.code=surface.distance=7.cycles=7.backend=real_flamingo_1_qpu.error_type=real_flamingo",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_dqc.code=surface.distance=7.cycles=7.backend=real_flamingo_1_qpu.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 104,
+  "logical_error_rate": 0.14857142857142858,
+  "seconds": 1.3931691646575928,
+  "wall_seconds": 1.3931827545166016
+ }
+}

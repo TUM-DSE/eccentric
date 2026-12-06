@@ -1,0 +1,23 @@
+{
+ "index": 3162,
+ "key": "sweep_bposd_tuned/circuit.paper_dqc.code=bacon.distance=15.cycles=15.backend=real_loon.error_type=real_flamingo_downscaled",
+ "code": "bacon",
+ "family": "Bacon-Shor",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_dqc.code=bacon.distance=15.cycles=15.backend=real_loon.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 163,
+  "logical_error_rate": 0.5433333333333333,
+  "seconds": 2.9875435829162598,
+  "wall_seconds": 2.9875576496124268
+ }
+}

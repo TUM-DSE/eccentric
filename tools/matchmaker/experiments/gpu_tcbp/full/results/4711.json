@@ -1,0 +1,23 @@
+{
+ "index": 4711,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=tb48.distance=6.cycles=6.backend=real_flamingo_1_qpu.error_type=real_flamingo_m700",
+ "code": "tb48",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=tb48.distance=6.cycles=6.backend=real_flamingo_1_qpu.error_type=real_flamingo_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 297,
+  "logical_error_rate": 0.99,
+  "seconds": 1.2842190265655518,
+  "wall_seconds": 1.2842354774475098
+ }
+}

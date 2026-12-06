@@ -1,0 +1,23 @@
+{
+ "index": 3288,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=bb72.schedule=zxcoloration.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=bb72.schedule=zxcoloration.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 230,
+  "logical_error_rate": 0.7666666666666667,
+  "seconds": 1.426109790802002,
+  "wall_seconds": 1.4261243343353271
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 3778,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=hh.distance=5.cycles=5.backend=real_bicycle_lr.error_type=real_flamingo",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=hh.distance=5.cycles=5.backend=real_bicycle_lr.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 133,
+  "logical_error_rate": 0.08866666666666667,
+  "seconds": 1.163259506225586,
+  "wall_seconds": 1.163266897201538
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 4720,
+ "key": "sweep_bposd_tuned/circuit.reference.code=cbb126.distance=10.cycles=10.backend=custom_full.backend_size=252.error_type=sd6.error_probability=0.002",
+ "code": "cbb126",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=cbb126.distance=10.cycles=10.backend=custom_full.backend_size=252.error_type=sd6.error_probability=0.002.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 21300,
+  "errors": 118,
+  "logical_error_rate": 0.005539906103286385,
+  "seconds": 4.114223003387451,
+  "wall_seconds": 4.114241361618042
+ }
+}

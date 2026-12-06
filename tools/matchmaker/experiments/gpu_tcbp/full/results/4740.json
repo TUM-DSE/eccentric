@@ -1,0 +1,23 @@
+{
+ "index": 4740,
+ "key": "sweep_bposd_tuned/circuit.reference.code=mhc216.distance=8.cycles=8.backend=custom_full.backend_size=368.error_type=sd6.error_probability=0.0005",
+ "code": "mhc216",
+ "family": "Many-hypercube",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=mhc216.distance=8.cycles=8.backend=custom_full.backend_size=368.error_type=sd6.error_probability=0.0005.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 138,
+  "logical_error_rate": 0.092,
+  "seconds": 2.2688374519348145,
+  "wall_seconds": 2.2688565254211426
+ }
+}

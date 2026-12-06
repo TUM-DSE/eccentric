@@ -1,0 +1,23 @@
+{
+ "index": 1939,
+ "key": "sweep_basis_x/circuit.basis_x.code=gross.distance=12.cycles=12.backend=real_infleqtion.error_type=real_infleqtion.basis=X",
+ "code": "gross",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=gross.distance=12.cycles=12.backend=real_infleqtion.error_type=real_infleqtion.basis=X.decoder=bplsd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 26300,
+  "errors": 126,
+  "logical_error_rate": 0.0047908745247148285,
+  "seconds": 12.033283948898315,
+  "wall_seconds": 12.03330373764038
+ }
+}

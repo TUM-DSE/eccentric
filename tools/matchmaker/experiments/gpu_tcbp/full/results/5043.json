@@ -1,0 +1,23 @@
+{
+ "index": 5043,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=mhc36.distance=4.cycles=4.backend=real_flamingo.error_type=real_flamingo.operation=joint_zz",
+ "code": "mhc36",
+ "family": "Many-hypercube",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=mhc36.distance=4.cycles=4.backend=real_flamingo.error_type=real_flamingo.operation=joint_zz.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 155,
+  "logical_error_rate": 0.5166666666666667,
+  "seconds": 1.8023622035980225,
+  "wall_seconds": 1.802377700805664
+ }
+}

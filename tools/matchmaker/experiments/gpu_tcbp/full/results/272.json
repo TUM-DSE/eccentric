@@ -1,0 +1,23 @@
+{
+ "index": 272,
+ "key": "sweep2/circuit.willow_surface.code=surface.distance=3.cycles=30.backend=real_willow.error_type=real_willow_spec",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.willow_surface.code=surface.distance=3.cycles=30.backend=real_willow.error_type=real_willow_spec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 179,
+  "logical_error_rate": 0.11933333333333333,
+  "seconds": 2.6033291816711426,
+  "wall_seconds": 2.60335111618042
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 3591,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=bb90.schedule=zxcoloration.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo",
+ "code": "bb90",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=bb90.schedule=zxcoloration.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 298,
+  "logical_error_rate": 0.9933333333333333,
+  "seconds": 2.2600393295288086,
+  "wall_seconds": 2.260051727294922
+ }
+}

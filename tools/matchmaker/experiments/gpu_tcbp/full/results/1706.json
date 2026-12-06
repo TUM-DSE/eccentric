@@ -1,0 +1,23 @@
+{
+ "index": 1706,
+ "key": "sweep_basis_all/circuit.basis_x.code=surface.distance=9.cycles=18.backend=real_harvard.error_type=real_harvard.basis=X",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=surface.distance=9.cycles=18.backend=real_harvard.error_type=real_harvard.basis=X.decoder=tesseract",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 6300,
+  "errors": 186,
+  "logical_error_rate": 0.029523809523809525,
+  "seconds": 10.88972806930542,
+  "wall_seconds": 10.88975191116333
+ }
+}

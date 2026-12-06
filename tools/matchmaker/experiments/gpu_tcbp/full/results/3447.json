@@ -1,0 +1,23 @@
+{
+ "index": 3447,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=lcs15.schedule=cardinal.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard",
+ "code": "lcs15",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=lcs15.schedule=cardinal.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 700,
+  "errors": 157,
+  "logical_error_rate": 0.22428571428571428,
+  "seconds": 1.1012301445007324,
+  "wall_seconds": 1.1012444496154785
+ }
+}

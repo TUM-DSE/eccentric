@@ -1,0 +1,23 @@
+{
+ "index": 4785,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_apollo.error_type=real_apollo.basis=X.operation=joint_xx",
+ "code": "bb72",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=bb72.distance=6.cycles=6.backend=real_apollo.error_type=real_apollo.basis=X.operation=joint_xx.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 100000,
+  "errors": 0,
+  "logical_error_rate": 0.0,
+  "seconds": 58.539822578430176,
+  "wall_seconds": 58.53984975814819
+ }
+}

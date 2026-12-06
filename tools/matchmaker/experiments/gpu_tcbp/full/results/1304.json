@@ -1,0 +1,23 @@
+{
+ "index": 1304,
+ "key": "sweep_basis_all/circuit.basis_x.code=lcs15.schedule=zxcoloration.distance=3.cycles=3.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled.basis=X",
+ "code": "lcs15",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=lcs15.schedule=zxcoloration.distance=3.cycles=3.backend=real_flamingo_1_qpu.error_type=real_flamingo_downscaled.basis=X.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 194,
+  "logical_error_rate": 0.12933333333333333,
+  "seconds": 0.9650354385375977,
+  "wall_seconds": 0.9650437831878662
+ }
+}

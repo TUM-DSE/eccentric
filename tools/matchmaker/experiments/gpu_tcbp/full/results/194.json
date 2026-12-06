@@ -1,0 +1,23 @@
+{
+ "index": 194,
+ "key": "sweep1/circuit.reference.code=qt72.distance=4.cycles=4.backend=custom_full.backend_size=136.error_type=sd6.error_probability=0.0005",
+ "code": "qt72",
+ "family": "Quantum Tanner",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=qt72.distance=4.cycles=4.backend=custom_full.backend_size=136.error_type=sd6.error_probability=0.0005.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 21300,
+  "errors": 119,
+  "logical_error_rate": 0.005586854460093897,
+  "seconds": 2.872432231903076,
+  "wall_seconds": 2.8724491596221924
+ }
+}

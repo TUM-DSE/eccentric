@@ -1,0 +1,23 @@
+{
+ "index": 3933,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle_chain.code=hgp225.schedule=cardinal.distance=6.cycles=6.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled",
+ "code": "hgp225",
+ "family": "Hypergraph product",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle_chain.code=hgp225.schedule=cardinal.distance=6.cycles=6.backend=real_bicycle_2_qpus.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 255,
+  "logical_error_rate": 0.85,
+  "seconds": 3.129671335220337,
+  "wall_seconds": 3.129685640335083
+ }
+}

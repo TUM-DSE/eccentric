@@ -1,0 +1,23 @@
+{
+ "index": 3178,
+ "key": "sweep_bposd_tuned/circuit.paper_dqc.code=hh.distance=7.cycles=7.backend=real_loon_1_qpu.error_type=real_flamingo",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_dqc.code=hh.distance=7.cycles=7.backend=real_loon_1_qpu.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 109,
+  "logical_error_rate": 0.36333333333333334,
+  "seconds": 1.3786191940307617,
+  "wall_seconds": 1.3786327838897705
+ }
+}

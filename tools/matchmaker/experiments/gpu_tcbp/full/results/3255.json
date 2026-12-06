@@ -1,0 +1,23 @@
+{
+ "index": 3255,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=surface.distance=13.cycles=13.backend=real_nsinfleqtion.error_type=modsi1000.error_probability=0.004",
+ "code": "surface",
+ "family": "Surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=surface.distance=13.cycles=13.backend=real_nsinfleqtion.error_type=modsi1000.error_probability=0.004.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 137,
+  "logical_error_rate": 0.012123893805309734,
+  "seconds": 42.51589274406433,
+  "wall_seconds": 42.51591658592224
+ }
+}

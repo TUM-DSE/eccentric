@@ -1,0 +1,23 @@
+{
+ "index": 3474,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=lcs52.schedule=cardinal.distance=4.cycles=4.backend=real_infleqtion.error_type=real_infleqtion",
+ "code": "lcs52",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=lcs52.schedule=cardinal.distance=4.cycles=4.backend=real_infleqtion.error_type=real_infleqtion.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 118,
+  "logical_error_rate": 0.03806451612903226,
+  "seconds": 1.1925268173217773,
+  "wall_seconds": 1.192535638809204
+ }
+}

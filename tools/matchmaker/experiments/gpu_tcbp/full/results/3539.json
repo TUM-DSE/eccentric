@@ -1,0 +1,23 @@
+{
+ "index": 3539,
+ "key": "sweep_bposd_tuned/circuit.qldpc_atoms.code=tb48.schedule=edge_coloring.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard",
+ "code": "tb48",
+ "family": "Trivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_atoms.code=tb48.schedule=edge_coloring.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 113,
+  "logical_error_rate": 0.37666666666666665,
+  "seconds": 1.2174139022827148,
+  "wall_seconds": 1.2174267768859863
+ }
+}

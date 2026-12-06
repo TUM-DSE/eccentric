@@ -1,0 +1,23 @@
+{
+ "index": 4894,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=cbb42.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.operation=memory_ec",
+ "code": "cbb42",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=cbb42.distance=6.cycles=6.backend=real_harvard.error_type=real_harvard.operation=memory_ec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 138,
+  "logical_error_rate": 0.46,
+  "seconds": 1.173621654510498,
+  "wall_seconds": 1.173631191253662
+ }
+}

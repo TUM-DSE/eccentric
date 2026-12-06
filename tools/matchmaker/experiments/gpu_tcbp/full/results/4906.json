@@ -1,0 +1,23 @@
+{
+ "index": 4906,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=golay23.distance=7.cycles=7.backend=custom_full.backend_size=45.error_type=sd6.error_probability=0.002.operation=memory_ec",
+ "code": "golay23",
+ "family": "Quantum Golay",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=golay23.distance=7.cycles=7.backend=custom_full.backend_size=45.error_type=sd6.error_probability=0.002.operation=memory_ec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 3100,
+  "errors": 130,
+  "logical_error_rate": 0.041935483870967745,
+  "seconds": 1.1603145599365234,
+  "wall_seconds": 1.16032075881958
+ }
+}

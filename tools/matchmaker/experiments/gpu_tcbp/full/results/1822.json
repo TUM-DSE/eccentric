@@ -1,0 +1,23 @@
+{
+ "index": 1822,
+ "key": "sweep_basis_all/circuit.basis_x.code=toric.distance=7.cycles=7.backend=custom_full.backend_size=196.error_type=sd6.error_probability=0.004.basis=X",
+ "code": "toric",
+ "family": "Toric",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=toric.distance=7.cycles=7.backend=custom_full.backend_size=196.error_type=sd6.error_probability=0.004.basis=X.decoder=mwpm",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 36300,
+  "errors": 105,
+  "logical_error_rate": 0.002892561983471074,
+  "seconds": 3.196838140487671,
+  "wall_seconds": 3.196852445602417
+ }
+}

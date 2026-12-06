@@ -1,0 +1,23 @@
+{
+ "index": 4828,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=bb90.distance=10.cycles=10.backend=real_harvard.error_type=real_harvard.operation=memory_ec",
+ "code": "bb90",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=bb90.distance=10.cycles=10.backend=real_harvard.error_type=real_harvard.operation=memory_ec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 121,
+  "logical_error_rate": 0.4033333333333333,
+  "seconds": 1.7734839916229248,
+  "wall_seconds": 1.7734980583190918
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 3693,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=cbb126.schedule=edge_coloring.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo_downscaled",
+ "code": "cbb126",
+ "family": "Coprime bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=cbb126.schedule=edge_coloring.distance=10.cycles=10.backend=real_bicycle_lr.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 194,
+  "logical_error_rate": 0.12933333333333333,
+  "seconds": 2.8612422943115234,
+  "wall_seconds": 2.8612613677978516
+ }
+}

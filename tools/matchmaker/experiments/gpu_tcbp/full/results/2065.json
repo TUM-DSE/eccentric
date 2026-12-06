@@ -1,0 +1,23 @@
+{
+ "index": 2065,
+ "key": "sweep_basis_x/circuit.basis_x.code=xzzx.distance=7.cycles=7.backend=real_harvard.error_type=real_harvard",
+ "code": "xzzx",
+ "family": "XZZX surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 200000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=xzzx.distance=7.cycles=7.backend=real_harvard.error_type=real_harvard.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 11300,
+  "errors": 158,
+  "logical_error_rate": 0.013982300884955752,
+  "seconds": 3.2098617553710938,
+  "wall_seconds": 3.2098803520202637
+ }
+}

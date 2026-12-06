@@ -1,0 +1,23 @@
+{
+ "index": 4855,
+ "key": "sweep_ft_ops/circuit.fault_tolerant_ops.code=bpc72.distance=8.cycles=8.backend=real_flamingo.error_type=real_flamingo.operation=memory_ec",
+ "code": "bpc72",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 1800,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.fault_tolerant_ops.code=bpc72.distance=8.cycles=8.backend=real_flamingo.error_type=real_flamingo.operation=memory_ec.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 299,
+  "logical_error_rate": 0.9966666666666667,
+  "seconds": 1.837123155593872,
+  "wall_seconds": 1.8371376991271973
+ }
+}

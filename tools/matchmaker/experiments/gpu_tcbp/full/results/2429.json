@@ -1,0 +1,23 @@
+{
+ "index": 2429,
+ "key": "sweep_bposd_tuned/circuit.noise_scaling.code=bpc90.distance=10.cycles=10.backend=real_willow.error_type=real_willow_x0.1",
+ "code": "bpc90",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.noise_scaling.code=bpc90.distance=10.cycles=10.backend=real_willow.error_type=real_willow_x0.1.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 26,
+  "logical_error_rate": 2.6e-05,
+  "seconds": 288.09616923332214,
+  "wall_seconds": 288.0961916446686
+ }
+}

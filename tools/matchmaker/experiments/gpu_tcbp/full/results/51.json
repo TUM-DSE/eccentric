@@ -1,0 +1,23 @@
+{
+ "index": 51,
+ "key": "sweep1/circuit.reference.code=bpc144.distance=12.cycles=12.backend=custom_full.backend_size=288.error_type=sd6.error_probability=0.004",
+ "code": "bpc144",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.reference.code=bpc144.distance=12.cycles=12.backend=custom_full.backend_size=288.error_type=sd6.error_probability=0.004.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 107,
+  "logical_error_rate": 0.07133333333333333,
+  "seconds": 4.417177200317383,
+  "wall_seconds": 4.417195081710815
+ }
+}

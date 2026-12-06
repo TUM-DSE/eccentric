@@ -1,0 +1,23 @@
+{
+ "index": 1391,
+ "key": "sweep_basis_all/circuit.basis_x.code=lcs65.schedule=zxcoloration.distance=5.cycles=5.backend=real_apollo.error_type=real_apollo.basis=X",
+ "code": "lcs65",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=lcs65.schedule=zxcoloration.distance=5.cycles=5.backend=real_apollo.error_type=real_apollo.basis=X.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 36,
+  "logical_error_rate": 3.6e-05,
+  "seconds": 22.594096899032593,
+  "wall_seconds": 22.594110250473022
+ }
+}

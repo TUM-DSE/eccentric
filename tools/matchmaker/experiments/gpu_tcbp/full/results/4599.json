@@ -1,0 +1,23 @@
+{
+ "index": 4599,
+ "key": "sweep_bposd_tuned/circuit.readout_700.code=gb46.distance=9.cycles=9.backend=real_flamingo_1_qpu.error_type=real_flamingo_m700",
+ "code": "gb46",
+ "family": "Generalized bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.readout_700.code=gb46.distance=9.cycles=9.backend=real_flamingo_1_qpu.error_type=real_flamingo_m700.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 227,
+  "logical_error_rate": 0.7566666666666667,
+  "seconds": 1.6315410137176514,
+  "wall_seconds": 1.6315577030181885
+ }
+}

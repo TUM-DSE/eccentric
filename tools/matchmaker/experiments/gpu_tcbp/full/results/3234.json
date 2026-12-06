@@ -1,0 +1,23 @@
+{
+ "index": 3234,
+ "key": "sweep_bposd_tuned/circuit.paper_topology.code=hh.distance=17.cycles=17.backend=real_apollo.error_type=modsi1000.error_probability=0.004",
+ "code": "hh",
+ "family": "Heavy-hex",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.paper_topology.code=hh.distance=17.cycles=17.backend=real_apollo.error_type=modsi1000.error_probability=0.004.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 157,
+  "logical_error_rate": 0.10466666666666667,
+  "seconds": 82.29855370521545,
+  "wall_seconds": 82.2985725402832
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "index": 1294,
+ "key": "sweep_basis_all/circuit.basis_x.code=lcs15.schedule=cardinalNSmerge.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard.basis=X",
+ "code": "lcs15",
+ "family": "Lift-connected surface",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.basis_x.code=lcs15.schedule=cardinalNSmerge.distance=3.cycles=3.backend=real_harvard.error_type=real_harvard.basis=X.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 223,
+  "logical_error_rate": 0.14866666666666667,
+  "seconds": 1.0781137943267822,
+  "wall_seconds": 1.0781199932098389
+ }
+}

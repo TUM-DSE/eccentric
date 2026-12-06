@@ -1,0 +1,23 @@
+{
+ "index": 2077,
+ "key": "sweep_bposd_tuned/circuit.bb_native.code=bb108.schedule=ibm.distance=10.cycles=10.backend=native_lr.error_type=real_flamingo_downscaled",
+ "code": "bb108",
+ "family": "Bivariate bicycle",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 1000000,
+  "time_budget": 14400,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.bb_native.code=bb108.schedule=ibm.distance=10.cycles=10.backend=native_lr.error_type=real_flamingo_downscaled.decoder=bposd_tuned.long",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1000000,
+  "errors": 46,
+  "logical_error_rate": 4.6e-05,
+  "seconds": 179.75674390792847,
+  "wall_seconds": 179.75680422782898
+ }
+}

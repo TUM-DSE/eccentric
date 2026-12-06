@@ -1,0 +1,23 @@
+{
+ "index": 4032,
+ "key": "sweep_bposd_tuned/circuit.qldpc_ibm.code=bpc144.schedule=cardinalNSmerge.distance=12.cycles=12.backend=real_flamingo.error_type=real_flamingo_downscaled",
+ "code": "bpc144",
+ "family": "Balanced product cyclic",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_ibm.code=bpc144.schedule=cardinalNSmerge.distance=12.cycles=12.backend=real_flamingo.error_type=real_flamingo_downscaled.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 300,
+  "errors": 298,
+  "logical_error_rate": 0.9933333333333333,
+  "seconds": 4.324209928512573,
+  "wall_seconds": 4.324225902557373
+ }
+}

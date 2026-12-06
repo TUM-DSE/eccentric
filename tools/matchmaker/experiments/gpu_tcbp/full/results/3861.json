@@ -1,0 +1,23 @@
+{
+ "index": 3861,
+ "key": "sweep_bposd_tuned/circuit.qldpc_bicycle.code=steane.distance=3.cycles=3.backend=real_bicycle_lr.error_type=real_flamingo",
+ "code": "steane",
+ "family": "Concatenated Steane",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.qldpc_bicycle.code=steane.distance=3.cycles=3.backend=real_bicycle_lr.error_type=real_flamingo.decoder=bposd_tuned",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 1500,
+  "errors": 192,
+  "logical_error_rate": 0.128,
+  "seconds": 1.0483696460723877,
+  "wall_seconds": 1.0483753681182861
+ }
+}

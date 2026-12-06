@@ -1,0 +1,23 @@
+{
+ "index": 5207,
+ "key": "sweep_lattice_surgery/circuit.lattice_surgery.code=ls_cnot.distance=5.cycles=5.backend=custom_full.backend_size=169.error_type=sd6.error_probability=0.001.basis=X",
+ "code": "ls_cnot",
+ "family": "Lattice surgery",
+ "decoder": "tcbp_jobs_sc_gpu",
+ "settings": {
+  "target_errors": 100,
+  "max_shots": 100000,
+  "time_budget": 3600,
+  "first_batch": 100,
+  "max_batch": 5000
+ },
+ "cpu_job": "decode.lattice_surgery.code=ls_cnot.distance=5.cycles=5.backend=custom_full.backend_size=169.error_type=sd6.error_probability=0.001.basis=X.decoder=bposd",
+ "settings_differ_across_cpu_jobs": [],
+ "ler": {
+  "shots": 71300,
+  "errors": 102,
+  "logical_error_rate": 0.0014305750350631136,
+  "seconds": 17.66351079940796,
+  "wall_seconds": 17.663528203964233
+ }
+}
